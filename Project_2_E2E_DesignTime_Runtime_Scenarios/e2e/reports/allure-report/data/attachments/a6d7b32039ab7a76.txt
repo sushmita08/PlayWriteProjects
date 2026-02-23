@@ -1,0 +1,246 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: UC3: Target Audience Social Media users qualified by Prediction Type Trigger, show offer, and verify render count if a purchase is made after the offer is shown at least once >> Create & Publish Experience
+- Location: /Users/zineone/nexus-fe/c2-frontend/e2e/tests/runtime/uatUsecases.spec.ts:480:3
+
+# Error details
+
+```
+Error: locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for getByTestId('banner-editor-container-2').getByText('Special Offer')
+    - locator resolved to <div class="si-msg1" data-editable="text">Special Offer</div>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    150 × waiting for element to be visible, enabled and stable
+        - element is not visible
+      - retrying click action
+        - waiting 500ms
+
+    at ActionTabPage.addTextElement (/Users/zineone/nexus-fe/c2-frontend/e2e/pages/ActionTabPage.ts:161:33)
+    at addTextElement (/Users/zineone/nexus-fe/c2-frontend/e2e/actions/design-time/configureBanner.ts:146:19)
+    at configureBannerForDevice (/Users/zineone/nexus-fe/c2-frontend/e2e/actions/design-time/configureBanner.ts:296:13)
+    at configureActionVariation (/Users/zineone/nexus-fe/c2-frontend/e2e/actions/design-time/configureBanner.ts:369:5)
+    at createBannerExperience (/Users/zineone/nexus-fe/c2-frontend/e2e/steps/createBannerExperience.ts:91:5)
+    at /Users/zineone/nexus-fe/c2-frontend/e2e/tests/runtime/uatUsecases.spec.ts:484:22
+```
+
+# Test source
+
+```ts
+   61 |     this.page = page;
+   62 |     
+   63 |     // State selection
+   64 |     this.state1Button = page.getByRole('button', { name: 'State 1' });
+   65 |     this.state2Button = page.getByRole('button', { name: 'State 2' });
+   66 |     this.state1OfferText = page.getByTestId('banner-editor-container-1').getByText('20% Off', { exact: true });
+   67 |     
+   68 |     // Action type selection
+   69 |     this.bannerActionButton = page.getByRole('button', { name: 'Banner' });
+   70 |     this.offerActionButton = page.getByRole('button', { name: 'Offer' });
+   71 |
+   72 |     // Device type selection
+   73 |     this.desktopDeviceTab = page.getByRole('tab', { name: 'Desktop' });
+   74 |     this.mobileDeviceTab = page.getByRole('tab', { name: 'Mobile' });
+   75 |     
+   76 |     // Banner editor components
+   77 |     this.bannerEditor = page.getByTestId('banner-editor');
+   78 |     this.bannerPreview = page.getByTestId('preview-button');
+   79 |     this.bannerTextButton = page.getByTestId('banner-editor-container-2').getByText('Special Offer');
+   80 |     this.bannerOfferTextButton = page.getByTestId('banner-editor-container-2').getByText('20% OFF', { exact: true });
+   81 |     this.bannerButtonElement = page.getByTestId('banner-editor-container-2').getByText('Apply Offer');
+   82 |     this.bannerLinkElement = page.getByRole('button', { name: 'Link' });
+   83 |     this.bannerContainerElement = page.getByTestId('banner-editor-container-2').getByText('+ Special Offer 20% OFF All');
+   84 |     
+   85 |     // Banner style components
+   86 |     this.textColorPicker = page.getByTestId('color-picker-Color');
+   87 |     this.backgroundColorPicker = page.getByTestId('color-picker-Background').getByRole('textbox');
+   88 |     this.fontSizeSelector = page.getByTestId('unit-input-Font Size');
+   89 |     this.fontFamilySelector = page.getByTestId('font-picker-Font');
+   90 |     this.titleTextInput = page.getByRole('textbox', { name: 'Title Text' });
+   91 |     this.buttonTextInput = page.getByRole('textbox', { name: 'Button Text' });
+   92 |     this.borderRadiusInput = page.getByTestId('unit-input-Radius');
+   93 |     this.borderWidthInput = page.getByTestId('unit-input-Width');
+   94 |     this.borderColorPicker = page.getByTestId('color-picker-Border').getByRole('textbox');
+   95 |     this.applyButton = page.getByTestId('apply-button');
+   96 |     
+   97 |     // Settings panel
+   98 |     this.renderFrequencyInput = page.getByTestId('number-input-field').first();
+   99 |     this.closeThresholdInput = page.getByTestId('number-input-field').nth(1);
+  100 |
+  101 |     // Offer panel
+  102 |     this.selectOfferLink = page.getByTestId('offer-panel-select-button');
+  103 |     this.addOfferButton = page.getByTestId('add-offer-button');
+  104 |
+  105 |     // Position panel
+  106 |     this.positionOption = page.getByTestId('radio-option-center'); 
+  107 |
+  108 |     // Allocation panel
+  109 |     this.allocationInput = page.getByTestId('number-input-field').nth(2);
+  110 |
+  111 |     // Variations
+  112 |     this.addVariationButton = page.getByRole('tab', { name: 'add tab' });
+  113 |     this.deleteVariationButton = page.getByTestId('delete-variation-button');
+  114 |     this.variationsList = page.getByTestId('variations-list');
+  115 |   }
+  116 |
+  117 |   // Basic action methods
+  118 |   async selectBannerAction() {
+  119 |     await this.bannerActionButton.click();
+  120 |     logger.info('Selected Banner action type');
+  121 |   }
+  122 |
+  123 |   async selectOfferAction() {
+  124 |     await this.offerActionButton.click();
+  125 |     logger.info('Selected Offer action type');
+  126 |   }
+  127 |
+  128 |   async selectAllocation(value: string) {
+  129 |     await this.allocationInput.click();
+  130 |     await this.allocationInput.fill(value);
+  131 |     logger.info(`Set allocation to: ${value}`);
+  132 |   }
+  133 |
+  134 |   async addVariation() {
+  135 |     await this.addVariationButton.click();
+  136 |     logger.info('Added new variation');
+  137 |   }
+  138 |
+  139 |   async selectVariation(index: number) {
+  140 |     const variation = this.variationsList.locator(`li`).nth(index);
+  141 |     await variation.click();
+  142 |     logger.info(`Selected variation at index ${index}`);
+  143 |   }
+  144 |
+  145 |   async deleteVariation(index: number) {
+  146 |     await this.selectVariation(index);
+  147 |     await this.deleteVariationButton.click();
+  148 |     logger.info(`Deleted variation at index ${index}`);
+  149 |   }
+  150 |
+  151 |   // Device selection
+  152 |   async selectDeviceType(deviceType: 'Desktop' | 'Mobile') {
+  153 |     const deviceTab = deviceType === 'Desktop' ? this.desktopDeviceTab : this.mobileDeviceTab;
+  154 |     await deviceTab.click();
+  155 |     logger.info(`Selected ${deviceType} device type`);
+  156 |     await this.page.waitForLoadState('networkidle');
+  157 |   }
+  158 |
+  159 |   // Banner element methods
+  160 |   async addTextElement() {
+> 161 |     await this.bannerTextButton.click();
+      |                                 ^ Error: locator.click: Target page, context or browser has been closed
+  162 |     logger.info('Added text element');
+  163 |   }
+  164 |
+  165 |   async addOfferTextElement() {
+  166 |     await this.bannerOfferTextButton.click();
+  167 |     await this.titleTextInput.click();
+  168 |     logger.info('Added offer text element');
+  169 |   }
+  170 |
+  171 |   async addButtonElement() {
+  172 |     await this.bannerButtonElement.click();
+  173 |     logger.info('Added button element');
+  174 |   }
+  175 |
+  176 |   async addContainerElement() {
+  177 |     await this.bannerContainerElement.click();
+  178 |     logger.info('Added container element');
+  179 |   }
+  180 |
+  181 |   // Style methods
+  182 |   async setElementText(text: string) {
+  183 |     await this.titleTextInput.click();
+  184 |     await this.titleTextInput.fill(text);
+  185 |     logger.info(`Set text to: ${text}`);
+  186 |   }
+  187 |
+  188 |   async setOfferText(text: string) {
+  189 |     await this.addOfferTextElement();
+  190 |     await this.titleTextInput.fill(text);
+  191 |     logger.info(`Set offer text to: ${text}`);
+  192 |   }
+  193 |
+  194 |   async setButtonText(text: string) {
+  195 |     await this.buttonTextInput.click();
+  196 |     await this.buttonTextInput.fill(text);
+  197 |     logger.info(`Set button text to: ${text}`);
+  198 |   }
+  199 |
+  200 |   async setTextColor(color: string) {
+  201 |     await this.textColorPicker.locator('input').fill(color);
+  202 |     logger.info(`Set text color to: ${color}`);
+  203 |   }
+  204 |
+  205 |   async setBackgroundColor(color: string) {
+  206 |     await this.backgroundColorPicker.click();
+  207 |     await this.backgroundColorPicker.fill(color);
+  208 |     logger.info(`Set background color to: ${color}`);
+  209 |   }
+  210 |
+  211 |   async setBorderRadius(radius: string) {
+  212 |     await this.borderRadiusInput.getByRole('spinbutton').fill(radius);
+  213 |     logger.info(`Set border radius to: ${radius}`);
+  214 |   }
+  215 |
+  216 |   async setBorderWidth(width: string) {
+  217 |     await this.borderWidthInput.getByRole('spinbutton').fill(width);
+  218 |     logger.info(`Set border width to: ${width}`);
+  219 |   }
+  220 |
+  221 |   async setBorderColor(color: string) {
+  222 |     await this.borderColorPicker.click();
+  223 |     await this.borderColorPicker.fill(color);
+  224 |     logger.info(`Set border color to: ${color}`);
+  225 |   }
+  226 |
+  227 |   async setFontSize(size: string) {
+  228 |     await this.fontSizeSelector.getByRole('spinbutton').fill(size);
+  229 |     logger.info(`Set font size to: ${size}`);
+  230 |   }
+  231 |
+  232 |   async clickApplyButton() {
+  233 |     await this.applyButton.click();
+  234 |     logger.info('Clicked Apply button');
+  235 |   }
+  236 |
+  237 |   // Settings methods
+  238 |   async setRenderFrequency(frequency: string) {
+  239 |     await this.renderFrequencyInput.click();
+  240 |     await this.renderFrequencyInput.fill(frequency);
+  241 |     logger.info(`Set render frequency to: ${frequency}`);
+  242 |   }
+  243 |
+  244 |   async setCloseThreshold(threshold: string) {
+  245 |     await this.closeThresholdInput.click();
+  246 |     await this.closeThresholdInput.fill(threshold);
+  247 |     logger.info(`Set close threshold to: ${threshold}`);
+  248 |   }
+  249 |
+  250 |   async selectOffer(offerName: string) {
+  251 |     await this.selectOfferLink.click();
+  252 |     await this.page.waitForTimeout(2000);
+  253 |     // Find the offer row that contains the offer name and click it
+  254 |     const offerRow = this.page.locator('tr', { hasText: offerName }).first();
+  255 |     await offerRow.click();
+  256 |     await this.addOfferButton.click();
+  257 |     logger.info(`Selected offer: ${offerName}`);
+  258 |   }
+  259 |
+  260 |   async selectPosition(position: string) {
+  261 |     await this.positionOption.click();
+```

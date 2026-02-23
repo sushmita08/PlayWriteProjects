@@ -1,0 +1,228 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: UC4: Target logged-in users based on Catalog and Activity Trigger (Viewed Home, Viewed Product at least 1), and verify if Apply Offer is clicked on the banner >> Verify offer for logged-in users and apply offer is clicked on the banner - MobileWeb
+- Location: /Users/zineone/nexus-fe/c2-frontend/e2e/tests/runtime/uatUsecases.spec.ts:827:3
+
+# Error details
+
+```
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+    at /Users/zineone/nexus-fe/c2-frontend/e2e/tests/runtime/uatUsecases.spec.ts:855:22
+    at /Users/zineone/nexus-fe/c2-frontend/e2e/tests/runtime/uatUsecases.spec.ts:853:5
+```
+
+# Test source
+
+```ts
+  755 |               },
+  756 |               settings: {
+  757 |                 renderFrequency: testSuite.usecases.uc4.renderFrequency,
+  758 |                 offer: testSuite.usecases.uc4.offer
+  759 |               }
+  760 |             }]
+  761 |           }],
+  762 |           experienceSettings: {
+  763 |             allocation: "0"
+  764 |           },
+  765 |           scheduleConfig: {
+  766 |             cooldownPeriod: {
+  767 |               triggerEvent: 'Offer is issued',
+  768 |               value: '2',
+  769 |               unit: 'Days'
+  770 |             }
+  771 |           },
+  772 |           verifyPublished: true
+  773 |         }
+  774 |       );
+  775 |
+  776 |       experienceName = result.experienceName;
+  777 |       logger.info(`Test experience "${experienceName}" created for runtime verification`);
+  778 |       await expect(true).toBeTruthy();
+  779 |     } catch (error) {
+  780 |       logger.error('Failed to create experience:', error);
+  781 |       throw error;
+  782 |     }
+  783 |   });
+  784 |
+  785 |   test('Verify offer for logged-in users and apply offer is clicked on the banner - DesktopWeb', async ({ page }) => {
+  786 |     const actionRenderPage = new ActionRenderPage(page);
+  787 |     const websiteNavigationAndClicksPage = new WebsiteNavigationAndClicksPage(page);
+  788 |
+  789 |     await test.step('Load the site and Add APIkey and NS info and select referrer as Organic Search Google', async () => {
+  790 |       await actionRenderPage.loadWebsite();
+  791 |       await actionRenderPage.addAPIKeyAndNSInfo();
+  792 |       await actionRenderPage.selectReferer(testSuite.usecases.uc4.referrer);
+  793 |       await actionRenderPage.testItButtonClick();
+  794 |       await actionRenderPage.userLogin();
+  795 |     })
+  796 |
+  797 |     await test.step('Peform 5 clicks on the website', async () => {
+  798 |       await websiteNavigationAndClicksPage.viewCategoryClick("Women");
+  799 |       await websiteNavigationAndClicksPage.viewProductClick();
+  800 |       await websiteNavigationAndClicksPage.addToCartClick();
+  801 |       await websiteNavigationAndClicksPage.viewHomeClick();
+  802 |     });
+  803 |
+  804 |     await test.step('Verify banner is rendered', async () => {
+  805 |       const banner = await verifyPillBoxBanner(page);
+  806 |       expect(banner).toBe(true);
+  807 |     });
+  808 |     await test.step('Verify popup banner is rendered', async () => {
+  809 |       const popupBanner = await verifyPopupBannerOnClickOfPillBox(page);
+  810 |       expect(popupBanner).toBe(true);
+  811 |     });
+  812 |
+  813 |     await test.step('Verify popup banner is vanished after clicking on Apply Offer button', async () => {
+  814 |       await actionRenderPage.applyOffer();
+  815 |       await page.waitForTimeout(2000);
+  816 |       const popupBanner = await verifyPopupBannerOnClickOfPillBox(page);
+  817 |       expect(popupBanner).toBe(false);
+  818 |     });
+  819 |
+  820 |     await test.step('Verify banner is not rendered on included page with remaining render frequency', async () => {
+  821 |       await websiteNavigationAndClicksPage.viewProductClick();
+  822 |       const banner = await verifyPillBoxBanner(page);
+  823 |       expect(banner).toBe(false);
+  824 |     });
+  825 |   });
+  826 |
+  827 |   test('Verify offer for logged-in users and apply offer is clicked on the banner - MobileWeb', async ({ browser }) => {
+  828 |     const iPhoneContext = await browserConfig.createDeviceContext(
+  829 |       browser,
+  830 |       TargetDeviceType.MOBILE_WEB,
+  831 |       'iPhone13'
+  832 |     );
+  833 |     const page = await iPhoneContext.newPage();
+  834 |     const actionRenderPage = new ActionRenderPage(page);
+  835 |     const websiteNavigationAndClicksPage = new WebsiteNavigationAndClicksPage(page);
+  836 |
+  837 |     await test.step('Load the site and Add APIkey and NS info and select referrer as Organic Search Google', async () => {
+  838 |       await actionRenderPage.loadWebsite();
+  839 |       await actionRenderPage.addAPIKeyAndNSInfo();
+  840 |       await actionRenderPage.selectReferer(testSuite.usecases.uc4.referrer);
+  841 |       await actionRenderPage.testItButtonClick();
+  842 |       await actionRenderPage.userLogin();
+  843 |     })
+  844 |
+  845 |     await test.step('Peform 5 clicks on the website', async () => {
+  846 |       await websiteNavigationAndClicksPage.viewCategoryClick("Women");
+  847 |       await websiteNavigationAndClicksPage.viewProductClick();
+  848 |       await websiteNavigationAndClicksPage.viewHomeClick();
+  849 |       await websiteNavigationAndClicksPage.viewCategoryClick("Men");
+  850 |
+  851 |     });
+  852 |
+  853 |     await test.step('Verify banner is rendered', async () => {
+  854 |       const banner = await verifyPillBoxBanner(page);
+> 855 |       expect(banner).toBe(true);
+      |                      ^ Error: expect(received).toBe(expected) // Object.is equality
+  856 |     });
+  857 |     await test.step('Verify popup banner is rendered', async () => {
+  858 |       const popupBanner = await verifyPopupBannerOnClickOfPillBox(page);
+  859 |       expect(popupBanner).toBe(true);
+  860 |     });
+  861 |
+  862 |     await test.step('Verify popup banner is vanished after clicking on Apply Offer button', async () => {
+  863 |       await actionRenderPage.applyOffer();
+  864 |       await page.waitForTimeout(2000);
+  865 |       const popupBanner = await verifyPopupBannerOnClickOfPillBox(page);
+  866 |       expect(popupBanner).toBe(false);
+  867 |     });
+  868 |
+  869 |     await test.step('Verify banner is not rendered on included page with remaining render frequency', async () => {
+  870 |       await websiteNavigationAndClicksPage.viewProductClick();
+  871 |       const banner = await verifyPillBoxBanner(page);
+  872 |       expect(banner).toBe(false);
+  873 |     });
+  874 |   });
+  875 | });
+  876 |
+  877 | test.describe.serial(testSuite.usecases.uc5.description, () => {
+  878 |
+  879 |   test.afterAll(async () => {
+  880 |     const browser = await browserConfig.launchForAfterAll();
+  881 |     const context = await browser.newContext({ storageState: storageStatePath });
+  882 |     const page = await context.newPage();
+  883 |
+  884 |     try {
+  885 |       const tearDown = new TearDownActions(page);
+  886 |       await tearDown.deleteExperienceByName(testSuite.usecases.uc5.experienceName);
+  887 |       await tearDown.deleteTriggerByName(testSuite.usecases.uc5.triggerName);
+  888 |       await tearDown.deleteAudienceByName(testSuite.usecases.uc5.triggerName);
+  889 |     } catch (error) {
+  890 |       logger.info('Cleanup failed:', error);
+  891 |     } finally {
+  892 |       await context.close();
+  893 |       await browser.close();
+  894 |     }
+  895 |   });
+  896 |
+  897 |   test('Create & Publish Experience', async ({ authenticatedPage }) => {
+  898 |     try {
+  899 |       logger.info('Starting UC5 execution');
+  900 |
+  901 |       const result = await createBannerExperience(
+  902 |         authenticatedPage,
+  903 |         {
+  904 |           baseConfig: {
+  905 |             name: testSuite.usecases.uc5.experienceName,
+  906 |             audience: {
+  907 |               name: testSuite.usecases.uc5.audienceName,
+  908 |               createNew: false
+  909 |             },
+  910 |             trigger: {
+  911 |               name: testSuite.usecases.uc5.triggerName,
+  912 |               createNew: true,
+  913 |               types: ['page'],
+  914 |               typeConfigs: {
+  915 |                 pageType: {
+  916 |                   includePages: testSuite.usecases.uc5.includedPages
+  917 |                 }
+  918 |               }
+  919 |             }
+  920 |           },
+  921 |           variations: [{
+  922 |             name: "action1",
+  923 |             actionType: "Banner",
+  924 |             deviceConfigs: [{  // Single device config
+  925 |               deviceType: "Desktop",
+  926 |               bannerConfig: {
+  927 |                 textConfig: {
+  928 |                   text: 'Special Offer for You!',
+  929 |                   textColor: '#333333',
+  930 |                   fontSize: '24'
+  931 |                 },
+  932 |                 buttonConfig: {
+  933 |                   text: 'Get Discount',
+  934 |                   backgroundColor: '#0066cc',
+  935 |                   textColor: '#ffffff',
+  936 |                   borderRadius: '4'
+  937 |                 }
+  938 |               },
+  939 |               settings: {
+  940 |                 renderFrequency: testSuite.usecases.uc5.renderFrequency,
+  941 |                 offer: testSuite.usecases.uc5.offer
+  942 |               }
+  943 |             },
+  944 |           {
+  945 |             deviceType: "Mobile",
+  946 |               bannerConfig: {
+  947 |                 textConfig: {
+  948 |                   text: 'Special Offer for You!',
+  949 |                   textColor: '#333333',
+  950 |                   fontSize: '24'
+  951 |                 },
+  952 |                 buttonConfig: {
+  953 |                   text: 'Get Discount',
+  954 |                   backgroundColor: '#0066cc',
+  955 |                   textColor: '#ffffff',
+```

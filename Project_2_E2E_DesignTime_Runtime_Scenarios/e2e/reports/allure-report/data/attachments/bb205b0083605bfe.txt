@@ -1,0 +1,27 @@
+[2025-08-01T06:45:54.055Z] [INFO] Current URL: https://zbui-1.zineone.com/demo-store/
+[2025-08-01T06:45:54.063Z] [INFO] Successfully stored credentials in localStorage
+[2025-08-01T06:45:54.354Z] [INFO] Redirected to: https://zbui-1.zineone.com/demo-store/redirect.html?target=https%3A%2F%2Fzbui-1.zineone.com%2Fdemo-store%2Fhomepage.html%3Futm_source%3Dlinkedin%26utm_medium%3Dsocial&referrer=https%3A%2F%2Fwww.linkedin.com
+[2025-08-01T06:46:01.255Z] [INFO] profileId: 4911828b-2c5b-406f-a3c5-5b76a8d845a1, z1SessionTrackingId: 4911828b-2c5b-406f-a3c5-5b76a8d845a1
+[2025-08-01T06:46:01.255Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:46:04.521Z] [INFO] profileId: 4911828b-2c5b-406f-a3c5-5b76a8d845a1, z1SessionTrackingId: 4911828b-2c5b-406f-a3c5-5b76a8d845a1
+[2025-08-01T06:46:04.521Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:46:07.576Z] [INFO] profileId: 4911828b-2c5b-406f-a3c5-5b76a8d845a1, z1SessionTrackingId: 4911828b-2c5b-406f-a3c5-5b76a8d845a1
+[2025-08-01T06:46:07.576Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:46:10.870Z] [INFO] profileId: 4911828b-2c5b-406f-a3c5-5b76a8d845a1, z1SessionTrackingId: 4911828b-2c5b-406f-a3c5-5b76a8d845a1
+[2025-08-01T06:46:10.870Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:46:18.097Z] [INFO] profileId: 4911828b-2c5b-406f-a3c5-5b76a8d845a1, z1SessionTrackingId: 4911828b-2c5b-406f-a3c5-5b76a8d845a1
+[2025-08-01T06:46:18.097Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:46:27.594Z] [INFO] profileId: 4911828b-2c5b-406f-a3c5-5b76a8d845a1, z1SessionTrackingId: 4911828b-2c5b-406f-a3c5-5b76a8d845a1
+[2025-08-01T06:46:27.594Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:46:34.049Z] [INFO] Fetching experiences for namespace: nexusautomation_com
+[2025-08-01T06:46:34.950Z] [INFO] ✅ Successfully fetched 1 experiences
+[2025-08-01T06:46:35.590Z] [INFO] ✅ Successfully deleted experience with ID: be96e054-f63f-4d88-8c14-903b11cde43c
+[2025-08-01T06:46:35.590Z] [INFO] ✅ Successfully completed experience deletion flow for: UC3 Experience
+[2025-08-01T06:46:35.590Z] [INFO] Fetching triggers for namespace: nexusautomation_com
+[2025-08-01T06:46:35.810Z] [INFO] ✅ Successfully fetched 2 triggers
+[2025-08-01T06:46:36.169Z] [INFO] ✅ Successfully deleted trigger with ID: signal+88d3d74e-a7f1-4986-8bfb-0f4ac7579cb6
+[2025-08-01T06:46:36.169Z] [INFO] ✅ Successfully completed trigger deletion flow for: UC3 Trigger
+[2025-08-01T06:46:36.170Z] [INFO] Fetching audiences for namespace: nexusautomation_com
+[2025-08-01T06:46:36.396Z] [INFO] ✅ Successfully fetched 13 audiences
+[2025-08-01T06:46:36.725Z] [INFO] ✅ Successfully deleted audience with ID: segment+77bdd4fc-0bf3-4af9-9eb6-85501f970343
+[2025-08-01T06:46:36.726Z] [INFO] ✅ Successfully completed audience deletion flow for: UC3 Trigger

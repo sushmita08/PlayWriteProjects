@@ -1,0 +1,7 @@
+TAP version 13
+# Subtest: Offer Management Page Tests
+ok 1 - Offer Management Page Tests
+  ---
+  duration_ms: 0.564917
+  type: 'suite'
+  ...

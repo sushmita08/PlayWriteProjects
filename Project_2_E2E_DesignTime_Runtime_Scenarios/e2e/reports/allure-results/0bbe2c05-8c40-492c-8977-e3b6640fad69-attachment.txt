@@ -1,0 +1,16 @@
+[2025-09-26T10:29:31.491Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-09-26T10:29:36.251Z] [INFO] Current URL: https://zbui-1.zineone.com/demo-store/automation.html
+[2025-09-26T10:29:36.262Z] [INFO] Successfully stored credentials in localStorage
+[2025-09-26T10:29:37.148Z] [INFO] Redirected to: https://zbui-1.zineone.com/demo-store/homepage.html
+[2025-09-26T10:29:54.045Z] [INFO] profileId: b8347756-bea5-419c-b380-8a14a647e026, z1SessionTrackingId: b8347756-bea5-419c-b380-8a14a647e026
+[2025-09-26T10:29:54.045Z] [ERROR] 🎯 Event request not received
+[2025-09-26T10:29:57.273Z] [INFO] profileId: b8347756-bea5-419c-b380-8a14a647e026, z1SessionTrackingId: b8347756-bea5-419c-b380-8a14a647e026
+[2025-09-26T10:29:57.274Z] [ERROR] 🎯 Event request not received
+[2025-09-26T10:30:01.288Z] [INFO] profileId: b8347756-bea5-419c-b380-8a14a647e026, z1SessionTrackingId: b8347756-bea5-419c-b380-8a14a647e026
+[2025-09-26T10:30:01.289Z] [ERROR] 🎯 Event request not received
+[2025-09-26T10:30:04.751Z] [INFO] profileId: b8347756-bea5-419c-b380-8a14a647e026, z1SessionTrackingId: b8347756-bea5-419c-b380-8a14a647e026
+[2025-09-26T10:30:04.752Z] [ERROR] 🎯 Event request not received
+[2025-09-26T10:30:11.903Z] [INFO] Fetching experiences for namespace: nexusautomation_com
+[2025-09-26T10:30:13.257Z] [INFO] ✅ Successfully fetched 2 experiences
+[2025-09-26T10:30:13.257Z] [ERROR] ❌ Failed to delete experience: Error: Experience with name UC2 Experience not found
+[2025-09-26T10:30:13.258Z] [INFO] Cleanup failed: Experience with name UC2 Experience not found

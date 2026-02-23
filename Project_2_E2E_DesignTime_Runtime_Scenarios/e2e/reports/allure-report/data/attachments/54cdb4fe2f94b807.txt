@@ -1,0 +1,75 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: UC4: Target logged-in users based on Catalog and Activity Trigger (Viewed Home, Viewed Product at least 1), and verify if Apply Offer is clicked on the banner >> Create & Publish Experience
+- Location: /Users/zineone/nexus-fe/c2-frontend/e2e/tests/runtime/uatUsecases.spec.ts:672:3
+
+# Error details
+
+```
+TimeoutError: page.waitForSelector: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('h1, h2, h3, h4, h5, h6') to be visible
+
+    at ExperiencesPage.waitForPageToLoad (/Users/zineone/nexus-fe/c2-frontend/e2e/pages/ExperiencesPage.ts:41:21)
+    at navigateToCreateExperience (/Users/zineone/nexus-fe/c2-frontend/e2e/actions/design-time/createExperience.ts:38:25)
+    at createBannerExperience (/Users/zineone/nexus-fe/c2-frontend/e2e/steps/createBannerExperience.ts:69:33)
+    at /Users/zineone/nexus-fe/c2-frontend/e2e/tests/runtime/uatUsecases.spec.ts:676:22
+```
+
+# Test source
+
+```ts
+   1 | import { Page, Locator, expect } from '@playwright/test';
+   2 | import logger from '@e2e/utils/logger';
+   3 |
+   4 | export class ExperiencesPage {
+   5 |   readonly page: Page;
+   6 |   readonly experienceHeading: Locator;
+   7 |   readonly createExperienceButton: Locator;
+   8 |   readonly calendarIcon: Locator;
+   9 |   readonly thisWeekButton: Locator;
+  10 |
+  11 |   constructor(page: Page) {
+  12 |     this.page = page;
+  13 |     this.experienceHeading = page.getByRole('button', { name: 'Experiences' ,exact: true }).first();
+  14 |     this.createExperienceButton = page.getByRole('button', { name: 'Create Experiences', exact: true }).first();
+  15 |     this.calendarIcon = page.getByTestId('CalendarMonthIcon');
+  16 |     this.thisWeekButton = page.getByRole('button', { name: 'This Week' });
+  17 |   }
+  18 |
+  19 |   async navigateToExperience() {
+  20 |     await this.experienceHeading.click();
+  21 |     logger.info('Navigated to Experiences page.');
+  22 |   }
+  23 |
+  24 |   async createExperience() {
+  25 |     await this.createExperienceButton.click();
+  26 |     logger.info('Clicked Create Experience button.');
+  27 |   }
+  28 |
+  29 |   async openCalendar() {
+  30 |     await this.calendarIcon.click();
+  31 |     logger.info('Clicked Calendar icon.');
+  32 |   }
+  33 |
+  34 |   async selectThisWeek() {
+  35 |     await this.thisWeekButton.click();
+  36 |     logger.info('Selected "This Week" from Calendar.');
+  37 |   }
+  38 |   
+  39 |   async waitForPageToLoad() {
+  40 |     logger.info('Waiting for Experiences page to load');
+> 41 |     await this.page.waitForSelector('h1, h2, h3, h4, h5, h6', { timeout: 10000 });
+     |                     ^ TimeoutError: page.waitForSelector: Timeout 10000ms exceeded.
+  42 |     await this.page.waitForLoadState('networkidle');
+  43 |     logger.info('Experiences page loaded');
+  44 |   }
+  45 | }
+  46 |
+```

@@ -1,0 +1,19 @@
+[2025-09-29T12:15:08.853Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-09-29T12:15:10.158Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-09-29T12:15:12.668Z] [INFO] Starting UC10 execution
+[2025-09-29T12:15:12.668Z] [INFO] Starting banner experience creation workflow
+[2025-09-29T12:15:12.668Z] [INFO] Navigating to create a new experience
+[2025-09-29T12:15:16.165Z] [INFO] Waiting for Experiences page to load
+[2025-09-29T12:15:16.239Z] [INFO] Experiences page loaded
+[2025-09-29T12:15:16.363Z] [INFO] Navigated to Experiences page.
+[2025-09-29T12:15:16.458Z] [INFO] Clicked Create Experience button.
+[2025-09-29T12:15:16.458Z] [INFO] Started creating a new experience
+[2025-09-29T12:15:16.458Z] [INFO] Configuring experience target tab with name: UC10 Experience
+[2025-09-29T12:15:23.947Z] [ERROR] Failed to create experience: locator.fill: Target page, context or browser has been closed
+Call log:
+  - waiting for getByLabel('Experience Name')
+
+[2025-09-29T12:15:24.653Z] [INFO] Fetching experiences for namespace: nexusautomation_com
+[2025-09-29T12:15:25.607Z] [INFO] ✅ Successfully fetched 2 experiences
+[2025-09-29T12:15:25.608Z] [ERROR] ❌ Failed to delete experience: Error: Experience with name UC10 Experience not found
+[2025-09-29T12:15:25.609Z] [INFO] Cleanup failed: Experience with name UC10 Experience not found

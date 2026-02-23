@@ -1,0 +1,226 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: UC5: Target Audience on basis of combinations of Organic Search, Google Ads, Social Media, Catalog, and Other URLs >> Verify banner is rendered for Different Referrers and Catalog - DesktopWeb
+- Location: /Users/zineone/nexus-fe/c2-frontend/e2e/tests/runtime/uatUsecases.spec.ts:988:3
+
+# Error details
+
+```
+Error: locator.selectOption: Target page, context or browser has been closed
+Call log:
+  - waiting for locator('#trafficSource')
+
+    at ActionRenderPage.selectReferer (/Users/zineone/nexus-fe/c2-frontend/e2e/pages/ActionRenderPage.ts:41:63)
+    at /Users/zineone/nexus-fe/c2-frontend/e2e/tests/runtime/uatUsecases.spec.ts:1008:30
+    at /Users/zineone/nexus-fe/c2-frontend/e2e/tests/runtime/uatUsecases.spec.ts:1005:5
+```
+
+# Page snapshot
+
+```yaml
+- heading "Website Traffic Simulator" [level=1]
+- subscript: Internal tool to mimic individual user traffic to our demo store from ads, search engines, or social media.
+- text: API Key
+- superscript: "*"
+- textbox "Enter API key": zbui-1-c3@0c6eb2c5-3d73-4b10-be7c-d34f216d71d2Z12609881031341619009
+- text: Namespace
+- superscript: "*"
+- 'textbox "Enter Namespace. Example: newbalance.ca"': nexusautomation.com
+- text: Traffic Source
+- superscript: "*"
+- combobox:
+  - listbox:
+    - option "Select Traffic Source" [selected]
+- text: UTM Params
+- paragraph: Source
+- combobox:
+  - listbox:
+    - option "Select Source" [selected]
+- paragraph: Medium
+- combobox:
+  - listbox:
+    - option "Select Medium" [selected]
+- paragraph: Campaign
+- combobox:
+  - listbox:
+    - option "Select Campaign" [selected]
+- paragraph: Term
+- combobox:
+  - listbox:
+    - option "Select Term" [selected]
+- paragraph: Content
+- combobox:
+  - listbox:
+    - option "Select Content" [selected]
+- text: Integration Params
+- combobox:
+  - listbox:
+    - option "Select parameter" [selected]
+- textbox "Enter Value"
+- button "Add" [disabled]
+- button "Clear history"
+- button "Launch App"
+- heading "Results" [level=2]
+- text: "Setting up the demo app... Ready to test! Next step: Enter your API key and namespace, then click \"Launch App\" to get started."
+- heading "How to Use This Tool" [level=3]
+- paragraph: 1. Provide the API key and namespace information.
+- paragraph: 2. Choose where visitors are coming from (e.g., Google Ads).
+- paragraph: 3. [Optional] Choose UTM/Integration parameters to add more context to visitor traffic.
+- paragraph: 4. Click "Launch App" to create a link and open it in a new tab.
+- paragraph: 5. You will be taken to the demo website. If provided, the system will notice the source.
+- paragraph: 6. Check the website or our offer system to see if it worked. If something’s off, tell the tech team!
+- paragraph: 7. [Optional] Clear the history to start a new test environment and to emulate a new visitor.
+```
+
+# Test source
+
+```ts
+   1 | import logger from '../utils/logger';
+   2 | import { Page } from '@playwright/test';
+   3 | import { getEnv } from '../config/env';
+   4 | import { generateRandomValue } from '../utils/miscellaneous';
+   5 | import testSuite from '@e2e/fixtures/testData/uat/testSuite.json' assert { type: 'json' };
+   6 |
+   7 | let wsBannerData: any;
+   8 | let eventData: any;
+   9 | const loadTimeout: number = testSuite.globalSettings.waitTimeout;
+   10 | const scheduleExperienceTimeout: number = testSuite.globalSettings.scheduleExperienceTimeout;//1min
+   11 | const userRoundTripTime: number[] = [];
+   12 |
+   13 |
+   14 | export class ActionRenderPage {
+   15 |     private readonly page: Page;
+   16 |     private readonly env = getEnv();
+   17 |     public userId: string;
+   18 |     public startTime: number;
+   19 |     public endTime: number;
+   20 |     private readonly selectors = {
+   21 |         trafficSource: '#trafficSource',
+   22 |         testItButton: 'button[onclick="simulateTraffic()"]',
+   23 |         homeLogo: 'img[alt="Session AI Demo Store"]',
+   24 |         productCard: '#card1',
+   25 |         productColor: '.productColour',
+   26 |         cartCount: '#cartCount',
+   27 |         applyOfferButton: '.si-offer-btn',
+   28 |         userLoginButton: '#signIn',
+   29 |         customReferrer: '#referrerInput',
+   30 |         pillBoxBannerText: '.si-msg1.si-fx-center'
+   31 |     };
+   32 |
+   33 |     constructor(page: Page) {
+   34 |         this.page = page;
+   35 |     }
+   36 |
+   37 |     /**
+   38 |      * Selects a referer from the dropdown.
+   39 |      */
+   40 |     async selectReferer(referer: string): Promise<void> {
+>  41 |         await this.page.locator(this.selectors.trafficSource).selectOption(referer);
+      |                                                               ^ Error: locator.selectOption: Target page, context or browser has been closed
+   42 |         }
+   43 |
+   44 |     async enterCustomReferrer(referrer: string): Promise<void> {
+   45 |         await this.page.locator(this.selectors.customReferrer).fill(referrer);
+   46 |     }
+   47 |
+   48 |     /**
+   49 |      * Clicks the 'Test It' button and waits for navigation.
+   50 |      */
+   51 |     async testItButtonClick(): Promise<void> {
+   52 |         await this.page.locator(this.selectors.testItButton).click();
+   53 |         logger.info(`Redirected to: ${this.page.url()}`);
+   54 |         await this.page.waitForLoadState('networkidle');
+   55 |         await this.page.waitForTimeout(loadTimeout);
+   56 |     }
+   57 |
+   58 |     /**
+   59 |      * Loads the website and waits for it to be ready.
+   60 |      */
+   61 |     async loadWebsite(): Promise<void> {
+   62 |         await this.page.goto(`${this.env.webAppURL}`, {
+   63 |             timeout: 30000,
+   64 |             waitUntil: 'networkidle'
+   65 |         });
+   66 |         await this.page.waitForLoadState('networkidle');
+   67 |     }
+   68 |
+   69 |     /**
+   70 |      * Adds API key and NS info to localStorage and sets up WebSocket listener.
+   71 |      */
+   72 |     async addAPIKeyAndNSInfo(): Promise<void> {
+   73 |         const currentUrl = this.page.url();
+   74 |         logger.info(`Current URL: ${currentUrl}`);
+   75 |
+   76 |         await this.page.evaluate(({ apiKey, nsInfo }) => {
+   77 |             localStorage.setItem('APIKey', apiKey);
+   78 |             localStorage.setItem('NSInfo', nsInfo);
+   79 |         }, { apiKey: this.env.apiKey, nsInfo: this.env.nsInfo });
+   80 |
+   81 |         logger.info('Successfully stored credentials in localStorage');
+   82 |         this.addEventListner();
+   83 |         this.addWSListener();
+   84 |     }
+   85 |
+   86 |     /**
+   87 |      * Adds a WebSocket listener to capture banner data.
+   88 |      */
+   89 |     private addWSListener(): void {
+   90 |         this.page.on('websocket', ws => {
+   91 |             ws.on('framereceived', frame => {
+   92 |                 const payloadStr = typeof frame.payload === 'string'
+   93 |                     ? frame.payload
+   94 |                     : Buffer.isBuffer(frame.payload)
+   95 |                         ? frame.payload.toString()
+   96 |                         : '';
+   97 |                 if (payloadStr.includes('message')) {
+   98 |                     wsBannerData = payloadStr;
+   99 |                 }
+  100 |             });
+  101 |         });
+  102 |     }
+  103 |
+  104 |     /**
+  105 |      * Returns the last received WebSocket banner data.
+  106 |      */
+  107 |     async getWSBannerData(): Promise<string | undefined> {
+  108 |         return wsBannerData;
+  109 |     }
+  110 |
+  111 |     /**
+  112 |      * Adds an event listener to capture event data.
+  113 |      */
+  114 |     private addEventListner(): void {
+  115 |         this.page.on('request', (request) => {
+  116 |             const url = request.url();
+  117 |             if (url.includes('/event')) {
+  118 |                 eventData = request.postData();
+  119 |             }
+  120 |           });
+  121 |     }
+  122 |
+  123 |     /**
+  124 |      * Returns the last received event data.
+  125 |      */
+  126 |     async getEventData(): Promise<string | undefined> {
+  127 |         return eventData;
+  128 |     }
+  129 |     /**
+  130 |      * Clicks the landing page link and reloads API key and NS info.
+  131 |      */
+  132 |     async clickOnLandingPage(): Promise<void> {
+  133 |         await this.page.locator('a[href="index.html"]').click();
+  134 |         await this.page.waitForLoadState('networkidle');
+  135 |         await this.addAPIKeyAndNSInfo();
+  136 |     }
+  137 |
+  138 |     async closeClickOnPopupBanner(): Promise<void> {
+  139 |         await this.page.locator('//div[@class="si-pos-relative si-container si-cols-nowrap-around si-fx-center si-cols-spacing si-anim-fade-center ?{cls}"]//div[@class="si-close-btn-container"]').click();
+  140 |         await this.page.waitForTimeout(loadTimeout);
+  141 |     }
+```

@@ -1,0 +1,10 @@
+TAP version 13
+# Subtest: Offer Management Page Tests
+ok 1 - Offer Management Page Tests
+  ---
+  duration_ms: 0.660875
+  type: 'suite'
+  ...
+[2025-09-19T08:38:35.699Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-09-19T08:38:36.926Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-09-19T08:38:43.135Z] [INFO] ✅ Authentication successful: Creating OfferManagementPage

@@ -1,0 +1,26 @@
+[2025-08-01T07:03:37.568Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-01T07:03:42.396Z] [INFO] Current URL: https://zbui-1.zineone.com/demo-store/
+[2025-08-01T07:03:42.403Z] [INFO] Successfully stored credentials in localStorage
+[2025-08-01T07:03:42.710Z] [INFO] Redirected to: https://zbui-1.zineone.com/demo-store/redirect.html?target=https%3A%2F%2Fzbui-1.zineone.com%2Fdemo-store%2Fhomepage.html&referrer=https%3A%2F%2Fwww.google.com
+[2025-08-01T07:03:54.525Z] [INFO] profileId: 8de2958e-407b-4afa-8f59-7f762bacd111, z1SessionTrackingId: 8de2958e-407b-4afa-8f59-7f762bacd111
+[2025-08-01T07:03:54.525Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:03:57.583Z] [INFO] profileId: 8de2958e-407b-4afa-8f59-7f762bacd111, z1SessionTrackingId: 8de2958e-407b-4afa-8f59-7f762bacd111
+[2025-08-01T07:03:57.583Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:04:01.582Z] [INFO] profileId: 8de2958e-407b-4afa-8f59-7f762bacd111, z1SessionTrackingId: 8de2958e-407b-4afa-8f59-7f762bacd111
+[2025-08-01T07:04:01.582Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:04:05.331Z] [INFO] profileId: 8de2958e-407b-4afa-8f59-7f762bacd111, z1SessionTrackingId: 8de2958e-407b-4afa-8f59-7f762bacd111
+[2025-08-01T07:04:05.331Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:04:11.456Z] [INFO] profileId: 8de2958e-407b-4afa-8f59-7f762bacd111, z1SessionTrackingId: 8de2958e-407b-4afa-8f59-7f762bacd111
+[2025-08-01T07:04:11.456Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:04:18.417Z] [INFO] Ending current session: nexusautomation_com
+[2025-08-01T07:04:19.396Z] [INFO] ✅ Successfully ended session
+[2025-08-01T07:04:19.451Z] [INFO] profileId: 8de2958e-407b-4afa-8f59-7f762bacd111, z1SessionTrackingId: 8de2958e-407b-4afa-8f59-7f762bacd111
+[2025-08-01T07:04:19.451Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:04:23.928Z] [INFO] profileId: 8de2958e-407b-4afa-8f59-7f762bacd111, z1SessionTrackingId: 8de2958e-407b-4afa-8f59-7f762bacd111
+[2025-08-01T07:04:23.928Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:04:27.019Z] [INFO] profileId: 8de2958e-407b-4afa-8f59-7f762bacd111, z1SessionTrackingId: 8de2958e-407b-4afa-8f59-7f762bacd111
+[2025-08-01T07:04:27.020Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:04:30.972Z] [INFO] profileId: 8de2958e-407b-4afa-8f59-7f762bacd111, z1SessionTrackingId: 8de2958e-407b-4afa-8f59-7f762bacd111
+[2025-08-01T07:04:30.972Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:04:34.029Z] [INFO] profileId: 8de2958e-407b-4afa-8f59-7f762bacd111, z1SessionTrackingId: 8de2958e-407b-4afa-8f59-7f762bacd111
+[2025-08-01T07:04:34.029Z] [ERROR] 🎯 Event request not received

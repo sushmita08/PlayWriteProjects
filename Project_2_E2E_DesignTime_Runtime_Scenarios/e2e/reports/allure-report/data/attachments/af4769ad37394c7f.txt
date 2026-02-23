@@ -1,0 +1,91 @@
+[2025-08-01T06:42:12.163Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-01T06:42:12.257Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-01T06:42:14.325Z] [INFO] Starting UC2 execution
+[2025-08-01T06:42:14.325Z] [INFO] Starting banner experience creation workflow
+[2025-08-01T06:42:14.325Z] [INFO] Navigating to create a new experience
+[2025-08-01T06:42:15.994Z] [INFO] Waiting for Experiences page to load
+[2025-08-01T06:42:16.053Z] [INFO] Experiences page loaded
+[2025-08-01T06:42:16.144Z] [INFO] Navigated to Experiences page.
+[2025-08-01T06:42:16.195Z] [INFO] Clicked Create Experience button.
+[2025-08-01T06:42:16.195Z] [INFO] Started creating a new experience
+[2025-08-01T06:42:16.195Z] [INFO] Configuring experience target tab with name: UC2 Experience
+[2025-08-01T06:42:17.553Z] [INFO] Entered experience name: UC2 Experience
+[2025-08-01T06:42:17.553Z] [INFO] Handling trigger selection: UC2 Trigger (Create New: true)
+[2025-08-01T06:42:17.610Z] [INFO] Clicked Create Trigger button
+[2025-08-01T06:42:17.615Z] [INFO] Filling trigger form with name: UC2 Trigger
+[2025-08-01T06:42:18.136Z] [INFO] Selecting trigger type: page
+[2025-08-01T06:42:18.217Z] [INFO] Configuring page type trigger
+[2025-08-01T06:42:21.279Z] [INFO] Trigger form filled and saved
+[2025-08-01T06:42:22.172Z] [INFO] Verified trigger UC2 Trigger is selected
+[2025-08-01T06:42:23.339Z] [INFO] Verified audience UC2 Audience is selected
+[2025-08-01T06:42:23.339Z] [INFO] Selected audience: UC2 Audience
+[2025-08-01T06:42:23.339Z] [INFO] Experience target tab configured with name: UC2 Experience
+[2025-08-01T06:42:23.339Z] [INFO] Initializing Action tab navigation
+[2025-08-01T06:42:23.405Z] [INFO] Clicked Action tab button
+[2025-08-01T06:42:23.405Z] [INFO] Action tab navigation complete
+[2025-08-01T06:42:23.405Z] [INFO] Configuring action variation 0
+[2025-08-01T06:42:23.449Z] [INFO] Set allocation to: 0
+[2025-08-01T06:42:23.516Z] [INFO] Selected Desktop device type
+[2025-08-01T06:42:23.517Z] [INFO] Configuring banner for Desktop
+[2025-08-01T06:42:23.517Z] [INFO] Adding and configuring container element
+[2025-08-01T06:42:23.578Z] [INFO] Added container element
+[2025-08-01T06:42:23.912Z] [INFO] Set background color to: #f5f5f5
+[2025-08-01T06:42:24.028Z] [INFO] Set border color to: #dddddd
+[2025-08-01T06:42:24.042Z] [INFO] Set border width to: 2
+[2025-08-01T06:42:24.057Z] [INFO] Set border radius to: 8
+[2025-08-01T06:42:24.099Z] [INFO] Clicked Apply button
+[2025-08-01T06:42:24.099Z] [INFO] Container element added and configured
+[2025-08-01T06:42:24.100Z] [INFO] Adding and configuring text element
+[2025-08-01T06:42:24.155Z] [INFO] Added text element
+[2025-08-01T06:42:24.422Z] [INFO] Set text to: Runtime Verification
+[2025-08-01T06:42:24.437Z] [INFO] Set text color to: #333333
+[2025-08-01T06:42:24.449Z] [INFO] Set font size to: 20
+[2025-08-01T06:42:24.507Z] [INFO] Clicked Apply button
+[2025-08-01T06:42:24.507Z] [INFO] Main text element configured
+[2025-08-01T06:42:24.507Z] [INFO] Text element(s) configuration completed
+[2025-08-01T06:42:25.446Z] [INFO] Set render frequency to: 3
+[2025-08-01T06:42:25.519Z] [INFO] Set close threshold to: 1
+[2025-08-01T06:42:27.716Z] [INFO] Selected offer: 10% off
+[2025-08-01T06:42:27.716Z] [INFO] Completed configuring banner for Desktop
+[2025-08-01T06:42:27.760Z] [INFO] Selected Mobile device type
+[2025-08-01T06:42:27.761Z] [INFO] Configuring banner for Mobile
+[2025-08-01T06:42:27.761Z] [INFO] Adding and configuring container element
+[2025-08-01T06:42:27.812Z] [INFO] Added container element
+[2025-08-01T06:42:28.124Z] [INFO] Set background color to: #f5f5f5
+[2025-08-01T06:42:28.269Z] [INFO] Set border color to: #dddddd
+[2025-08-01T06:42:28.285Z] [INFO] Set border width to: 2
+[2025-08-01T06:42:28.298Z] [INFO] Set border radius to: 8
+[2025-08-01T06:42:28.346Z] [INFO] Clicked Apply button
+[2025-08-01T06:42:28.346Z] [INFO] Container element added and configured
+[2025-08-01T06:42:28.346Z] [INFO] Adding and configuring text element
+[2025-08-01T06:42:28.393Z] [INFO] Added text element
+[2025-08-01T06:42:28.812Z] [INFO] Set text to: Runtime Verification-Mobile
+[2025-08-01T06:42:28.828Z] [INFO] Set text color to: #333333
+[2025-08-01T06:42:28.838Z] [INFO] Set font size to: 20
+[2025-08-01T06:42:28.875Z] [INFO] Clicked Apply button
+[2025-08-01T06:42:28.875Z] [INFO] Main text element configured
+[2025-08-01T06:42:28.875Z] [INFO] Text element(s) configuration completed
+[2025-08-01T06:42:29.813Z] [INFO] Set render frequency to: 3
+[2025-08-01T06:42:29.897Z] [INFO] Set close threshold to: 1
+[2025-08-01T06:42:32.058Z] [INFO] Selected offer: 10% off
+[2025-08-01T06:42:32.058Z] [INFO] Completed configuring banner for Mobile
+[2025-08-01T06:42:32.058Z] [INFO] Completed configuring variation 0
+[2025-08-01T06:42:32.058Z] [INFO] Navigating to Schedule tab
+[2025-08-01T06:42:32.134Z] [INFO] Clicked Schedule tab button
+[2025-08-01T06:42:32.134Z] [INFO] Navigated to Schedule tab
+[2025-08-01T06:42:32.134Z] [INFO] Configuring schedule
+[2025-08-01T06:42:32.134Z] [INFO] Configuring cooldown period: 1 Days after Offer is issued
+[2025-08-01T06:42:32.199Z] [INFO] Set cooldown period to: Offer is issued
+[2025-08-01T06:42:32.244Z] [INFO] Set cooldown duration to: 1
+[2025-08-01T06:42:32.590Z] [INFO] Set cooldown unit to: Days
+[2025-08-01T06:42:32.590Z] [INFO] Cooldown period configured
+[2025-08-01T06:42:32.590Z] [INFO] Schedule configured
+[2025-08-01T06:42:32.590Z] [INFO] Publishing experience
+[2025-08-01T06:42:33.552Z] [INFO] Clicked Publish button
+[2025-08-01T06:42:33.601Z] [INFO] Experience published successfully
+[2025-08-01T06:42:33.601Z] [INFO] Verifying that experience "UC2 Experience" is published
+[2025-08-01T06:42:33.609Z] [INFO] Verifying that experience "UC2 Experience" exists in the list
+[2025-08-01T06:42:37.520Z] [INFO] Experience "UC2 Experience" found in the list
+[2025-08-01T06:42:39.593Z] [INFO] Experience "UC2 Experience" is published successfully
+[2025-08-01T06:42:39.593Z] [INFO] Banner experience "UC2 Experience" created successfully
+[2025-08-01T06:42:39.594Z] [INFO] Test experience "UC2 Experience" created for runtime verification

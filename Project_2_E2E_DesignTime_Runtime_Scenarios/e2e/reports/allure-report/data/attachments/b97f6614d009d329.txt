@@ -1,0 +1,65 @@
+[2025-08-28T06:39:13.136Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-28T06:39:13.233Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-28T06:39:15.266Z] [INFO] Starting UC10 execution
+[2025-08-28T06:39:15.267Z] [INFO] Starting banner experience creation workflow
+[2025-08-28T06:39:15.267Z] [INFO] Navigating to create a new experience
+[2025-08-28T06:39:18.061Z] [INFO] Waiting for Experiences page to load
+[2025-08-28T06:39:18.125Z] [INFO] Experiences page loaded
+[2025-08-28T06:39:18.261Z] [INFO] Navigated to Experiences page.
+[2025-08-28T06:39:18.304Z] [INFO] Clicked Create Experience button.
+[2025-08-28T06:39:18.304Z] [INFO] Started creating a new experience
+[2025-08-28T06:39:18.304Z] [INFO] Configuring experience target tab with name: UC10 Experience
+[2025-08-28T06:39:19.654Z] [INFO] Entered experience name: UC10 Experience
+[2025-08-28T06:39:19.654Z] [INFO] Handling trigger selection: UC10 trigger (Create New: true)
+[2025-08-28T06:39:19.720Z] [INFO] Clicked Create Trigger button
+[2025-08-28T06:39:19.720Z] [INFO] Filling trigger form with name: UC10 trigger
+[2025-08-28T06:39:20.254Z] [INFO] Selecting trigger type: page
+[2025-08-28T06:39:20.312Z] [INFO] Configuring page type trigger
+[2025-08-28T06:39:22.732Z] [INFO] Selecting trigger type: prediction
+[2025-08-28T06:39:22.800Z] [INFO] Configuring prediction type trigger
+[2025-08-28T06:39:23.938Z] [INFO] Selecting trigger type: userActivity
+[2025-08-28T06:39:24.035Z] [INFO] Configuring user activity trigger
+[2025-08-28T06:39:27.075Z] [INFO] Trigger form filled and saved
+[2025-08-28T06:39:27.993Z] [INFO] Verified trigger UC10 trigger is selected
+[2025-08-28T06:39:29.140Z] [INFO] Verified audience UC10 Audience is selected
+[2025-08-28T06:39:29.140Z] [INFO] Selected audience: UC10 Audience
+[2025-08-28T06:39:29.140Z] [INFO] Experience target tab configured with name: UC10 Experience
+[2025-08-28T06:39:29.140Z] [INFO] Initializing Action tab navigation
+[2025-08-28T06:39:29.215Z] [INFO] Clicked Action tab button
+[2025-08-28T06:39:29.215Z] [INFO] Action tab navigation complete
+[2025-08-28T06:39:29.215Z] [INFO] Configuring action variation 0
+[2025-08-28T06:39:29.265Z] [INFO] Set allocation to: 0
+[2025-08-28T06:39:29.343Z] [INFO] Selected Desktop device type
+[2025-08-28T06:39:29.344Z] [INFO] Configuring banner for Desktop
+[2025-08-28T06:39:29.344Z] [INFO] Adding and configuring container element
+[2025-08-28T06:40:43.251Z] [ERROR] Failed to create experience: locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for getByTestId('banner-editor-container-2').getByText('+ Special Offer 20% OFF All')
+    - locator resolved to <div data-editable="container" class="si-container si-cols-nowrap-around si-fx-center si-cols-spacing si-user-selected-position ?{cls}">…</div>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    142 × waiting for element to be visible, enabled and stable
+        - element is not visible
+      - retrying click action
+        - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+
+[2025-08-28T06:40:43.794Z] [INFO] Fetching experiences for namespace: nexusautomation_com
+[2025-08-28T06:40:44.712Z] [INFO] ✅ Successfully fetched 1 experiences
+[2025-08-28T06:40:45.023Z] [INFO] ✅ Successfully deleted experience with ID: 41a5213f-cfd5-4b8b-a73d-a9a988fe50cf
+[2025-08-28T06:40:45.023Z] [INFO] ✅ Successfully completed experience deletion flow for: UC10 Experience
+[2025-08-28T06:40:45.024Z] [INFO] Fetching triggers for namespace: nexusautomation_com
+[2025-08-28T06:40:45.254Z] [INFO] ✅ Successfully fetched 3 triggers
+[2025-08-28T06:40:45.514Z] [INFO] ✅ Successfully deleted trigger with ID: signal+d15ff9fc-7d33-44b0-ad01-26ef7af098e1
+[2025-08-28T06:40:45.514Z] [INFO] ✅ Successfully completed trigger deletion flow for: UC10 trigger
+[2025-08-28T06:40:45.515Z] [INFO] Fetching audiences for namespace: nexusautomation_com
+[2025-08-28T06:40:45.750Z] [INFO] ✅ Successfully fetched 14 audiences
+[2025-08-28T06:40:46.003Z] [INFO] ✅ Successfully deleted audience with ID: segment+8b041544-0603-4bde-b202-43b2ce5cfb56
+[2025-08-28T06:40:46.004Z] [INFO] ✅ Successfully completed audience deletion flow for: UC10 trigger

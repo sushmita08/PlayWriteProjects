@@ -1,0 +1,95 @@
+[2025-08-01T07:05:47.429Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-01T07:05:47.500Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-01T07:05:53.444Z] [INFO] Starting UC11 execution
+[2025-08-01T07:05:53.447Z] [INFO] Starting banner experience creation workflow
+[2025-08-01T07:05:53.447Z] [INFO] Navigating to create a new experience
+[2025-08-01T07:05:56.849Z] [INFO] Waiting for Experiences page to load
+[2025-08-01T07:05:56.897Z] [INFO] Experiences page loaded
+[2025-08-01T07:05:56.997Z] [INFO] Navigated to Experiences page.
+[2025-08-01T07:05:57.043Z] [INFO] Clicked Create Experience button.
+[2025-08-01T07:05:57.043Z] [INFO] Started creating a new experience
+[2025-08-01T07:05:57.043Z] [INFO] Configuring experience target tab with name: UC11 Experience
+[2025-08-01T07:05:58.431Z] [INFO] Entered experience name: UC11 Experience
+[2025-08-01T07:05:58.431Z] [INFO] Handling trigger selection: UC11 trigger (Create New: true)
+[2025-08-01T07:05:58.497Z] [INFO] Clicked Create Trigger button
+[2025-08-01T07:05:58.497Z] [INFO] Filling trigger form with name: UC11 trigger
+[2025-08-01T07:05:59.027Z] [INFO] Selecting trigger type: page
+[2025-08-01T07:05:59.093Z] [INFO] Configuring page type trigger
+[2025-08-01T07:06:00.358Z] [INFO] Selecting trigger type: userActivity
+[2025-08-01T07:06:00.428Z] [INFO] Configuring user activity trigger
+[2025-08-01T07:06:03.362Z] [INFO] Selecting trigger type: sessionActivity
+[2025-08-01T07:06:03.463Z] [INFO] Configuring session activity trigger
+[2025-08-01T07:06:03.772Z] [INFO] Trigger form filled and saved
+[2025-08-01T07:06:04.655Z] [INFO] Verified trigger UC11 trigger is selected
+[2025-08-01T07:06:05.814Z] [INFO] Verified audience UC1 Audience is selected
+[2025-08-01T07:06:05.814Z] [INFO] Selected audience: UC1 Audience
+[2025-08-01T07:06:05.814Z] [INFO] Experience target tab configured with name: UC11 Experience
+[2025-08-01T07:06:05.814Z] [INFO] Initializing Action tab navigation
+[2025-08-01T07:06:05.884Z] [INFO] Clicked Action tab button
+[2025-08-01T07:06:05.885Z] [INFO] Action tab navigation complete
+[2025-08-01T07:06:05.885Z] [INFO] Configuring action variation 0
+[2025-08-01T07:06:05.923Z] [INFO] Set allocation to: 0
+[2025-08-01T07:06:05.998Z] [INFO] Selected Desktop device type
+[2025-08-01T07:06:05.999Z] [INFO] Configuring banner for Desktop
+[2025-08-01T07:06:05.999Z] [INFO] Adding and configuring text element
+[2025-08-01T07:06:06.074Z] [INFO] Added text element
+[2025-08-01T07:06:06.347Z] [INFO] Set text to: Welcome Back!
+[2025-08-01T07:06:06.359Z] [INFO] Set text color to: #333333
+[2025-08-01T07:06:06.371Z] [INFO] Set font size to: 24
+[2025-08-01T07:06:06.422Z] [INFO] Clicked Apply button
+[2025-08-01T07:06:06.422Z] [INFO] Main text element configured
+[2025-08-01T07:06:06.422Z] [INFO] Text element(s) configuration completed
+[2025-08-01T07:06:06.422Z] [INFO] Adding and configuring button element
+[2025-08-01T07:06:06.486Z] [INFO] Added button element
+[2025-08-01T07:06:06.767Z] [INFO] Set button text to: Get Member Discount
+[2025-08-01T07:06:06.871Z] [INFO] Set background color to: #0066cc
+[2025-08-01T07:06:06.888Z] [INFO] Set text color to: #ffffff
+[2025-08-01T07:06:06.911Z] [INFO] Set border radius to: 4
+[2025-08-01T07:06:06.977Z] [INFO] Clicked Apply button
+[2025-08-01T07:06:06.977Z] [INFO] Button element added and configured
+[2025-08-01T07:06:07.907Z] [INFO] Set render frequency to: 3
+[2025-08-01T07:06:07.982Z] [INFO] Set close threshold to: 2
+[2025-08-01T07:06:10.188Z] [INFO] Selected offer: 10% off
+[2025-08-01T07:06:10.188Z] [INFO] Completed configuring banner for Desktop
+[2025-08-01T07:06:10.241Z] [INFO] Selected Mobile device type
+[2025-08-01T07:06:10.242Z] [INFO] Configuring banner for Mobile
+[2025-08-01T07:06:10.242Z] [INFO] Adding and configuring text element
+[2025-08-01T07:06:10.289Z] [INFO] Added text element
+[2025-08-01T07:06:10.613Z] [INFO] Set text to: Welcome Back!
+[2025-08-01T07:06:10.641Z] [INFO] Set text color to: #333333
+[2025-08-01T07:06:10.668Z] [INFO] Set font size to: 24
+[2025-08-01T07:06:10.706Z] [INFO] Clicked Apply button
+[2025-08-01T07:06:10.706Z] [INFO] Main text element configured
+[2025-08-01T07:06:10.706Z] [INFO] Text element(s) configuration completed
+[2025-08-01T07:06:10.706Z] [INFO] Adding and configuring button element
+[2025-08-01T07:06:10.759Z] [INFO] Added button element
+[2025-08-01T07:06:11.062Z] [INFO] Set button text to: Get Member Discount
+[2025-08-01T07:06:11.174Z] [INFO] Set background color to: #0066cc
+[2025-08-01T07:06:11.191Z] [INFO] Set text color to: #ffffff
+[2025-08-01T07:06:11.202Z] [INFO] Set border radius to: 4
+[2025-08-01T07:06:11.254Z] [INFO] Clicked Apply button
+[2025-08-01T07:06:11.255Z] [INFO] Button element added and configured
+[2025-08-01T07:06:12.193Z] [INFO] Set render frequency to: 3
+[2025-08-01T07:06:12.265Z] [INFO] Set close threshold to: 2
+[2025-08-01T07:06:14.469Z] [INFO] Selected offer: 10% off
+[2025-08-01T07:06:14.470Z] [INFO] Completed configuring banner for Mobile
+[2025-08-01T07:06:14.470Z] [INFO] Completed configuring variation 0
+[2025-08-01T07:06:14.470Z] [INFO] Navigating to Schedule tab
+[2025-08-01T07:06:14.548Z] [INFO] Clicked Schedule tab button
+[2025-08-01T07:06:14.548Z] [INFO] Navigated to Schedule tab
+[2025-08-01T07:06:14.548Z] [INFO] Configuring schedule
+[2025-08-01T07:06:14.548Z] [INFO] Configuring cooldown period: 1 Days after Offer is issued
+[2025-08-01T07:06:14.611Z] [INFO] Set cooldown period to: Offer is issued
+[2025-08-01T07:06:14.656Z] [INFO] Set cooldown duration to: 1
+[2025-08-01T07:06:14.987Z] [INFO] Set cooldown unit to: Days
+[2025-08-01T07:06:14.987Z] [INFO] Cooldown period configured
+[2025-08-01T07:06:14.988Z] [INFO] Schedule configured
+[2025-08-01T07:06:14.988Z] [INFO] Publishing experience
+[2025-08-01T07:06:15.940Z] [INFO] Clicked Publish button
+[2025-08-01T07:06:16.000Z] [INFO] Experience published successfully
+[2025-08-01T07:06:16.000Z] [INFO] Verifying that experience "UC11 Experience" is published
+[2025-08-01T07:06:16.013Z] [INFO] Verifying that experience "UC11 Experience" exists in the list
+[2025-08-01T07:06:20.955Z] [INFO] Experience "UC11 Experience" found in the list
+[2025-08-01T07:06:23.028Z] [INFO] Experience "UC11 Experience" is published successfully
+[2025-08-01T07:06:23.029Z] [INFO] Banner experience "UC11 Experience" created successfully
+[2025-08-01T07:06:23.029Z] [INFO] Test experience "UC11 Experience" created for session activity verification

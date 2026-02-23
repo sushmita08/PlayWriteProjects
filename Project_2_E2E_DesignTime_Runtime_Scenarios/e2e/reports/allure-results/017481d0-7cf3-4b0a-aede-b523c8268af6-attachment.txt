@@ -1,0 +1,14 @@
+[2025-08-01T06:59:29.551Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-01T06:59:34.149Z] [INFO] Current URL: https://zbui-1.zineone.com/demo-store/
+[2025-08-01T06:59:34.156Z] [INFO] Successfully stored credentials in localStorage
+[2025-08-01T06:59:34.931Z] [INFO] Redirected to: https://zbui-1.zineone.com/demo-store/redirect.html?target=https%3A%2F%2Fzbui-1.zineone.com%2Fdemo-store%2Fhomepage.html&referrer=
+[2025-08-01T06:59:50.525Z] [INFO] profileId: b4e6857a-5664-43b4-8477-0f90b525be54, z1SessionTrackingId: b4e6857a-5664-43b4-8477-0f90b525be54
+[2025-08-01T06:59:50.525Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:59:53.604Z] [INFO] profileId: b4e6857a-5664-43b4-8477-0f90b525be54, z1SessionTrackingId: b4e6857a-5664-43b4-8477-0f90b525be54
+[2025-08-01T06:59:53.606Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:59:57.662Z] [INFO] profileId: b4e6857a-5664-43b4-8477-0f90b525be54, z1SessionTrackingId: b4e6857a-5664-43b4-8477-0f90b525be54
+[2025-08-01T06:59:57.662Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:00:01.413Z] [INFO] profileId: b4e6857a-5664-43b4-8477-0f90b525be54, z1SessionTrackingId: b4e6857a-5664-43b4-8477-0f90b525be54
+[2025-08-01T07:00:01.413Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:00:07.561Z] [INFO] profileId: b4e6857a-5664-43b4-8477-0f90b525be54, z1SessionTrackingId: b4e6857a-5664-43b4-8477-0f90b525be54
+[2025-08-01T07:00:07.562Z] [ERROR] 🎯 Event request not received

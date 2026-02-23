@@ -1,0 +1,46 @@
+[2025-08-28T06:36:07.051Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-28T06:36:07.146Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-28T06:36:09.198Z] [INFO] Starting UC8 execution
+[2025-08-28T06:36:09.198Z] [INFO] Starting banner experience creation workflow
+[2025-08-28T06:36:09.198Z] [INFO] Navigating to create a new experience
+[2025-08-28T06:36:11.987Z] [INFO] Waiting for Experiences page to load
+[2025-08-28T06:36:12.050Z] [INFO] Experiences page loaded
+[2025-08-28T06:36:12.141Z] [INFO] Navigated to Experiences page.
+[2025-08-28T06:36:12.200Z] [INFO] Clicked Create Experience button.
+[2025-08-28T06:36:12.200Z] [INFO] Started creating a new experience
+[2025-08-28T06:36:12.201Z] [INFO] Configuring experience target tab with name: UC8 Experience
+[2025-08-28T06:36:13.546Z] [INFO] Entered experience name: UC8 Experience
+[2025-08-28T06:36:13.546Z] [INFO] Handling trigger selection: Sample Event (Create New: false)
+[2025-08-28T06:36:13.691Z] [INFO] Selected trigger: Sample Event
+[2025-08-28T06:36:13.701Z] [INFO] Verified trigger Sample Event is selected
+[2025-08-28T06:36:13.702Z] [INFO] Experience target tab configured with name: UC8 Experience
+[2025-08-28T06:36:13.702Z] [INFO] Initializing Action tab navigation
+[2025-08-28T06:36:13.771Z] [INFO] Clicked Action tab button
+[2025-08-28T06:36:13.771Z] [INFO] Action tab navigation complete
+[2025-08-28T06:36:13.771Z] [INFO] Configuring action variation 0
+[2025-08-28T06:36:13.835Z] [INFO] Set allocation to: 50
+[2025-08-28T06:36:13.905Z] [INFO] Selected Desktop device type
+[2025-08-28T06:36:13.906Z] [INFO] Configuring banner for Desktop
+[2025-08-28T06:36:13.906Z] [INFO] Adding and configuring container element
+[2025-08-28T06:37:37.194Z] [ERROR] Failed to create experience: locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for getByTestId('banner-editor-container-2').getByText('+ Special Offer 20% OFF All')
+    - locator resolved to <div data-editable="container" class="si-container si-cols-nowrap-around si-fx-center si-cols-spacing si-user-selected-position ?{cls}">…</div>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    160 × waiting for element to be visible, enabled and stable
+        - element is not visible
+      - retrying click action
+        - waiting 500ms
+
+[2025-08-28T06:37:37.555Z] [INFO] Fetching experiences for namespace: nexusautomation_com
+[2025-08-28T06:37:38.580Z] [INFO] ✅ Successfully fetched 1 experiences
+[2025-08-28T06:37:38.886Z] [INFO] ✅ Successfully deleted experience with ID: 662ef3f2-73fa-45f5-befe-d9f04f1ae7df
+[2025-08-28T06:37:38.887Z] [INFO] ✅ Successfully completed experience deletion flow for: UC8 Experience

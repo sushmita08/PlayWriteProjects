@@ -1,0 +1,59 @@
+[2025-08-28T06:37:39.843Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-28T06:37:39.989Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-28T06:37:42.092Z] [INFO] Starting UC9 - First Experience
+[2025-08-28T06:37:42.092Z] [INFO] Starting banner experience creation workflow
+[2025-08-28T06:37:42.092Z] [INFO] Navigating to create a new experience
+[2025-08-28T06:37:45.074Z] [INFO] Waiting for Experiences page to load
+[2025-08-28T06:37:45.131Z] [INFO] Experiences page loaded
+[2025-08-28T06:37:45.241Z] [INFO] Navigated to Experiences page.
+[2025-08-28T06:37:45.296Z] [INFO] Clicked Create Experience button.
+[2025-08-28T06:37:45.296Z] [INFO] Started creating a new experience
+[2025-08-28T06:37:45.296Z] [INFO] Configuring experience target tab with name: UC9 Experience 1
+[2025-08-28T06:37:46.645Z] [INFO] Entered experience name: UC9 Experience 1
+[2025-08-28T06:37:46.645Z] [INFO] Handling trigger selection: UC9 trigger 1 (Create New: true)
+[2025-08-28T06:37:46.712Z] [INFO] Clicked Create Trigger button
+[2025-08-28T06:37:46.713Z] [INFO] Filling trigger form with name: UC9 trigger 1
+[2025-08-28T06:37:47.245Z] [INFO] Selecting trigger type: page
+[2025-08-28T06:37:47.302Z] [INFO] Configuring page type trigger
+[2025-08-28T06:37:49.709Z] [INFO] Selecting trigger type: userActivity
+[2025-08-28T06:37:49.782Z] [INFO] Configuring user activity trigger
+[2025-08-28T06:37:52.798Z] [INFO] Trigger form filled and saved
+[2025-08-28T06:37:53.705Z] [INFO] Verified trigger UC9 trigger 1 is selected
+[2025-08-28T06:37:54.847Z] [INFO] Verified audience UC9 Audience 1 is selected
+[2025-08-28T06:37:54.847Z] [INFO] Selected audience: UC9 Audience 1
+[2025-08-28T06:37:54.847Z] [INFO] Experience target tab configured with name: UC9 Experience 1
+[2025-08-28T06:37:54.847Z] [INFO] Initializing Action tab navigation
+[2025-08-28T06:37:54.923Z] [INFO] Clicked Action tab button
+[2025-08-28T06:37:54.923Z] [INFO] Action tab navigation complete
+[2025-08-28T06:37:54.923Z] [INFO] Configuring action variation 0
+[2025-08-28T06:37:54.997Z] [INFO] Set allocation to: 0
+[2025-08-28T06:37:55.067Z] [INFO] Selected Desktop device type
+[2025-08-28T06:37:55.067Z] [INFO] Configuring banner for Desktop
+[2025-08-28T06:37:55.068Z] [INFO] Adding and configuring container element
+[2025-08-28T06:39:09.960Z] [ERROR] Failed to create first experience: locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for getByTestId('banner-editor-container-2').getByText('+ Special Offer 20% OFF All')
+    - locator resolved to <div data-editable="container" class="si-container si-cols-nowrap-around si-fx-center si-cols-spacing si-user-selected-position ?{cls}">…</div>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    144 × waiting for element to be visible, enabled and stable
+        - element is not visible
+      - retrying click action
+        - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+
+[2025-08-28T06:39:10.455Z] [INFO] Fetching experiences for namespace: nexusautomation_com
+[2025-08-28T06:39:11.525Z] [INFO] ✅ Successfully fetched 1 experiences
+[2025-08-28T06:39:11.822Z] [INFO] ✅ Successfully deleted experience with ID: 526785b7-2cd6-4190-a2f9-332f492a93d3
+[2025-08-28T06:39:11.822Z] [INFO] ✅ Successfully completed experience deletion flow for: UC9 Experience 1
+[2025-08-28T06:39:11.822Z] [INFO] Fetching experiences for namespace: nexusautomation_com
+[2025-08-28T06:39:12.054Z] [INFO] ✅ Successfully fetched 0 experiences
+[2025-08-28T06:39:12.054Z] [ERROR] ❌ Failed to delete experience: Error: Experience with name UC9 Experience 2 not found
+[2025-08-28T06:39:12.055Z] [INFO] Cleanup failed: Experience with name UC9 Experience 2 not found

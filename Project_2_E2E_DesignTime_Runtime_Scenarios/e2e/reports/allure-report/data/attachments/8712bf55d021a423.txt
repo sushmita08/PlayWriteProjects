@@ -1,0 +1,134 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Offer Management Tests >> Create and verify %off offer and upload the coupons
+- Location: /Users/zineone/nexus-fe/c2-frontend/e2e/tests/offerManagement.spec.ts:27:3
+
+# Error details
+
+```
+Error: page.fill: Target page, context or browser has been closed
+Call log:
+  - waiting for locator('input[id="userid"]')
+
+    at LoginPage.fillUsername (/Users/zineone/nexus-fe/c2-frontend/e2e/pages/LoginPage.ts:38:21)
+    at /Users/zineone/nexus-fe/c2-frontend/e2e/tests/offerManagement.spec.ts:19:21
+```
+
+# Test source
+
+```ts
+   1 | import { Page } from '@playwright/test';
+   2 | import { getEnv } from '@e2e/config/env';
+   3 | import logger from '@e2e/utils/logger';
+   4 |
+   5 | const env = getEnv();
+   6 |
+   7 | export class LoginPage {
+   8 |   private readonly page: Page;
+   9 |
+   10 |   // Selectors
+   11 |   private readonly userIdInput = 'input[id="userid"]';
+   12 |   private readonly passwordInput = 'input[id="password"]';
+   13 |   private readonly loginButton = 'button[data-testid="login-button"]';
+   14 |   private readonly errorMessage = '[data-testid="error-message"]';
+   15 |   private readonly welcomeMessage = '[data-testid="domain-name"]';
+   16 |   private readonly userAvatar = '[data-testid="user-avatar"]';
+   17 |   private readonly myProfileButton = '[data-testid="my-profile"]';
+   18 |   private readonly emailInput = 'input#email';
+   19 |   private readonly closeProfileButton = '[data-testid="close-profile"]';
+   20 |
+   21 |   constructor(page: Page) {
+   22 |     if (!page) {
+   23 |       throw new Error('Page instance is undefined in LoginPage constructor');
+   24 |     }
+   25 |     this.page = page;
+   26 |   }
+   27 |
+   28 |   async visit() {
+   29 |     await this.page.goto(env.baseURL);
+   30 |     logger.info(`Navigated to ${env.baseURL}`);
+   31 |   }
+   32 |
+   33 |   async fillUsername(username: string) {
+   34 |     if (!username) {
+   35 |       logger.error("Username is undefined before filling input field");
+   36 |       throw new Error("Username is required.");
+   37 |     }
+>  38 |     await this.page.fill(this.userIdInput, username);
+      |                     ^ Error: page.fill: Target page, context or browser has been closed
+   39 |     logger.info(`Entered username: ${username}`);
+   40 |   }
+   41 |
+   42 |   async fillPassword(password: string) {
+   43 |     if (!password) {
+   44 |       logger.error("Password is undefined before filling input field");
+   45 |       throw new Error("Password is required.");
+   46 |     }
+   47 |     await this.page.fill(this.passwordInput, password);
+   48 |     logger.info("Entered password.");
+   49 |   }
+   50 |
+   51 |   async clickLogin() {
+   52 |     await this.page.click(this.loginButton);
+   53 |     logger.info("Clicked login button.");
+   54 |   }
+   55 |
+   56 |   async getErrorMessage() {
+   57 |     const element = await this.page.waitForSelector(this.errorMessage);
+   58 |     return element.textContent();
+   59 |   }
+   60 |
+   61 |   async getWelcomeMessage() {
+   62 |     const element = await this.page.waitForSelector(this.welcomeMessage);
+   63 |     return element.textContent();
+   64 |   }
+   65 |
+   66 |   async clickUserAvatar() {
+   67 |     await this.page.click(this.userAvatar);
+   68 |     logger.info("Clicked User Avatar.");
+   69 |   }
+   70 |
+   71 |   async clickMyProfile() {
+   72 |     await this.page.click(this.myProfileButton);
+   73 |     logger.info("Clicked MyProfile");
+   74 |   }
+   75 |
+   76 |   async closeProfilePopup() {
+   77 |     await this.page.click(this.closeProfileButton);
+   78 |     logger.info("Clicked MyProfile");
+   79 |   }
+   80 |
+   81 |   async login(username: string, password: string): Promise<boolean> {
+   82 |     await this.visit();
+   83 |     await this.fillUsername(username);
+   84 |     await this.fillPassword(password);
+   85 |     await this.clickLogin();
+   86 |
+   87 |     try {
+   88 |       await this.getWelcomeMessage();
+   89 |       logger.info('Login successful.');
+   90 |       return true;
+   91 |     } catch (error) {
+   92 |       logger.error(`Login failed: ${(error as Error).message}`);
+   93 |       return false;
+   94 |     }
+   95 |   }
+   96 |
+   97 |   async openUserProfile(): Promise<void> {
+   98 |     await this.page.click(this.userAvatar);
+   99 |     await this.page.click(this.myProfileButton);
+  100 |   }
+  101 |
+  102 |   async getProfileEmail(): Promise<string | null> {
+  103 |     const input = await this.page.locator(this.emailInput);
+  104 |     return input.inputValue();
+  105 |   }
+  106 | }
+  107 |
+```

@@ -1,0 +1,91 @@
+[2025-08-01T06:44:40.403Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-01T06:44:40.473Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-01T06:44:42.516Z] [INFO] Starting UC3 execution
+[2025-08-01T06:44:42.517Z] [INFO] Starting banner experience creation workflow
+[2025-08-01T06:44:42.517Z] [INFO] Navigating to create a new experience
+[2025-08-01T06:44:44.530Z] [INFO] Waiting for Experiences page to load
+[2025-08-01T06:44:44.579Z] [INFO] Experiences page loaded
+[2025-08-01T06:44:44.674Z] [INFO] Navigated to Experiences page.
+[2025-08-01T06:44:44.720Z] [INFO] Clicked Create Experience button.
+[2025-08-01T06:44:44.720Z] [INFO] Started creating a new experience
+[2025-08-01T06:44:44.720Z] [INFO] Configuring experience target tab with name: UC3 Experience
+[2025-08-01T06:44:46.042Z] [INFO] Entered experience name: UC3 Experience
+[2025-08-01T06:44:46.042Z] [INFO] Handling trigger selection: UC3 Trigger (Create New: true)
+[2025-08-01T06:44:46.102Z] [INFO] Clicked Create Trigger button
+[2025-08-01T06:44:46.102Z] [INFO] Filling trigger form with name: UC3 Trigger
+[2025-08-01T06:44:46.637Z] [INFO] Selecting trigger type: page
+[2025-08-01T06:44:46.707Z] [INFO] Configuring page type trigger
+[2025-08-01T06:44:48.535Z] [INFO] Selecting trigger type: prediction
+[2025-08-01T06:44:48.600Z] [INFO] Configuring prediction type trigger
+[2025-08-01T06:44:49.802Z] [INFO] Trigger form filled and saved
+[2025-08-01T06:44:50.703Z] [INFO] Verified trigger UC3 Trigger is selected
+[2025-08-01T06:44:51.893Z] [INFO] Verified audience UC3 Audience is selected
+[2025-08-01T06:44:51.893Z] [INFO] Selected audience: UC3 Audience
+[2025-08-01T06:44:51.893Z] [INFO] Experience target tab configured with name: UC3 Experience
+[2025-08-01T06:44:51.893Z] [INFO] Initializing Action tab navigation
+[2025-08-01T06:44:51.966Z] [INFO] Clicked Action tab button
+[2025-08-01T06:44:51.966Z] [INFO] Action tab navigation complete
+[2025-08-01T06:44:51.967Z] [INFO] Configuring action variation 0
+[2025-08-01T06:44:52.018Z] [INFO] Set allocation to: 0
+[2025-08-01T06:44:52.091Z] [INFO] Selected Desktop device type
+[2025-08-01T06:44:52.091Z] [INFO] Configuring banner for Desktop
+[2025-08-01T06:44:52.091Z] [INFO] Adding and configuring text element
+[2025-08-01T06:44:52.174Z] [INFO] Added text element
+[2025-08-01T06:44:52.447Z] [INFO] Set text to: Special Offer for You!
+[2025-08-01T06:44:52.459Z] [INFO] Set text color to: #333333
+[2025-08-01T06:44:52.473Z] [INFO] Set font size to: 24
+[2025-08-01T06:44:52.526Z] [INFO] Clicked Apply button
+[2025-08-01T06:44:52.526Z] [INFO] Main text element configured
+[2025-08-01T06:44:52.526Z] [INFO] Text element(s) configuration completed
+[2025-08-01T06:44:52.526Z] [INFO] Adding and configuring button element
+[2025-08-01T06:44:52.583Z] [INFO] Added button element
+[2025-08-01T06:44:52.866Z] [INFO] Set button text to: Get Discount
+[2025-08-01T06:44:52.960Z] [INFO] Set background color to: #0066cc
+[2025-08-01T06:44:52.982Z] [INFO] Set text color to: #ffffff
+[2025-08-01T06:44:53.002Z] [INFO] Set border radius to: 4
+[2025-08-01T06:44:53.070Z] [INFO] Clicked Apply button
+[2025-08-01T06:44:53.070Z] [INFO] Button element added and configured
+[2025-08-01T06:44:54.011Z] [INFO] Set render frequency to: 2
+[2025-08-01T06:44:56.215Z] [INFO] Selected offer: 10% off
+[2025-08-01T06:44:56.224Z] [INFO] Completed configuring banner for Desktop
+[2025-08-01T06:44:56.292Z] [INFO] Selected Mobile device type
+[2025-08-01T06:44:56.293Z] [INFO] Configuring banner for Mobile
+[2025-08-01T06:44:56.293Z] [INFO] Adding and configuring text element
+[2025-08-01T06:44:56.337Z] [INFO] Added text element
+[2025-08-01T06:44:56.762Z] [INFO] Set text to: Special Offer for You!
+[2025-08-01T06:44:56.775Z] [INFO] Set text color to: #333333
+[2025-08-01T06:44:56.787Z] [INFO] Set font size to: 24
+[2025-08-01T06:44:56.835Z] [INFO] Clicked Apply button
+[2025-08-01T06:44:56.835Z] [INFO] Main text element configured
+[2025-08-01T06:44:56.835Z] [INFO] Text element(s) configuration completed
+[2025-08-01T06:44:56.835Z] [INFO] Adding and configuring button element
+[2025-08-01T06:44:56.887Z] [INFO] Added button element
+[2025-08-01T06:44:57.163Z] [INFO] Set button text to: Get Discount
+[2025-08-01T06:44:57.257Z] [INFO] Set background color to: #0066cc
+[2025-08-01T06:44:57.273Z] [INFO] Set text color to: #ffffff
+[2025-08-01T06:44:57.284Z] [INFO] Set border radius to: 4
+[2025-08-01T06:44:57.335Z] [INFO] Clicked Apply button
+[2025-08-01T06:44:57.335Z] [INFO] Button element added and configured
+[2025-08-01T06:44:58.271Z] [INFO] Set render frequency to: 2
+[2025-08-01T06:45:00.483Z] [INFO] Selected offer: 10% off
+[2025-08-01T06:45:00.483Z] [INFO] Completed configuring banner for Mobile
+[2025-08-01T06:45:00.484Z] [INFO] Completed configuring variation 0
+[2025-08-01T06:45:00.484Z] [INFO] Navigating to Schedule tab
+[2025-08-01T06:45:00.565Z] [INFO] Clicked Schedule tab button
+[2025-08-01T06:45:00.565Z] [INFO] Navigated to Schedule tab
+[2025-08-01T06:45:00.565Z] [INFO] Configuring schedule
+[2025-08-01T06:45:00.565Z] [INFO] Configuring cooldown period: 2 Days after Offer is issued
+[2025-08-01T06:45:00.641Z] [INFO] Set cooldown period to: Offer is issued
+[2025-08-01T06:45:00.704Z] [INFO] Set cooldown duration to: 2
+[2025-08-01T06:45:01.050Z] [INFO] Set cooldown unit to: Days
+[2025-08-01T06:45:01.050Z] [INFO] Cooldown period configured
+[2025-08-01T06:45:01.050Z] [INFO] Schedule configured
+[2025-08-01T06:45:01.050Z] [INFO] Publishing experience
+[2025-08-01T06:45:02.044Z] [INFO] Clicked Publish button
+[2025-08-01T06:45:02.122Z] [INFO] Experience published successfully
+[2025-08-01T06:45:02.122Z] [INFO] Verifying that experience "UC3 Experience" is published
+[2025-08-01T06:45:02.132Z] [INFO] Verifying that experience "UC3 Experience" exists in the list
+[2025-08-01T06:45:07.581Z] [INFO] Experience "UC3 Experience" found in the list
+[2025-08-01T06:45:09.691Z] [INFO] Experience "UC3 Experience" is published successfully
+[2025-08-01T06:45:09.691Z] [INFO] Banner experience "UC3 Experience" created successfully
+[2025-08-01T06:45:09.691Z] [INFO] Test experience "UC3 Experience" created for runtime verification

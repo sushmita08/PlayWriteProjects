@@ -1,0 +1,219 @@
+[2025-08-01T07:02:40.559Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-01T07:02:40.639Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-01T07:02:46.887Z] [INFO] Starting UC10 execution
+[2025-08-01T07:02:46.887Z] [INFO] Starting banner experience creation workflow
+[2025-08-01T07:02:46.887Z] [INFO] Navigating to create a new experience
+[2025-08-01T07:02:51.390Z] [INFO] Waiting for Experiences page to load
+[2025-08-01T07:02:51.441Z] [INFO] Experiences page loaded
+[2025-08-01T07:02:51.549Z] [INFO] Navigated to Experiences page.
+[2025-08-01T07:02:51.601Z] [INFO] Clicked Create Experience button.
+[2025-08-01T07:02:51.601Z] [INFO] Started creating a new experience
+[2025-08-01T07:02:51.601Z] [INFO] Configuring experience target tab with name: UC10 Experience
+[2025-08-01T07:02:53.935Z] [INFO] Entered experience name: UC10 Experience
+[2025-08-01T07:02:53.936Z] [INFO] Handling trigger selection: UC10 trigger (Create New: true)
+[2025-08-01T07:02:53.998Z] [INFO] Clicked Create Trigger button
+[2025-08-01T07:02:53.998Z] [INFO] Filling trigger form with name: UC10 trigger
+[2025-08-01T07:02:54.539Z] [INFO] Selecting trigger type: page
+[2025-08-01T07:02:54.597Z] [INFO] Configuring page type trigger
+[2025-08-01T07:02:57.016Z] [INFO] Selecting trigger type: prediction
+[2025-08-01T07:02:57.087Z] [INFO] Configuring prediction type trigger
+[2025-08-01T07:02:58.219Z] [INFO] Selecting trigger type: userActivity
+[2025-08-01T07:02:58.312Z] [INFO] Configuring user activity trigger
+[2025-08-01T07:03:01.329Z] [INFO] Trigger form filled and saved
+[2025-08-01T07:03:02.229Z] [INFO] Verified trigger UC10 trigger is selected
+[2025-08-01T07:03:03.372Z] [INFO] Verified audience UC10 Audience is selected
+[2025-08-01T07:03:03.372Z] [INFO] Selected audience: UC10 Audience
+[2025-08-01T07:03:03.372Z] [INFO] Experience target tab configured with name: UC10 Experience
+[2025-08-01T07:03:03.372Z] [INFO] Initializing Action tab navigation
+[2025-08-01T07:03:03.448Z] [INFO] Clicked Action tab button
+[2025-08-01T07:03:03.448Z] [INFO] Action tab navigation complete
+[2025-08-01T07:03:03.448Z] [INFO] Configuring action variation 0
+[2025-08-01T07:03:03.511Z] [INFO] Set allocation to: 0
+[2025-08-01T07:03:03.574Z] [INFO] Selected Desktop device type
+[2025-08-01T07:03:03.575Z] [INFO] Configuring banner for Desktop
+[2025-08-01T07:03:03.575Z] [INFO] Adding and configuring container element
+[2025-08-01T07:03:03.652Z] [INFO] Added container element
+[2025-08-01T07:03:03.984Z] [INFO] Set background color to: #f5f5f5
+[2025-08-01T07:03:04.133Z] [INFO] Set border color to: #0066cc
+[2025-08-01T07:03:04.147Z] [INFO] Set border width to: 2
+[2025-08-01T07:03:04.162Z] [INFO] Set border radius to: 8
+[2025-08-01T07:03:04.217Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:04.217Z] [INFO] Container element added and configured
+[2025-08-01T07:03:04.217Z] [INFO] Adding and configuring text element
+[2025-08-01T07:03:04.278Z] [INFO] Added text element
+[2025-08-01T07:03:04.561Z] [INFO] Set text to: Special Multi-Action Offer1
+[2025-08-01T07:03:04.574Z] [INFO] Set text color to: #333333
+[2025-08-01T07:03:04.585Z] [INFO] Set font size to: 24
+[2025-08-01T07:03:04.633Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:04.634Z] [INFO] Main text element configured
+[2025-08-01T07:03:04.946Z] [INFO] Added offer text element
+[2025-08-01T07:03:05.001Z] [INFO] Set text to: 10% OFF
+[2025-08-01T07:03:05.012Z] [INFO] Set text color to: #0066cc
+[2025-08-01T07:03:05.026Z] [INFO] Set font size to: 28
+[2025-08-01T07:03:05.063Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:05.063Z] [INFO] Offer text element configured
+[2025-08-01T07:03:05.063Z] [INFO] Text element(s) configuration completed
+[2025-08-01T07:03:05.063Z] [INFO] Adding and configuring button element
+[2025-08-01T07:03:05.100Z] [INFO] Added button element
+[2025-08-01T07:03:05.378Z] [INFO] Set button text to: Get Offer
+[2025-08-01T07:03:05.447Z] [INFO] Set background color to: #0066cc
+[2025-08-01T07:03:05.462Z] [INFO] Set text color to: #ffffff
+[2025-08-01T07:03:05.471Z] [INFO] Set border radius to: 4
+[2025-08-01T07:03:05.518Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:05.518Z] [INFO] Button element added and configured
+[2025-08-01T07:03:05.518Z] [INFO] Configuring banner state
+[2025-08-01T07:03:06.464Z] [INFO] Selected State 1
+[2025-08-01T07:03:06.803Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:06.803Z] [INFO] Modified State 1 offer text to: 10% OFF
+[2025-08-01T07:03:06.803Z] [INFO] Banner state configured
+[2025-08-01T07:03:07.078Z] [INFO] Selected State 2
+[2025-08-01T07:03:07.152Z] [INFO] Set render frequency to: 2
+[2025-08-01T07:03:07.220Z] [INFO] Set close threshold to: 2
+[2025-08-01T07:03:09.413Z] [INFO] Selected offer: 10% off
+[2025-08-01T07:03:09.476Z] [INFO] Selected position: Top
+[2025-08-01T07:03:09.476Z] [INFO] Completed configuring banner for Desktop
+[2025-08-01T07:03:09.517Z] [INFO] Selected Mobile device type
+[2025-08-01T07:03:09.518Z] [INFO] Configuring banner for Mobile
+[2025-08-01T07:03:09.518Z] [INFO] Adding and configuring container element
+[2025-08-01T07:03:09.568Z] [INFO] Added container element
+[2025-08-01T07:03:09.918Z] [INFO] Set background color to: #f5f5f5
+[2025-08-01T07:03:10.001Z] [INFO] Set border color to: #0066cc
+[2025-08-01T07:03:10.025Z] [INFO] Set border width to: 2
+[2025-08-01T07:03:10.038Z] [INFO] Set border radius to: 8
+[2025-08-01T07:03:10.100Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:10.100Z] [INFO] Container element added and configured
+[2025-08-01T07:03:10.100Z] [INFO] Adding and configuring text element
+[2025-08-01T07:03:10.150Z] [INFO] Added text element
+[2025-08-01T07:03:10.428Z] [INFO] Set text to: Special Multi-Action Offer1
+[2025-08-01T07:03:10.442Z] [INFO] Set text color to: #333333
+[2025-08-01T07:03:10.454Z] [INFO] Set font size to: 24
+[2025-08-01T07:03:10.526Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:10.526Z] [INFO] Main text element configured
+[2025-08-01T07:03:10.844Z] [INFO] Added offer text element
+[2025-08-01T07:03:10.904Z] [INFO] Set text to: 10% OFF
+[2025-08-01T07:03:10.931Z] [INFO] Set text color to: #0066cc
+[2025-08-01T07:03:10.945Z] [INFO] Set font size to: 28
+[2025-08-01T07:03:11.000Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:11.000Z] [INFO] Offer text element configured
+[2025-08-01T07:03:11.000Z] [INFO] Text element(s) configuration completed
+[2025-08-01T07:03:11.000Z] [INFO] Adding and configuring button element
+[2025-08-01T07:03:11.060Z] [INFO] Added button element
+[2025-08-01T07:03:11.331Z] [INFO] Set button text to: Get Offer
+[2025-08-01T07:03:11.415Z] [INFO] Set background color to: #0066cc
+[2025-08-01T07:03:11.436Z] [INFO] Set text color to: #ffffff
+[2025-08-01T07:03:11.447Z] [INFO] Set border radius to: 4
+[2025-08-01T07:03:11.500Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:11.500Z] [INFO] Button element added and configured
+[2025-08-01T07:03:11.500Z] [INFO] Configuring banner state
+[2025-08-01T07:03:12.419Z] [INFO] Selected State 1
+[2025-08-01T07:03:12.765Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:12.765Z] [INFO] Modified State 1 offer text to: 10% OFF
+[2025-08-01T07:03:12.765Z] [INFO] Banner state configured
+[2025-08-01T07:03:13.027Z] [INFO] Selected State 2
+[2025-08-01T07:03:13.124Z] [INFO] Set render frequency to: 2
+[2025-08-01T07:03:13.191Z] [INFO] Set close threshold to: 2
+[2025-08-01T07:03:15.347Z] [INFO] Selected offer: 10% off
+[2025-08-01T07:03:15.413Z] [INFO] Selected position: Top
+[2025-08-01T07:03:15.413Z] [INFO] Completed configuring banner for Mobile
+[2025-08-01T07:03:15.414Z] [INFO] Completed configuring variation 0
+[2025-08-01T07:03:15.414Z] [INFO] Configuring action variation 1
+[2025-08-01T07:03:15.501Z] [INFO] Added new variation
+[2025-08-01T07:03:15.545Z] [INFO] Selected Desktop device type
+[2025-08-01T07:03:15.546Z] [INFO] Configuring banner for Desktop
+[2025-08-01T07:03:15.546Z] [INFO] Adding and configuring container element
+[2025-08-01T07:03:18.422Z] [INFO] Added container element
+[2025-08-01T07:03:18.761Z] [INFO] Set background color to: #fff4e8
+[2025-08-01T07:03:18.857Z] [INFO] Set border color to: #ff6600
+[2025-08-01T07:03:18.869Z] [INFO] Set border width to: 2
+[2025-08-01T07:03:18.882Z] [INFO] Set border radius to: 8
+[2025-08-01T07:03:18.931Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:18.931Z] [INFO] Container element added and configured
+[2025-08-01T07:03:18.931Z] [INFO] Adding and configuring text element
+[2025-08-01T07:03:18.981Z] [INFO] Added text element
+[2025-08-01T07:03:19.262Z] [INFO] Set text to: Special Multi-Action Offer2
+[2025-08-01T07:03:19.276Z] [INFO] Set text color to: #ff6600
+[2025-08-01T07:03:19.288Z] [INFO] Set font size to: 24
+[2025-08-01T07:03:19.330Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:19.330Z] [INFO] Main text element configured
+[2025-08-01T07:03:19.642Z] [INFO] Added offer text element
+[2025-08-01T07:03:19.700Z] [INFO] Set text to: 20% OFF
+[2025-08-01T07:03:19.712Z] [INFO] Set text color to: #cc0000
+[2025-08-01T07:03:19.725Z] [INFO] Set font size to: 28
+[2025-08-01T07:03:19.763Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:19.763Z] [INFO] Offer text element configured
+[2025-08-01T07:03:19.763Z] [INFO] Text element(s) configuration completed
+[2025-08-01T07:03:19.763Z] [INFO] Adding and configuring button element
+[2025-08-01T07:03:19.817Z] [INFO] Added button element
+[2025-08-01T07:03:20.097Z] [INFO] Set button text to: Claim Now
+[2025-08-01T07:03:20.177Z] [INFO] Set background color to: #ff6600
+[2025-08-01T07:03:20.191Z] [INFO] Set text color to: #ffffff
+[2025-08-01T07:03:20.199Z] [INFO] Set border radius to: 4
+[2025-08-01T07:03:20.275Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:20.275Z] [INFO] Button element added and configured
+[2025-08-01T07:03:20.275Z] [INFO] Configuring banner state
+[2025-08-01T07:03:21.183Z] [INFO] Selected State 1
+[2025-08-01T07:03:21.517Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:21.517Z] [INFO] Modified State 1 offer text to: 20% OFF
+[2025-08-01T07:03:21.517Z] [INFO] Banner state configured
+[2025-08-01T07:03:21.776Z] [INFO] Selected State 2
+[2025-08-01T07:03:21.859Z] [INFO] Set render frequency to: 2
+[2025-08-01T07:03:21.919Z] [INFO] Set close threshold to: 2
+[2025-08-01T07:03:24.119Z] [INFO] Selected offer: 20% off
+[2025-08-01T07:03:24.175Z] [INFO] Selected position: Center
+[2025-08-01T07:03:24.176Z] [INFO] Completed configuring banner for Desktop
+[2025-08-01T07:03:24.217Z] [INFO] Selected Mobile device type
+[2025-08-01T07:03:24.219Z] [INFO] Configuring banner for Mobile
+[2025-08-01T07:03:24.219Z] [INFO] Adding and configuring container element
+[2025-08-01T07:03:24.286Z] [INFO] Added container element
+[2025-08-01T07:03:24.719Z] [INFO] Set background color to: #fff4e8
+[2025-08-01T07:03:24.822Z] [INFO] Set border color to: #ff6600
+[2025-08-01T07:03:24.855Z] [INFO] Set border width to: 2
+[2025-08-01T07:03:24.871Z] [INFO] Set border radius to: 8
+[2025-08-01T07:03:24.929Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:24.929Z] [INFO] Container element added and configured
+[2025-08-01T07:03:24.929Z] [INFO] Adding and configuring text element
+[2025-08-01T07:03:24.964Z] [INFO] Added text element
+[2025-08-01T07:03:25.376Z] [INFO] Set text to: Special Multi-Action Offer2
+[2025-08-01T07:03:25.390Z] [INFO] Set text color to: #ff6600
+[2025-08-01T07:03:25.403Z] [INFO] Set font size to: 24
+[2025-08-01T07:03:25.448Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:25.448Z] [INFO] Main text element configured
+[2025-08-01T07:03:25.760Z] [INFO] Added offer text element
+[2025-08-01T07:03:25.813Z] [INFO] Set text to: 20% OFF
+[2025-08-01T07:03:25.840Z] [INFO] Set text color to: #cc0000
+[2025-08-01T07:03:25.853Z] [INFO] Set font size to: 28
+[2025-08-01T07:03:25.900Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:25.900Z] [INFO] Offer text element configured
+[2025-08-01T07:03:25.900Z] [INFO] Text element(s) configuration completed
+[2025-08-01T07:03:25.900Z] [INFO] Adding and configuring button element
+[2025-08-01T07:03:25.949Z] [INFO] Added button element
+[2025-08-01T07:03:26.227Z] [INFO] Set button text to: Claim Now
+[2025-08-01T07:03:26.308Z] [INFO] Set background color to: #ff6600
+[2025-08-01T07:03:26.324Z] [INFO] Set text color to: #ffffff
+[2025-08-01T07:03:26.335Z] [INFO] Set border radius to: 4
+[2025-08-01T07:03:26.388Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:26.388Z] [INFO] Button element added and configured
+[2025-08-01T07:03:26.388Z] [INFO] Configuring banner state
+[2025-08-01T07:03:27.301Z] [INFO] Selected State 1
+[2025-08-01T07:03:27.631Z] [INFO] Clicked Apply button
+[2025-08-01T07:03:27.631Z] [INFO] Modified State 1 offer text to: 20% OFF
+[2025-08-01T07:03:27.631Z] [INFO] Banner state configured
+[2025-08-01T07:03:27.892Z] [INFO] Selected State 2
+[2025-08-01T07:03:27.951Z] [INFO] Set render frequency to: 2
+[2025-08-01T07:03:28.019Z] [INFO] Set close threshold to: 2
+[2025-08-01T07:03:30.175Z] [INFO] Selected offer: 20% off
+[2025-08-01T07:03:30.225Z] [INFO] Selected position: Center
+[2025-08-01T07:03:30.225Z] [INFO] Completed configuring banner for Mobile
+[2025-08-01T07:03:30.225Z] [INFO] Completed configuring variation 1
+[2025-08-01T07:03:30.225Z] [INFO] Navigating to Schedule tab
+[2025-08-01T07:03:30.349Z] [INFO] Clicked Schedule tab button
+[2025-08-01T07:03:30.350Z] [INFO] Navigated to Schedule tab
+[2025-08-01T07:03:30.350Z] [INFO] Publishing experience
+[2025-08-01T07:03:30.423Z] [INFO] Clicked Publish button
+[2025-08-01T07:03:30.477Z] [INFO] Experience published successfully
+[2025-08-01T07:03:30.477Z] [INFO] Verifying that experience "UC10 Experience" is published
+[2025-08-01T07:03:30.487Z] [INFO] Verifying that experience "UC10 Experience" exists in the list
+[2025-08-01T07:03:35.430Z] [INFO] Experience "UC10 Experience" found in the list
+[2025-08-01T07:03:37.521Z] [INFO] Experience "UC10 Experience" is published successfully
+[2025-08-01T07:03:37.522Z] [INFO] Banner experience "UC10 Experience" created successfully
+[2025-08-01T07:03:37.522Z] [INFO] Test experience "UC10 Experience" created with multiple banner variations

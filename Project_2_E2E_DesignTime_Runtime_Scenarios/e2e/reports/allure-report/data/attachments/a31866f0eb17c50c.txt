@@ -1,0 +1,11 @@
+[2025-09-17T10:49:10.541Z] [INFO] Navigated to https://zbui-1.zineone.com
+[2025-09-17T10:49:10.984Z] [INFO] Entered username: zineone@e2eautomation.com
+[2025-09-17T10:49:10.999Z] [INFO] Entered password.
+[2025-09-17T10:49:11.052Z] [INFO] Clicked login button.
+[2025-09-17T10:49:12.983Z] [INFO] Successfully logged in for offer management test
+[2025-09-17T10:49:12.984Z] [INFO] Navigating to Offer Management page
+[2025-09-17T10:50:12.419Z] [ERROR] Test failed for offer: Test Percent Off Offer 1758106152984 locator.click: Test ended.
+Call log:
+  - waiting for locator('header[class="section-navbar"] li:nth-child(3)')
+
+[2025-09-17T10:50:12.420Z] [INFO] Taking screenshot: ./e2e/reports/screenshots/offer-creation-failure-1758106152984_2025-09-17T10-50-12.420Z.png

@@ -1,0 +1,50 @@
+[2025-08-28T06:34:34.395Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-28T06:34:34.480Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-28T06:34:36.528Z] [INFO] Starting UC7 execution
+Current time is Aug 28, 2025, 12:04 PM
+Future time is Aug 28, 2025, 12:07 PM
+[2025-08-28T06:34:36.575Z] [INFO] Starting banner experience creation workflow
+[2025-08-28T06:34:36.575Z] [INFO] Navigating to create a new experience
+[2025-08-28T06:34:39.317Z] [INFO] Waiting for Experiences page to load
+[2025-08-28T06:34:39.378Z] [INFO] Experiences page loaded
+[2025-08-28T06:34:39.489Z] [INFO] Navigated to Experiences page.
+[2025-08-28T06:34:39.539Z] [INFO] Clicked Create Experience button.
+[2025-08-28T06:34:39.539Z] [INFO] Started creating a new experience
+[2025-08-28T06:34:39.539Z] [INFO] Configuring experience target tab with name: UC7 Experience
+[2025-08-28T06:34:42.393Z] [INFO] Entered experience name: UC7 Experience
+[2025-08-28T06:34:42.394Z] [INFO] Handling trigger selection: Sample Event (Create New: false)
+[2025-08-28T06:34:42.524Z] [INFO] Selected trigger: Sample Event
+[2025-08-28T06:34:42.534Z] [INFO] Verified trigger Sample Event is selected
+[2025-08-28T06:34:43.719Z] [INFO] Verified audience UC1 Audience is selected
+[2025-08-28T06:34:43.719Z] [INFO] Selected audience: UC1 Audience
+[2025-08-28T06:34:43.719Z] [INFO] Experience target tab configured with name: UC7 Experience
+[2025-08-28T06:34:43.719Z] [INFO] Initializing Action tab navigation
+[2025-08-28T06:34:43.797Z] [INFO] Clicked Action tab button
+[2025-08-28T06:34:43.797Z] [INFO] Action tab navigation complete
+[2025-08-28T06:34:43.797Z] [INFO] Configuring action variation 0
+[2025-08-28T06:34:43.843Z] [INFO] Set allocation to: 0
+[2025-08-28T06:34:43.910Z] [INFO] Selected Desktop device type
+[2025-08-28T06:34:43.911Z] [INFO] Configuring banner for Desktop
+[2025-08-28T06:34:43.911Z] [INFO] Adding and configuring text element
+[2025-08-28T06:36:04.535Z] [ERROR] Failed to create experience: locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for getByTestId('banner-editor-container-2').getByText('Special Offer')
+    - locator resolved to <div class="si-msg1" data-editable="text">Special Offer</div>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    156 × waiting for element to be visible, enabled and stable
+        - element is not visible
+      - retrying click action
+        - waiting 500ms
+
+[2025-08-28T06:36:04.918Z] [INFO] Fetching experiences for namespace: nexusautomation_com
+[2025-08-28T06:36:05.833Z] [INFO] ✅ Successfully fetched 1 experiences
+[2025-08-28T06:36:06.145Z] [INFO] ✅ Successfully deleted experience with ID: 0ca26233-f30c-4f82-8cc0-03f0641ccd22
+[2025-08-28T06:36:06.145Z] [INFO] ✅ Successfully completed experience deletion flow for: UC7 Experience

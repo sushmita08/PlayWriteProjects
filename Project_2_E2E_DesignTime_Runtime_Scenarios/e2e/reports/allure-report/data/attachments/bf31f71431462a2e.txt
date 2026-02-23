@@ -1,0 +1,135 @@
+[2025-08-01T06:58:49.827Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-01T06:58:50.176Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-01T06:58:52.962Z] [INFO] Starting UC9 - Second Experience
+[2025-08-01T06:58:52.962Z] [INFO] Starting banner experience creation workflow
+[2025-08-01T06:58:52.962Z] [INFO] Navigating to create a new experience
+[2025-08-01T06:58:56.806Z] [INFO] Waiting for Experiences page to load
+[2025-08-01T06:58:56.857Z] [INFO] Experiences page loaded
+[2025-08-01T06:58:56.972Z] [INFO] Navigated to Experiences page.
+[2025-08-01T06:58:57.017Z] [INFO] Clicked Create Experience button.
+[2025-08-01T06:58:57.017Z] [INFO] Started creating a new experience
+[2025-08-01T06:58:57.017Z] [INFO] Configuring experience target tab with name: UC9 Experience 2
+[2025-08-01T06:58:59.355Z] [INFO] Entered experience name: UC9 Experience 2
+[2025-08-01T06:58:59.355Z] [INFO] Handling trigger selection: UC9 trigger 2 (Create New: true)
+[2025-08-01T06:58:59.417Z] [INFO] Clicked Create Trigger button
+[2025-08-01T06:58:59.417Z] [INFO] Filling trigger form with name: UC9 trigger 2
+[2025-08-01T06:58:59.936Z] [INFO] Selecting trigger type: page
+[2025-08-01T06:59:00.025Z] [INFO] Configuring page type trigger
+[2025-08-01T06:59:02.480Z] [INFO] Selecting trigger type: userActivity
+[2025-08-01T06:59:02.557Z] [INFO] Configuring user activity trigger
+[2025-08-01T06:59:05.526Z] [INFO] Trigger form filled and saved
+[2025-08-01T06:59:07.415Z] [INFO] Verified trigger UC9 trigger 2 is selected
+[2025-08-01T06:59:08.587Z] [INFO] Verified audience UC9 Audience 2 is selected
+[2025-08-01T06:59:08.588Z] [INFO] Selected audience: UC9 Audience 2
+[2025-08-01T06:59:08.588Z] [INFO] Experience target tab configured with name: UC9 Experience 2
+[2025-08-01T06:59:08.588Z] [INFO] Initializing Action tab navigation
+[2025-08-01T06:59:08.660Z] [INFO] Clicked Action tab button
+[2025-08-01T06:59:08.661Z] [INFO] Action tab navigation complete
+[2025-08-01T06:59:08.661Z] [INFO] Configuring action variation 0
+[2025-08-01T06:59:08.715Z] [INFO] Set allocation to: 0
+[2025-08-01T06:59:08.791Z] [INFO] Selected Desktop device type
+[2025-08-01T06:59:08.792Z] [INFO] Configuring banner for Desktop
+[2025-08-01T06:59:08.792Z] [INFO] Adding and configuring container element
+[2025-08-01T06:59:08.859Z] [INFO] Added container element
+[2025-08-01T06:59:09.170Z] [INFO] Set background color to: #fff4e8
+[2025-08-01T06:59:09.260Z] [INFO] Set border color to: #ff6600
+[2025-08-01T06:59:09.273Z] [INFO] Set border width to: 2
+[2025-08-01T06:59:09.285Z] [INFO] Set border radius to: 8
+[2025-08-01T06:59:09.332Z] [INFO] Clicked Apply button
+[2025-08-01T06:59:09.332Z] [INFO] Container element added and configured
+[2025-08-01T06:59:09.332Z] [INFO] Adding and configuring text element
+[2025-08-01T06:59:09.392Z] [INFO] Added text element
+[2025-08-01T06:59:09.680Z] [INFO] Set text to: Special Offer 2
+[2025-08-01T06:59:09.691Z] [INFO] Set text color to: #ff6600
+[2025-08-01T06:59:09.702Z] [INFO] Set font size to: 24
+[2025-08-01T06:59:09.747Z] [INFO] Clicked Apply button
+[2025-08-01T06:59:09.747Z] [INFO] Main text element configured
+[2025-08-01T06:59:10.058Z] [INFO] Added offer text element
+[2025-08-01T06:59:10.115Z] [INFO] Set text to: 20% OFF
+[2025-08-01T06:59:10.126Z] [INFO] Set text color to: #cc0000
+[2025-08-01T06:59:10.139Z] [INFO] Set font size to: 28
+[2025-08-01T06:59:10.177Z] [INFO] Clicked Apply button
+[2025-08-01T06:59:10.177Z] [INFO] Offer text element configured
+[2025-08-01T06:59:10.177Z] [INFO] Text element(s) configuration completed
+[2025-08-01T06:59:10.177Z] [INFO] Adding and configuring button element
+[2025-08-01T06:59:10.214Z] [INFO] Added button element
+[2025-08-01T06:59:10.524Z] [INFO] Set button text to: Claim Now
+[2025-08-01T06:59:10.631Z] [INFO] Set background color to: #ff6600
+[2025-08-01T06:59:10.689Z] [INFO] Set text color to: #ffffff
+[2025-08-01T06:59:10.702Z] [INFO] Set border radius to: 4
+[2025-08-01T06:59:10.772Z] [INFO] Clicked Apply button
+[2025-08-01T06:59:10.773Z] [INFO] Button element added and configured
+[2025-08-01T06:59:10.773Z] [INFO] Configuring banner state
+[2025-08-01T06:59:11.707Z] [INFO] Selected State 1
+[2025-08-01T06:59:12.066Z] [INFO] Clicked Apply button
+[2025-08-01T06:59:12.066Z] [INFO] Modified State 1 offer text to: 20% OFF
+[2025-08-01T06:59:12.066Z] [INFO] Banner state configured
+[2025-08-01T06:59:12.324Z] [INFO] Selected State 2
+[2025-08-01T06:59:12.396Z] [INFO] Set render frequency to: 2
+[2025-08-01T06:59:12.468Z] [INFO] Set close threshold to: 3
+[2025-08-01T06:59:14.675Z] [INFO] Selected offer: 20% off
+[2025-08-01T06:59:14.740Z] [INFO] Selected position: Bottom
+[2025-08-01T06:59:14.740Z] [INFO] Completed configuring banner for Desktop
+[2025-08-01T06:59:14.787Z] [INFO] Selected Mobile device type
+[2025-08-01T06:59:14.788Z] [INFO] Configuring banner for Mobile
+[2025-08-01T06:59:14.788Z] [INFO] Adding and configuring container element
+[2025-08-01T06:59:14.829Z] [INFO] Added container element
+[2025-08-01T06:59:15.141Z] [INFO] Set background color to: #fff4e8
+[2025-08-01T06:59:15.218Z] [INFO] Set border color to: #ff6600
+[2025-08-01T06:59:15.230Z] [INFO] Set border width to: 2
+[2025-08-01T06:59:15.242Z] [INFO] Set border radius to: 8
+[2025-08-01T06:59:15.281Z] [INFO] Clicked Apply button
+[2025-08-01T06:59:15.281Z] [INFO] Container element added and configured
+[2025-08-01T06:59:15.281Z] [INFO] Adding and configuring text element
+[2025-08-01T06:59:15.329Z] [INFO] Added text element
+[2025-08-01T06:59:15.626Z] [INFO] Set text to: Special Offer 2
+[2025-08-01T06:59:15.637Z] [INFO] Set text color to: #ff6600
+[2025-08-01T06:59:15.648Z] [INFO] Set font size to: 24
+[2025-08-01T06:59:15.695Z] [INFO] Clicked Apply button
+[2025-08-01T06:59:15.695Z] [INFO] Main text element configured
+[2025-08-01T06:59:16.007Z] [INFO] Added offer text element
+[2025-08-01T06:59:16.047Z] [INFO] Set text to: 20% OFF
+[2025-08-01T06:59:16.060Z] [INFO] Set text color to: #cc0000
+[2025-08-01T06:59:16.073Z] [INFO] Set font size to: 28
+[2025-08-01T06:59:16.111Z] [INFO] Clicked Apply button
+[2025-08-01T06:59:16.111Z] [INFO] Offer text element configured
+[2025-08-01T06:59:16.111Z] [INFO] Text element(s) configuration completed
+[2025-08-01T06:59:16.111Z] [INFO] Adding and configuring button element
+[2025-08-01T06:59:16.165Z] [INFO] Added button element
+[2025-08-01T06:59:16.439Z] [INFO] Set button text to: Claim Now
+[2025-08-01T06:59:16.511Z] [INFO] Set background color to: #ff6600
+[2025-08-01T06:59:16.523Z] [INFO] Set text color to: #ffffff
+[2025-08-01T06:59:16.534Z] [INFO] Set border radius to: 4
+[2025-08-01T06:59:16.594Z] [INFO] Clicked Apply button
+[2025-08-01T06:59:16.594Z] [INFO] Button element added and configured
+[2025-08-01T06:59:16.594Z] [INFO] Configuring banner state
+[2025-08-01T06:59:17.506Z] [INFO] Selected State 1
+[2025-08-01T06:59:17.892Z] [INFO] Clicked Apply button
+[2025-08-01T06:59:17.892Z] [INFO] Modified State 1 offer text to: 20% OFF
+[2025-08-01T06:59:17.892Z] [INFO] Banner state configured
+[2025-08-01T06:59:18.156Z] [INFO] Selected State 2
+[2025-08-01T06:59:18.229Z] [INFO] Set render frequency to: 2
+[2025-08-01T06:59:18.296Z] [INFO] Set close threshold to: 3
+[2025-08-01T06:59:20.462Z] [INFO] Selected offer: 20% off
+[2025-08-01T06:59:20.523Z] [INFO] Selected position: Bottom
+[2025-08-01T06:59:20.523Z] [INFO] Completed configuring banner for Mobile
+[2025-08-01T06:59:20.523Z] [INFO] Completed configuring variation 0
+[2025-08-01T06:59:20.523Z] [INFO] Navigating to Schedule tab
+[2025-08-01T06:59:20.589Z] [INFO] Clicked Schedule tab button
+[2025-08-01T06:59:20.589Z] [INFO] Navigated to Schedule tab
+[2025-08-01T06:59:20.589Z] [INFO] Configuring schedule
+[2025-08-01T06:59:20.589Z] [INFO] Configuring cooldown period: 2 Days after Offer is issued
+[2025-08-01T06:59:20.652Z] [INFO] Set cooldown period to: Offer is issued
+[2025-08-01T06:59:20.713Z] [INFO] Set cooldown duration to: 2
+[2025-08-01T06:59:21.027Z] [INFO] Set cooldown unit to: Days
+[2025-08-01T06:59:21.027Z] [INFO] Cooldown period configured
+[2025-08-01T06:59:21.027Z] [INFO] Schedule configured
+[2025-08-01T06:59:21.027Z] [INFO] Publishing experience
+[2025-08-01T06:59:21.981Z] [INFO] Clicked Publish button
+[2025-08-01T06:59:22.043Z] [INFO] Experience published successfully
+[2025-08-01T06:59:22.043Z] [INFO] Verifying that experience "UC9 Experience 2" is published
+[2025-08-01T06:59:22.073Z] [INFO] Verifying that experience "UC9 Experience 2" exists in the list
+[2025-08-01T06:59:27.484Z] [INFO] Experience "UC9 Experience 2" found in the list
+[2025-08-01T06:59:29.538Z] [INFO] Experience "UC9 Experience 2" is published successfully
+[2025-08-01T06:59:29.538Z] [INFO] Banner experience "UC9 Experience 2" created successfully
+[2025-08-01T06:59:29.538Z] [INFO] Second experience "UC9 Experience 2" created for banner suppression test

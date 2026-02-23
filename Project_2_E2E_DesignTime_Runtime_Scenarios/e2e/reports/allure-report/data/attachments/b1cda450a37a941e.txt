@@ -1,0 +1,228 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: UC5: Target Audience on basis of combinations of Organic Search, Google Ads, Social Media, Catalog, and Other URLs >> Verify banner is rendered for Different Referrers and Catalog - DesktopWeb
+- Location: /Users/zineone/nexus-fe/c2-frontend/e2e/tests/runtime/uatUsecases.spec.ts:988:3
+
+# Error details
+
+```
+Error: locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for getByRole('button', { name: 'Add To Cart' })
+
+    at WebsiteNavigationAndClicksPage.addToCartClick (/Users/zineone/nexus-fe/c2-frontend/e2e/pages/websiteNavigationAndClicksPage.ts:86:70)
+    at /Users/zineone/nexus-fe/c2-frontend/e2e/tests/runtime/uatUsecases.spec.ts:998:44
+    at /Users/zineone/nexus-fe/c2-frontend/e2e/tests/runtime/uatUsecases.spec.ts:992:5
+```
+
+# Page snapshot
+
+```yaml
+- banner:
+  - paragraph: Minimal shipping, 30 days returns & refunds guarantee.
+  - link "Landing"
+  - link "Sign In"
+  - link "Session AI Demo Store":
+    - img "Session AI Demo Store"
+  - navigation:
+    - list:
+      - listitem:
+        - link "Home"
+      - listitem:
+        - link "About"
+      - listitem:
+        - link "Policies"
+      - listitem:
+        - link "Contact"
+      - listitem:
+        - link " 0"
+- text: 
+- paragraph: worldwide shipping
+- paragraph: order above $100
+- text: 
+- paragraph: Easy 30 Day Returns
+- paragraph: Back Returns in 7 Days
+- text: 
+- paragraph: money back guarantee
+- paragraph: guarantee with in 30-Days
+- text: 
+- paragraph: Easy Online Support
+- paragraph: 24/7 Any time support
+- searchbox "Search products"
+- combobox:
+  - option "All"
+  - option "New"
+  - option "Men"
+  - option "Women" [selected]
+  - option "Kids"
+- article:
+  - text: Women
+  - img "Fresh Foam X 880v15"
+  - heading "Fresh Foam X 880v15" [level=2]
+  - text:     
+  - paragraph: This everyday cushioned road runner has a breathable and structured engineered mesh upper for ultimate comfort and all-day wearability.
+  - paragraph: $139.99
+- contentinfo:
+  - img "logo"
+  - paragraph: Welcome to Session AI Demo Store!
+  - img "cards"
+  - heading "SHOPPING" [level=4]
+  - link "Computer Store"
+  - link "Laptop Store"
+  - link "Accessories"
+  - link "Sales & Discount"
+  - heading "Experience" [level=4]
+  - link "Contact Us"
+  - link "Payment Method"
+  - link "Delivery"
+  - link "Return and Exchange"
+  - heading "NEWSLETTER" [level=4]
+  - paragraph: Be the first to know about new arrivals, sales & promos!
+  - textbox "Your Email"
+  - separator
+```
+
+# Test source
+
+```ts
+   1 | import logger from '../utils/logger';
+   2 | import { APIUtils } from '@e2e/utils/apiUtils';
+   3 | import { Page } from '@playwright/test';
+   4 | import { getEnv } from '@e2e/config/env';
+   5 | import { ActionRenderPage } from './ActionRenderPage';
+   6 | import testSuite from '@e2e/fixtures/testData/uat/testSuite.json' assert { type: 'json' };
+   7 |
+   8 |
+   9 | const loadTimeout: number = testSuite.globalSettings.waitTimeout;
+   10 | let profileId: string;
+   11 | let z1SessionTrackingId: string;
+   12 |
+   13 | export class WebsiteNavigationAndClicksPage {
+   14 |     private readonly page: Page;
+   15 |     private readonly apiUtils: APIUtils;
+   16 |     private readonly env = getEnv();
+   17 |     private readonly selectors = {
+   18 |         trafficSource: '#trafficSource',
+   19 |         testItButton: 'button[onclick="simulateTraffic()"]',
+   20 |         homeLogo: 'img[alt="Session AI Demo Store"]',
+   21 |         productCard: '#productContainer .cards:nth-child(1)',
+   22 |         productColor: '.productColour',
+   23 |         cartCount: '#cartCount',
+   24 |         addToCart: 'button:has-text("Add To Cart")',
+   25 |         checkoutButton: '#checkout',
+   26 |         name: '#name',
+   27 |         shippingAddress: '#add1',
+   28 |         shippingNextButton: '#shippingNext',
+   29 |         billingNextButton: '#billingNext',
+   30 |         placeOrderButton: '#purchase'
+   31 |     };
+   32 |
+   33 |     constructor(page: Page) {
+   34 |         this.page = page;
+   35 |         this.apiUtils = new APIUtils(page);
+   36 |     }
+   37 |
+   38 |
+   39 |       // Utility Methods
+   40 |       private async verifyEventRequest(expectedEvent: string): Promise<void> {
+   41 |         const actionRenderPage = new ActionRenderPage(this.page);
+   42 |         const rawEventData = await actionRenderPage.getEventData();
+   43 |         const eventData = rawEventData ? JSON.parse(rawEventData) : null;
+   44 |         profileId = eventData[0].profileId;
+   45 |         z1SessionTrackingId = eventData[0].z1_profile.z1SessionTrackingId;
+   46 |         logger.info("profileId: "+ profileId + ", " + "z1SessionTrackingId: "+z1SessionTrackingId);
+   47 |         if (eventData && eventData.includes(expectedEvent)) {
+   48 |             logger.info('🎯 Event request received successfully');
+   49 |         } else {
+   50 |             logger.error('🎯 Event request not received');
+   51 |         }
+   52 |     }
+   53 |
+   54 |
+   55 |     // User Journey Methods
+   56 |     async viewHomeClick(): Promise<void> {
+   57 |         await this.page.locator(this.selectors.homeLogo).click();
+   58 |         await this.verifyEventRequest("view_home");
+   59 |         await this.page.waitForLoadState('networkidle');
+   60 |         await this.page.waitForTimeout(loadTimeout);
+   61 |     }
+   62 |
+   63 |     async viewProductClick(): Promise<void> {
+   64 |         const firstProduct = this.page.locator('#productContainer .cards').first();
+   65 |         await firstProduct.click();
+   66 |         await this.verifyEventRequest("view_product");
+   67 |         await this.page.waitForTimeout(loadTimeout);
+   68 |     }
+   69 |
+   70 |     async viewSKUClick(index: number): Promise<void> {
+   71 |         const select = this.page.locator(this.selectors.productColor);
+   72 |         await select.scrollIntoViewIfNeeded();
+   73 |         await select.selectOption(index.toString());
+   74 |         await this.page.waitForLoadState('networkidle');
+   75 |         await this.verifyEventRequest("view_sku");
+   76 |         await this.page.waitForTimeout(loadTimeout);
+   77 |     }
+   78 |
+   79 |     async viewCartClick(): Promise<void> {
+   80 |         await this.page.locator(this.selectors.cartCount).click();
+   81 |         await this.verifyEventRequest("view_cart");
+   82 |         await this.page.waitForTimeout(loadTimeout);
+   83 |     }
+   84 |
+   85 |     async addToCartClick(): Promise<void> {
+>  86 |         await this.page.getByRole('button', { name: 'Add To Cart' }).click();
+      |                                                                      ^ Error: locator.click: Target page, context or browser has been closed
+   87 |         await this.verifyEventRequest("add_to_cart");
+   88 |         await this.page.waitForTimeout(loadTimeout);
+   89 |     }
+   90 |
+   91 |     async aboutClick(): Promise<void> {
+   92 |         await this.page.locator('header[class="section-navbar"] li:nth-child(2)').click();
+   93 |         await this.page.waitForLoadState('networkidle');
+   94 |         await this.page.waitForTimeout(loadTimeout);
+   95 |     }
+   96 |
+   97 |     async viewCategoryClick(category: string): Promise<void> {
+   98 |         await this.page.selectOption('#categories', category);
+   99 |         await this.verifyEventRequest("view_category");
+  100 |         await this.page.waitForTimeout(loadTimeout);
+  101 |     }
+  102 |
+  103 |     async searchClick(product: string): Promise<void> {
+  104 |         await this.page.locator('#searchbar').fill(product);
+  105 |         await this.page.locator('#searchbar').press('Enter');
+  106 |         await this.verifyEventRequest("search");
+  107 |         await this.page.waitForTimeout(loadTimeout);
+  108 |     }
+  109 |
+  110 |     async checkoutClick(): Promise<void> {
+  111 |         await this.page.locator(this.selectors.checkoutButton).click();
+  112 |         await this.page.waitForTimeout(loadTimeout);
+  113 |     }
+  114 |
+  115 |     async addShippingAndAddressAndBillingInfo(): Promise<void> {
+  116 |         await this.page.locator(this.selectors.name).fill("John Doe");
+  117 |         await this.page.locator(this.selectors.shippingAddress).fill("123 Main St, Anytown, USA");
+  118 |         await this.page.locator(this.selectors.shippingNextButton).click();
+  119 |         await this.page.locator(this.selectors.billingNextButton).click();
+  120 |         await this.page.waitForTimeout(loadTimeout);
+  121 |     }
+  122 |
+  123 |     async purchaseClick(): Promise<void> {
+  124 |         await this.page.locator(this.selectors.placeOrderButton).click();
+  125 |         await this.verifyEventRequest("purchase");
+  126 |         await this.page.waitForTimeout(loadTimeout);
+  127 |     }
+  128 |
+  129 |     async sessionEndCall(): Promise<void> {
+  130 |         await this.apiUtils.sessionEnd(z1SessionTrackingId, profileId);
+  131 |     }
+  132 |
+  133 | }
+```

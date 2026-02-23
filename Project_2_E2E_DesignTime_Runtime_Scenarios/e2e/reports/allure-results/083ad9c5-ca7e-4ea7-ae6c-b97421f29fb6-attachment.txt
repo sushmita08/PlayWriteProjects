@@ -1,0 +1,62 @@
+[2025-08-28T06:29:52.597Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-28T06:29:52.690Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-28T06:29:54.727Z] [INFO] Starting UC4 execution
+[2025-08-28T06:29:54.727Z] [INFO] Starting banner experience creation workflow
+[2025-08-28T06:29:54.727Z] [INFO] Navigating to create a new experience
+[2025-08-28T06:29:57.595Z] [INFO] Waiting for Experiences page to load
+[2025-08-28T06:29:57.656Z] [INFO] Experiences page loaded
+[2025-08-28T06:29:57.761Z] [INFO] Navigated to Experiences page.
+[2025-08-28T06:29:57.808Z] [INFO] Clicked Create Experience button.
+[2025-08-28T06:29:57.809Z] [INFO] Started creating a new experience
+[2025-08-28T06:29:57.809Z] [INFO] Configuring experience target tab with name: UC4 Experience
+[2025-08-28T06:29:58.720Z] [INFO] Entered experience name: UC4 Experience
+[2025-08-28T06:29:58.721Z] [INFO] Handling trigger selection: UC4 Trigger (Create New: true)
+[2025-08-28T06:29:58.791Z] [INFO] Clicked Create Trigger button
+[2025-08-28T06:29:58.792Z] [INFO] Filling trigger form with name: UC4 Trigger
+[2025-08-28T06:29:59.329Z] [INFO] Selecting trigger type: page
+[2025-08-28T06:29:59.389Z] [INFO] Configuring page type trigger
+[2025-08-28T06:30:01.842Z] [INFO] Selecting trigger type: userActivity
+[2025-08-28T06:30:01.916Z] [INFO] Configuring user activity trigger
+[2025-08-28T06:30:11.814Z] [INFO] Trigger form filled and saved
+[2025-08-28T06:30:12.727Z] [INFO] Verified trigger UC4 Trigger is selected
+[2025-08-28T06:30:14.003Z] [INFO] Verified audience UC4 Audience is selected
+[2025-08-28T06:30:14.003Z] [INFO] Selected audience: UC4 Audience
+[2025-08-28T06:30:14.003Z] [INFO] Experience target tab configured with name: UC4 Experience
+[2025-08-28T06:30:14.003Z] [INFO] Initializing Action tab navigation
+[2025-08-28T06:30:14.091Z] [INFO] Clicked Action tab button
+[2025-08-28T06:30:14.091Z] [INFO] Action tab navigation complete
+[2025-08-28T06:30:14.092Z] [INFO] Configuring action variation 0
+[2025-08-28T06:30:14.173Z] [INFO] Set allocation to: 0
+[2025-08-28T06:30:14.257Z] [INFO] Selected Desktop device type
+[2025-08-28T06:30:14.258Z] [INFO] Configuring banner for Desktop
+[2025-08-28T06:30:14.259Z] [INFO] Adding and configuring text element
+[2025-08-28T06:31:22.720Z] [ERROR] Failed to create experience: locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for getByTestId('banner-editor-container-2').getByText('Special Offer')
+    - locator resolved to <div class="si-msg1" data-editable="text">Special Offer</div>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    132 × waiting for element to be visible, enabled and stable
+        - element is not visible
+      - retrying click action
+        - waiting 500ms
+
+[2025-08-28T06:31:23.395Z] [INFO] Fetching experiences for namespace: nexusautomation_com
+[2025-08-28T06:31:24.356Z] [INFO] ✅ Successfully fetched 1 experiences
+[2025-08-28T06:31:24.665Z] [INFO] ✅ Successfully deleted experience with ID: ceef7a2b-38b0-4f95-808e-a050372376a7
+[2025-08-28T06:31:24.665Z] [INFO] ✅ Successfully completed experience deletion flow for: UC4 Experience
+[2025-08-28T06:31:24.665Z] [INFO] Fetching triggers for namespace: nexusautomation_com
+[2025-08-28T06:31:24.889Z] [INFO] ✅ Successfully fetched 2 triggers
+[2025-08-28T06:31:25.142Z] [INFO] ✅ Successfully deleted trigger with ID: signal+ff54b9fa-99e1-405c-ad3e-91a65fb0457a
+[2025-08-28T06:31:25.142Z] [INFO] ✅ Successfully completed trigger deletion flow for: UC4 Trigger
+[2025-08-28T06:31:25.143Z] [INFO] Fetching audiences for namespace: nexusautomation_com
+[2025-08-28T06:31:25.477Z] [INFO] ✅ Successfully fetched 13 audiences
+[2025-08-28T06:31:25.725Z] [INFO] ✅ Successfully deleted audience with ID: segment+4be93ff8-cbe2-48e4-9f4e-3399b332a801
+[2025-08-28T06:31:25.725Z] [INFO] ✅ Successfully completed audience deletion flow for: UC4 Trigger

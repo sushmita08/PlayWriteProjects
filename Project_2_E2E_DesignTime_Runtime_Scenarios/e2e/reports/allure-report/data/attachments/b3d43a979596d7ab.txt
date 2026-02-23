@@ -1,0 +1,89 @@
+[2025-08-01T06:48:43.670Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-01T06:48:43.772Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-01T06:48:46.049Z] [INFO] Starting UC5 execution
+[2025-08-01T06:48:46.049Z] [INFO] Starting banner experience creation workflow
+[2025-08-01T06:48:46.049Z] [INFO] Navigating to create a new experience
+[2025-08-01T06:48:47.818Z] [INFO] Waiting for Experiences page to load
+[2025-08-01T06:48:47.876Z] [INFO] Experiences page loaded
+[2025-08-01T06:48:47.990Z] [INFO] Navigated to Experiences page.
+[2025-08-01T06:48:48.034Z] [INFO] Clicked Create Experience button.
+[2025-08-01T06:48:48.034Z] [INFO] Started creating a new experience
+[2025-08-01T06:48:48.034Z] [INFO] Configuring experience target tab with name: UC5 Experience
+[2025-08-01T06:48:49.407Z] [INFO] Entered experience name: UC5 Experience
+[2025-08-01T06:48:49.408Z] [INFO] Handling trigger selection: UC5 Trigger (Create New: true)
+[2025-08-01T06:48:49.465Z] [INFO] Clicked Create Trigger button
+[2025-08-01T06:48:49.466Z] [INFO] Filling trigger form with name: UC5 Trigger
+[2025-08-01T06:48:49.990Z] [INFO] Selecting trigger type: page
+[2025-08-01T06:48:50.053Z] [INFO] Configuring page type trigger
+[2025-08-01T06:48:52.528Z] [INFO] Trigger form filled and saved
+[2025-08-01T06:48:53.428Z] [INFO] Verified trigger UC5 Trigger is selected
+[2025-08-01T06:48:54.593Z] [INFO] Verified audience UC5 Audience is selected
+[2025-08-01T06:48:54.593Z] [INFO] Selected audience: UC5 Audience
+[2025-08-01T06:48:54.593Z] [INFO] Experience target tab configured with name: UC5 Experience
+[2025-08-01T06:48:54.593Z] [INFO] Initializing Action tab navigation
+[2025-08-01T06:48:54.678Z] [INFO] Clicked Action tab button
+[2025-08-01T06:48:54.678Z] [INFO] Action tab navigation complete
+[2025-08-01T06:48:54.678Z] [INFO] Configuring action variation 0
+[2025-08-01T06:48:54.736Z] [INFO] Set allocation to: 0
+[2025-08-01T06:48:54.804Z] [INFO] Selected Desktop device type
+[2025-08-01T06:48:54.804Z] [INFO] Configuring banner for Desktop
+[2025-08-01T06:48:54.804Z] [INFO] Adding and configuring text element
+[2025-08-01T06:48:54.866Z] [INFO] Added text element
+[2025-08-01T06:48:55.163Z] [INFO] Set text to: Special Offer for You!
+[2025-08-01T06:48:55.176Z] [INFO] Set text color to: #333333
+[2025-08-01T06:48:55.187Z] [INFO] Set font size to: 24
+[2025-08-01T06:48:55.232Z] [INFO] Clicked Apply button
+[2025-08-01T06:48:55.232Z] [INFO] Main text element configured
+[2025-08-01T06:48:55.232Z] [INFO] Text element(s) configuration completed
+[2025-08-01T06:48:55.232Z] [INFO] Adding and configuring button element
+[2025-08-01T06:48:55.297Z] [INFO] Added button element
+[2025-08-01T06:48:55.581Z] [INFO] Set button text to: Get Discount
+[2025-08-01T06:48:55.717Z] [INFO] Set background color to: #0066cc
+[2025-08-01T06:48:55.743Z] [INFO] Set text color to: #ffffff
+[2025-08-01T06:48:55.757Z] [INFO] Set border radius to: 4
+[2025-08-01T06:48:55.806Z] [INFO] Clicked Apply button
+[2025-08-01T06:48:55.806Z] [INFO] Button element added and configured
+[2025-08-01T06:48:56.730Z] [INFO] Set render frequency to: 1
+[2025-08-01T06:48:58.912Z] [INFO] Selected offer: 10% off
+[2025-08-01T06:48:58.913Z] [INFO] Completed configuring banner for Desktop
+[2025-08-01T06:48:58.966Z] [INFO] Selected Mobile device type
+[2025-08-01T06:48:58.967Z] [INFO] Configuring banner for Mobile
+[2025-08-01T06:48:58.967Z] [INFO] Adding and configuring text element
+[2025-08-01T06:48:59.015Z] [INFO] Added text element
+[2025-08-01T06:48:59.304Z] [INFO] Set text to: Special Offer for You!
+[2025-08-01T06:48:59.316Z] [INFO] Set text color to: #333333
+[2025-08-01T06:48:59.329Z] [INFO] Set font size to: 24
+[2025-08-01T06:48:59.365Z] [INFO] Clicked Apply button
+[2025-08-01T06:48:59.365Z] [INFO] Main text element configured
+[2025-08-01T06:48:59.365Z] [INFO] Text element(s) configuration completed
+[2025-08-01T06:48:59.365Z] [INFO] Adding and configuring button element
+[2025-08-01T06:48:59.417Z] [INFO] Added button element
+[2025-08-01T06:48:59.700Z] [INFO] Set button text to: Get Discount
+[2025-08-01T06:48:59.783Z] [INFO] Set background color to: #0066cc
+[2025-08-01T06:48:59.800Z] [INFO] Set text color to: #ffffff
+[2025-08-01T06:48:59.813Z] [INFO] Set border radius to: 4
+[2025-08-01T06:48:59.850Z] [INFO] Clicked Apply button
+[2025-08-01T06:48:59.850Z] [INFO] Button element added and configured
+[2025-08-01T06:49:00.788Z] [INFO] Set render frequency to: 1
+[2025-08-01T06:49:02.947Z] [INFO] Selected offer: 10% off
+[2025-08-01T06:49:02.947Z] [INFO] Completed configuring banner for Mobile
+[2025-08-01T06:49:02.947Z] [INFO] Completed configuring variation 0
+[2025-08-01T06:49:02.948Z] [INFO] Navigating to Schedule tab
+[2025-08-01T06:49:03.023Z] [INFO] Clicked Schedule tab button
+[2025-08-01T06:49:03.023Z] [INFO] Navigated to Schedule tab
+[2025-08-01T06:49:03.024Z] [INFO] Configuring schedule
+[2025-08-01T06:49:03.024Z] [INFO] Configuring cooldown period: 1 Days after Offer is issued
+[2025-08-01T06:49:03.103Z] [INFO] Set cooldown period to: Offer is issued
+[2025-08-01T06:49:03.148Z] [INFO] Set cooldown duration to: 1
+[2025-08-01T06:49:03.463Z] [INFO] Set cooldown unit to: Days
+[2025-08-01T06:49:03.463Z] [INFO] Cooldown period configured
+[2025-08-01T06:49:03.463Z] [INFO] Schedule configured
+[2025-08-01T06:49:03.463Z] [INFO] Publishing experience
+[2025-08-01T06:49:04.433Z] [INFO] Clicked Publish button
+[2025-08-01T06:49:04.501Z] [INFO] Experience published successfully
+[2025-08-01T06:49:04.501Z] [INFO] Verifying that experience "UC5 Experience" is published
+[2025-08-01T06:49:04.511Z] [INFO] Verifying that experience "UC5 Experience" exists in the list
+[2025-08-01T06:49:08.413Z] [INFO] Experience "UC5 Experience" found in the list
+[2025-08-01T06:49:10.514Z] [INFO] Experience "UC5 Experience" is published successfully
+[2025-08-01T06:49:10.514Z] [INFO] Banner experience "UC5 Experience" created successfully
+[2025-08-01T06:49:10.515Z] [INFO] Test experience "UC5 Experience" created for runtime verification

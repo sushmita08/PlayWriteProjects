@@ -1,0 +1,7 @@
+[2025-08-01T06:54:34.881Z] [INFO] Current URL: https://zbui-1.zineone.com/demo-store/
+[2025-08-01T06:54:34.891Z] [INFO] Successfully stored credentials in localStorage
+[2025-08-01T06:54:35.173Z] [INFO] Redirected to: https://zbui-1.zineone.com/demo-store/redirect.html?target=https%3A%2F%2Fzbui-1.zineone.com%2Fdemo-store%2Fhomepage.html&referrer=
+[2025-08-01T06:56:04.016Z] [INFO] Fetching experiences for namespace: nexusautomation_com
+[2025-08-01T06:56:05.127Z] [INFO] ✅ Successfully fetched 1 experiences
+[2025-08-01T06:56:05.786Z] [INFO] ✅ Successfully deleted experience with ID: 24e1adcc-44c6-4c88-950f-d3656b980c8c
+[2025-08-01T06:56:05.786Z] [INFO] ✅ Successfully completed experience deletion flow for: UC7 Experience

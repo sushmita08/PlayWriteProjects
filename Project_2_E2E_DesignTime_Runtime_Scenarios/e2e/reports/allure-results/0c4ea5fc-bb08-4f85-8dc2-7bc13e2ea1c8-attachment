@@ -1,0 +1,94 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Create and verify %off offer and upload the coupons
+- Location: /Users/zineone/nexus-fe/c2-frontend/e2e/tests/offerManagement.spec.ts:25:3
+
+# Error details
+
+```
+Error: locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator('[data-testid="offer-row-${index}"]')
+
+    at OfferManagementPage.deleteOffers (/Users/zineone/nexus-fe/c2-frontend/e2e/pages/OfferManagementPage.ts:52:21)
+    at /Users/zineone/nexus-fe/c2-frontend/e2e/tests/offerManagement.spec.ts:31:31
+```
+
+# Test source
+
+```ts
+   1 |
+   2 | import { Page } from '@playwright/test';
+   3 |
+   4 | export class OfferManagementPage {
+   5 |
+   6 |     readonly page: Page;
+   7 |     constructor(page: Page) {
+   8 |         this.page = page;
+   9 |     }
+  10 |
+  11 |     async navigateToOfferManagement(){
+  12 |         const offerManagementButton = this.page.locator('//span[normalize-space()="Offer Management"]');
+  13 |         await this.page.click('[data-testid="ExpandMoreIcon"]');
+  14 |         await this.page.waitForTimeout(1000);
+  15 |         await offerManagementButton.click();
+  16 |     }
+  17 |
+  18 | async clickOnCreateOfferButton(){
+  19 |     const createOfferButton = this.page.locator('[data-testid="manage-offer-page-create-offer-button"]');
+  20 |     await createOfferButton.click();
+  21 |     await this.page.waitForTimeout(2000);
+  22 |
+  23 | }
+  24 |
+  25 | async fillOffeDetails(offerName: string, offerType: string, offerValue: string, thresholdValue: string, expiryDate: string){
+  26 |     let testid = "";
+  27 |     if(offerType == "perOff"){
+  28 |         testid = "percent-off-radio";
+  29 |     }else if(offerType == "dollerOff"){
+  30 |         testid = "dollar-off-radio";
+  31 |     }else if(offerType == "freeShipping"){
+  32 |         testid = "free-shipping-radio";
+  33 |     }
+  34 |     const offerNameInput = this.page.locator(`[data-testid="offer-name-input"] input`);
+  35 |     await offerNameInput.fill(offerName);
+  36 |     await this.page.click(`[data-testid=${testid}]`);
+  37 |     const offerValueInput = this.page.locator(`[data-testid="offer-value-input"] input`);
+  38 |     await offerValueInput.fill(offerValue);
+  39 |     const thresholdValueInput = this.page.locator(`[data-testid="threshold-value-input"] input`);
+  40 |     await thresholdValueInput.fill(thresholdValue);
+  41 |     const expiryDateInput = this.page.locator(`[data-testid="expiry-date-container"] input`);
+  42 |     await expiryDateInput.fill(expiryDate);
+  43 | }
+  44 |
+  45 | async clickOnSaveButton(){
+  46 |     const saveButton = this.page.locator('[data-testid="save-offer-button"]');
+  47 |     await saveButton.click();
+  48 | }
+  49 |
+  50 | async deleteOffers(){
+  51 |     const offerList = this.page.locator('[data-testid="offer-row-${index}"]');
+> 52 |     await offerList.click();
+     |                     ^ Error: locator.click: Target page, context or browser has been closed
+  53 |     const deleteButton = this.page.locator('[data-testid="delete-button"]');
+  54 |     await deleteButton.click();
+  55 |     await this.page.waitForTimeout(2000); 
+  56 |     const confirmButton = this.page.locator('//button[normalize-space()="Delete"]');
+  57 |     await confirmButton.click();
+  58 |     await this.page.waitForTimeout(5000); 
+  59 | }
+  60 |
+  61 | async clickOnCancelButton(){
+  62 |     const cancelButton = this.page.locator('[data-testid="back-button"]');
+  63 |     await cancelButton.click();
+  64 | }
+  65 |
+  66 |
+  67 | }
+```

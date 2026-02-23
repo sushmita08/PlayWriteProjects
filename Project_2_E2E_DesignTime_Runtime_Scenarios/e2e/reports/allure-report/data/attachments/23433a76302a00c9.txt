@@ -1,0 +1,45 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Create and verify %off offer and upload the coupons
+- Location: /Users/zineone/nexus-fe/c2-frontend/e2e/tests/offerManagement.spec.ts:25:3
+
+# Error details
+
+```
+Error: locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator('header[class="section-navbar"] li:nth-child(3)')
+
+    at OfferManagementPage.navigateToOfferManagement (/Users/zineone/nexus-fe/c2-frontend/e2e/pages/OfferManagementPage.ts:12:83)
+    at /Users/zineone/nexus-fe/c2-frontend/e2e/tests/offerManagement.spec.ts:27:31
+```
+
+# Test source
+
+```ts
+   1 |
+   2 | import { Page } from '@playwright/test';
+   3 |
+   4 | export class OfferManagementPage {
+   5 |
+   6 |     readonly page: Page;
+   7 |     constructor(page: Page) {
+   8 |         this.page = page;
+   9 |     }
+  10 |
+  11 |     async navigateToOfferManagement(){
+> 12 |         await this.page.locator('header[class="section-navbar"] li:nth-child(3)').click();
+     |                                                                                   ^ Error: locator.click: Target page, context or browser has been closed
+  13 |         await this.page.waitForLoadState('networkidle');
+  14 |     }
+  15 |
+  16 |
+  17 |
+  18 | }
+```

@@ -1,0 +1,17 @@
+[2025-08-01T06:57:15.407Z] [INFO] Current URL: https://zbui-1.zineone.com/demo-store/
+[2025-08-01T06:57:15.419Z] [INFO] Successfully stored credentials in localStorage
+[2025-08-01T06:57:15.721Z] [INFO] Redirected to: https://zbui-1.zineone.com/demo-store/redirect.html?target=https%3A%2F%2Fzbui-1.zineone.com%2Fdemo-store%2Fhomepage.html&referrer=
+[2025-08-01T06:57:26.711Z] [INFO] profileId: 9d3ae9b2-d56d-4584-aa59-b750cc07009b, z1SessionTrackingId: 9d3ae9b2-d56d-4584-aa59-b750cc07009b
+[2025-08-01T06:57:26.711Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:57:30.073Z] [INFO] profileId: 9d3ae9b2-d56d-4584-aa59-b750cc07009b, z1SessionTrackingId: 9d3ae9b2-d56d-4584-aa59-b750cc07009b
+[2025-08-01T06:57:30.073Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:57:46.275Z] [INFO] Popup banner found
+[2025-08-01T06:57:50.101Z] [INFO] Current URL: https://zbui-1.zineone.com/demo-store/index.html
+[2025-08-01T06:57:50.112Z] [INFO] Successfully stored credentials in localStorage
+[2025-08-01T06:57:50.180Z] [INFO] Redirected to: https://zbui-1.zineone.com/demo-store/redirect.html?target=https%3A%2F%2Fzbui-1.zineone.com%2Fdemo-store%2Fhomepage.html&referrer=
+[2025-08-01T06:57:55.794Z] [INFO] profileId: 63f8132b-2425-42e0-b690-73e9ee19c62a, z1SessionTrackingId: 63f8132b-2425-42e0-b690-73e9ee19c62a
+[2025-08-01T06:57:55.795Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:58:02.619Z] [INFO] Fetching experiences for namespace: nexusautomation_com
+[2025-08-01T06:58:04.924Z] [INFO] ✅ Successfully fetched 1 experiences
+[2025-08-01T06:58:05.533Z] [INFO] ✅ Successfully deleted experience with ID: 1ba2ec83-4313-49c4-af15-97b90d9bf34e
+[2025-08-01T06:58:05.534Z] [INFO] ✅ Successfully completed experience deletion flow for: UC8 Experience

@@ -1,0 +1,8 @@
+TAP version 13
+# Subtest: Offer Management Page Tests
+ok 1 - Offer Management Page Tests
+  ---
+  duration_ms: 0.556666
+  type: 'suite'
+  ...
+[2025-09-17T11:03:18.404Z] [INFO] ✅ Authentication successful: Ready for offer management tests

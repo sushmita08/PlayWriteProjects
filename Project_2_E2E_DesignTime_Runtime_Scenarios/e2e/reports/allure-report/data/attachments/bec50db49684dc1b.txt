@@ -1,0 +1,14 @@
+[2025-08-01T06:56:30.801Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-01T06:56:33.174Z] [INFO] Current URL: https://zbui-1.zineone.com/demo-store/
+[2025-08-01T06:56:33.205Z] [INFO] Successfully stored credentials in localStorage
+[2025-08-01T06:56:33.503Z] [INFO] Redirected to: https://zbui-1.zineone.com/demo-store/redirect.html?target=https%3A%2F%2Fzbui-1.zineone.com%2Fdemo-store%2Fhomepage.html&referrer=
+[2025-08-01T06:56:41.703Z] [INFO] profileId: 05d47a14-a780-434b-9594-a15da5c41a87, z1SessionTrackingId: 05d47a14-a780-434b-9594-a15da5c41a87
+[2025-08-01T06:56:41.703Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:56:45.113Z] [INFO] profileId: 05d47a14-a780-434b-9594-a15da5c41a87, z1SessionTrackingId: 05d47a14-a780-434b-9594-a15da5c41a87
+[2025-08-01T06:56:45.113Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:57:00.267Z] [INFO] Popup banner found
+[2025-08-01T06:57:01.113Z] [INFO] Current URL: https://zbui-1.zineone.com/demo-store/index.html
+[2025-08-01T06:57:01.122Z] [INFO] Successfully stored credentials in localStorage
+[2025-08-01T06:57:01.178Z] [INFO] Redirected to: https://zbui-1.zineone.com/demo-store/redirect.html?target=https%3A%2F%2Fzbui-1.zineone.com%2Fdemo-store%2Fhomepage.html&referrer=
+[2025-08-01T06:57:06.767Z] [INFO] profileId: 5f7498ec-bf80-4874-b55f-0d196077096c, z1SessionTrackingId: 5f7498ec-bf80-4874-b55f-0d196077096c
+[2025-08-01T06:57:06.767Z] [ERROR] 🎯 Event request not received

@@ -1,0 +1,250 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: UC11: Verify offer is shown to user when user converts from annon to known in a session >> Verify the same variation to be shown to maintain the stickiness - DesktopWeb
+- Location: /Users/zineone/nexus-fe/c2-frontend/e2e/tests/runtime/uatUsecases.spec.ts:2611:3
+
+# Error details
+
+```
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+    at /Users/zineone/nexus-fe/c2-frontend/e2e/tests/runtime/uatUsecases.spec.ts:2658:22
+    at /Users/zineone/nexus-fe/c2-frontend/e2e/tests/runtime/uatUsecases.spec.ts:2650:5
+```
+
+# Page snapshot
+
+```yaml
+- banner:
+  - paragraph: Minimal shipping, 30 days returns & refunds guarantee.
+  - link "Landing"
+  - link "ydbtb, Sign Out"
+  - link "Session AI Demo Store":
+    - img "Session AI Demo Store"
+  - navigation:
+    - list:
+      - listitem:
+        - link "Home"
+      - listitem:
+        - link "About"
+      - listitem:
+        - link "Policies"
+      - listitem:
+        - link "Contact"
+      - listitem:
+        - link " 0"
+- article:
+  - text: New
+  - img "Made in USA 992 Core"
+  - heading "Made in USA 992 Core" [level=2]
+  - text:     
+  - paragraph: "SKU:"
+  - paragraph: 1-M7/W8.5
+  - paragraph: The legendary 992 returns to the Made in USA Collection. This fan-favorite silhouette remains as classic as ever. The modern, technical design lines are outfitted in premium suede and mesh, with ABZORB cushioning at the heel and forefoot providing the unmistakable feeling of peerless comfort.
+  - paragraph: $199.99
+  - paragraph
+  - paragraph: "Size Available:"
+  - combobox:
+    - option "M7/W8.5" [selected]
+    - option "M8/W9.5"
+    - option "M9/W10.5"
+    - option "M10/W11.5"
+  - paragraph: Quantity
+  - button "+"
+  - paragraph: "1"
+  - button "-"
+  - button " Add To Cart"
+- contentinfo:
+  - img "logo"
+  - paragraph: Welcome to Session AI Demo Store!
+  - img "cards"
+  - heading "SHOPPING" [level=4]
+  - link "Computer Store"
+  - link "Laptop Store"
+  - link "Accessories"
+  - link "Sales & Discount"
+  - heading "Experience" [level=4]
+  - link "Contact Us"
+  - link "Payment Method"
+  - link "Delivery"
+  - link "Return and Exchange"
+  - heading "NEWSLETTER" [level=4]
+  - paragraph: Be the first to know about new arrivals, sales & promos!
+  - textbox "Your Email"
+  - separator
+```
+
+# Test source
+
+```ts
+  2558 |               },
+  2559 |               settings: {
+  2560 |                 renderFrequency: testSuite.usecases.uc11.renderFrequency,
+  2561 |                 closeThreshold: testSuite.usecases.uc11.closeThreshold,
+  2562 |                 offer: testSuite.usecases.uc11.offer
+  2563 |               }
+  2564 |             },
+  2565 |           {
+  2566 |             deviceType: "Mobile",
+  2567 |               bannerConfig: {
+  2568 |                 textConfig: {
+  2569 |                   text: 'Welcome Back!',
+  2570 |                   textColor: '#333333',
+  2571 |                   fontSize: '24'
+  2572 |                 },
+  2573 |                 buttonConfig: {
+  2574 |                   text: 'Get Member Discount',
+  2575 |                   backgroundColor: '#0066cc',
+  2576 |                   textColor: '#ffffff',
+  2577 |                   borderRadius: '4'
+  2578 |                 }
+  2579 |               },
+  2580 |               settings: {
+  2581 |                 renderFrequency: testSuite.usecases.uc11.renderFrequency,
+  2582 |                 closeThreshold: testSuite.usecases.uc11.closeThreshold,
+  2583 |                 offer: testSuite.usecases.uc11.offer
+  2584 |               }
+  2585 |             }
+  2586 |           ]
+  2587 |           }],
+  2588 |           experienceSettings: {
+  2589 |             allocation: "0"
+  2590 |           },
+  2591 |           scheduleConfig: {
+  2592 |             cooldownPeriod: {
+  2593 |               triggerEvent: 'Offer is issued',
+  2594 |               value: '1',
+  2595 |               unit: 'Days'
+  2596 |             }
+  2597 |           },
+  2598 |           verifyPublished: true
+  2599 |         }
+  2600 |       );
+  2601 |
+  2602 |       experienceName = result.experienceName;
+  2603 |       logger.info(`Test experience "${experienceName}" created for session activity verification`);
+  2604 |       await expect(true).toBeTruthy();
+  2605 |     } catch (error) {
+  2606 |       logger.error('Failed to create experience:', error);
+  2607 |       throw error;
+  2608 |     }
+  2609 |   });
+  2610 |
+  2611 |   test('Verify the same variation to be shown to maintain the stickiness - DesktopWeb', async ({ page }) => {
+  2612 |     const actionRenderPage = new ActionRenderPage(page);
+  2613 |     const websiteNavigationAndClicksPage = new WebsiteNavigationAndClicksPage(page);
+  2614 |
+  2615 |     await test.step('Create new user', async () => {
+  2616 |       await actionRenderPage.loadWebsite();
+  2617 |       await actionRenderPage.addAPIKeyAndNSInfo();
+  2618 |       await actionRenderPage.selectReferer(testSuite.usecases.uc11.referrer);
+  2619 |       await actionRenderPage.testItButtonClick();
+  2620 |       await actionRenderPage.userLogin();
+  2621 |       // await websiteNavigationAndClicksPage.sessionEndCall();
+  2622 |     });
+  2623 |
+  2624 |     await test.step('Load the site and Add APIkey and NS info', async () => {
+  2625 |       await actionRenderPage.clickOnLandingPage();
+  2626 |       await actionRenderPage.addAPIKeyAndNSInfo();
+  2627 |       await actionRenderPage.selectReferer(testSuite.usecases.uc11.referrer);
+  2628 |       await actionRenderPage.testItButtonClick();
+  2629 |     })
+  2630 |
+  2631 |     await test.step('Peform 5 clicks on the website', async () => {
+  2632 |       await websiteNavigationAndClicksPage.viewProductClick();
+  2633 |       await websiteNavigationAndClicksPage.viewHomeClick();
+  2634 |       await websiteNavigationAndClicksPage.viewCategoryClick("Women");
+  2635 |       await websiteNavigationAndClicksPage.viewProductClick();
+  2636 |     });
+  2637 |
+  2638 |     await test.step('Verify pill box banner renders and store the offer text', async () => {
+  2639 |       const banner = await verifyPillBoxBanner(page);
+  2640 |       expect(banner).toBe(true);
+  2641 |       offerTitle = await actionRenderPage.fetchPillBoxOfferText();
+  2642 |     });
+  2643 |
+  2644 |     await test.step('Verify closing the offer pillbox should not show', async () => {
+  2645 |       await actionRenderPage.closeClickOnPillBox();
+  2646 |       const banner = await verifyPillBoxBanner(page);
+  2647 |       expect(banner).toBe(false);
+  2648 |     })
+  2649 |
+  2650 |     await test.step('Verify Offer After Login with Existing User', async () => {
+  2651 |       await actionRenderPage.userLogin(actionRenderPage.userId);
+  2652 |       await websiteNavigationAndClicksPage.viewHomeClick();
+  2653 |       await websiteNavigationAndClicksPage.viewProductClick();
+  2654 |       // await websiteNavigationAndClicksPage.viewHomeClick();
+  2655 |       // await websiteNavigationAndClicksPage.viewCategoryClick("Women");
+  2656 |       // await websiteNavigationAndClicksPage.viewProductClick();
+  2657 |       const banner = await verifyPillBoxBanner(page);
+> 2658 |       expect(banner).toBe(true);
+       |                      ^ Error: expect(received).toBe(expected) // Object.is equality
+  2659 |       const nextOfferText = await actionRenderPage.fetchPillBoxOfferText();
+  2660 |       expect(nextOfferText).toBe(offerTitle);
+  2661 |
+  2662 |     });
+  2663 |   });
+  2664 |
+  2665 |   test('Verify the same variation to be shown to maintain the stickiness - MobileWeb', async ({ page }) => {
+  2666 |     const actionRenderPage = new ActionRenderPage(page);
+  2667 |     const websiteNavigationAndClicksPage = new WebsiteNavigationAndClicksPage(page);
+  2668 |
+  2669 |     await test.step('Create new user', async () => {
+  2670 |       await actionRenderPage.loadWebsite();
+  2671 |       await actionRenderPage.addAPIKeyAndNSInfo();
+  2672 |       await actionRenderPage.selectReferer(testSuite.usecases.uc11.referrer);
+  2673 |       await actionRenderPage.testItButtonClick();
+  2674 |       await actionRenderPage.userLogin();
+  2675 |       // await websiteNavigationAndClicksPage.sessionEndCall();
+  2676 |     });
+  2677 |
+  2678 |     await test.step('Load the site and Add APIkey and NS info', async () => {
+  2679 |       await actionRenderPage.clickOnLandingPage();
+  2680 |       await actionRenderPage.addAPIKeyAndNSInfo();
+  2681 |       await actionRenderPage.selectReferer(testSuite.usecases.uc11.referrer);
+  2682 |       await actionRenderPage.testItButtonClick();
+  2683 |     })
+  2684 |
+  2685 |     await test.step('Peform 5 clicks on the website', async () => {
+  2686 |       await websiteNavigationAndClicksPage.viewProductClick();
+  2687 |       await websiteNavigationAndClicksPage.viewHomeClick();
+  2688 |       await websiteNavigationAndClicksPage.viewCategoryClick("Women");
+  2689 |       await websiteNavigationAndClicksPage.viewProductClick();
+  2690 |     });
+  2691 |
+  2692 |     await test.step('Verify pill box banner renders and store the offer text', async () => {
+  2693 |       const banner = await verifyPillBoxBanner(page);
+  2694 |       expect(banner).toBe(true);
+  2695 |       offerTitle = await actionRenderPage.fetchPillBoxOfferText();
+  2696 |     });
+  2697 |
+  2698 |     await test.step('Verify closing the offer pillbox should not show', async () => {
+  2699 |       await actionRenderPage.closeClickOnPillBox();
+  2700 |       const banner = await verifyPillBoxBanner(page);
+  2701 |       expect(banner).toBe(false);
+  2702 |     })
+  2703 |
+  2704 |     await test.step('Verify Offer After Login with Existing User', async () => {
+  2705 |       await actionRenderPage.userLogin(actionRenderPage.userId);
+  2706 |       await websiteNavigationAndClicksPage.viewHomeClick();
+  2707 |       await websiteNavigationAndClicksPage.viewProductClick();
+  2708 |       // await websiteNavigationAndClicksPage.viewHomeClick();
+  2709 |       // await websiteNavigationAndClicksPage.viewCategoryClick("Women");
+  2710 |       // await websiteNavigationAndClicksPage.viewProductClick();
+  2711 |       const banner = await verifyPillBoxBanner(page);
+  2712 |       expect(banner).toBe(true);
+  2713 |       const nextOfferText = await actionRenderPage.fetchPillBoxOfferText();
+  2714 |       expect(nextOfferText).toBe(offerTitle);
+  2715 |
+  2716 |     });
+  2717 |   });
+  2718 | });
+```

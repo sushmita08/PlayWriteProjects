@@ -1,0 +1,167 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Create and verify %off offer and upload the coupons
+- Location: /Users/zineone/nexus-fe/c2-frontend/e2e/tests/offerManagement.spec.ts:6:3
+
+# Error details
+
+```
+Error: locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator('header[class="section-navbar"] li:nth-child(3)')
+
+    at OfferManagementPage.navigateToOfferManagement (/Users/zineone/nexus-fe/c2-frontend/e2e/pages/OfferManagementPage.ts:40:83)
+    at /Users/zineone/nexus-fe/c2-frontend/e2e/tests/offerManagement.spec.ts:8:31
+```
+
+# Test source
+
+```ts
+   1 |
+   2 | import { Page, expect } from '@playwright/test';
+   3 | import { BasePage } from './BasePage';
+   4 | import logger from '@e2e/utils/logger';
+   5 | import * as path from 'path';
+   6 |
+   7 | export class OfferManagementPage extends BasePage {
+   8 |     readonly page: Page;
+   9 |
+   10 |     // Selectors for Offer Management UI
+   11 |     private readonly createOfferButton = '[data-testid="create-offer-button"]';
+   12 |     private readonly offerNameInput = 'input[name="name"]';
+   13 |     private readonly offerTypeDropdown = '[data-testid="offer-type-dropdown"]';
+   14 |     private readonly percentOffOption = '[data-testid="percent-off-option"]';
+   15 |     private readonly offerValueInput = 'input[name="value"]';
+   16 |     private readonly thresholdValueInput = 'input[name="threshold"]';
+   17 |     private readonly promoCodeInput = 'input[name="promoCode"]';
+   18 |     private readonly multiuseCheckbox = 'input[name="multiuse"]';
+   19 |     private readonly expiryDateInput = 'input[name="expiry"]';
+   20 |     private readonly saveOfferButton = '[data-testid="save-offer-button"]';
+   21 |     private readonly uploadCouponsTab = '[data-testid="upload-coupons-tab"]';
+   22 |     private readonly fileUploadInput = 'input[type="file"]';
+   23 |     private readonly uploadButton = '[data-testid="upload-button"]';
+   24 |     private readonly offerListTable = '[data-testid="offer-list-table"]';
+   25 |     private readonly offerRowByName = (name: string) => `[data-testid="offer-row-${name}"]`;
+   26 |     private readonly confirmDialog = '[data-testid="confirm-dialog"]';
+   27 |     private readonly confirmButton = '[data-testid="confirm-button"]';
+   28 |     private readonly successMessage = '[data-testid="success-message"]';
+   29 |
+   30 |     constructor(page: Page) {
+   31 |         super(page, '/manage-offers');
+   32 |         this.page = page;
+   33 |     }
+   34 |
+   35 |     /**
+   36 |      * Navigate to the Offer Management page
+   37 |      */
+   38 |     async navigateToOfferManagement(): Promise<void> {
+   39 |         logger.info('Navigating to Offer Management page');
+>  40 |         await this.page.locator('header[class="section-navbar"] li:nth-child(3)').click();
+      |                                                                                   ^ Error: locator.click: Target page, context or browser has been closed
+   41 |         await this.page.waitForLoadState('networkidle');
+   42 |         logger.info('Successfully navigated to Offer Management page');
+   43 |     }
+   44 |
+   45 |     /**
+   46 |      * Click the Create Offer button to open the create offer dialog
+   47 |      */
+   48 |     async clickCreateOffer(): Promise<void> {
+   49 |         logger.info('Clicking Create Offer button');
+   50 |         await this.page.click(this.createOfferButton);
+   51 |         await this.page.waitForSelector('[data-testid="create-offer-dialog"]', { state: 'visible' });
+   52 |         logger.info('Create Offer dialog opened');
+   53 |     }
+   54 |
+   55 |     /**
+   56 |      * Fill in the offer name
+   57 |      */
+   58 |     async fillOfferName(name: string): Promise<void> {
+   59 |         logger.info(`Filling offer name: ${name}`);
+   60 |         await this.fillField(this.page.locator(this.offerNameInput), name);
+   61 |     }
+   62 |
+   63 |     /**
+   64 |      * Select offer type (percent_off, amount_off, free_shipping)
+   65 |      */
+   66 |     async selectOfferType(type: 'percent_off' | 'amount_off' | 'free_shipping'): Promise<void> {
+   67 |         logger.info(`Selecting offer type: ${type}`);
+   68 |         await this.page.click(this.offerTypeDropdown);
+   69 |         await this.page.click(`[data-testid="${type}-option"]`);
+   70 |         await this.page.waitForTimeout(500); // Wait for UI to update
+   71 |     }
+   72 |
+   73 |     /**
+   74 |      * Fill in the offer value (percentage, amount, etc.)
+   75 |      */
+   76 |     async fillOfferValue(value: string): Promise<void> {
+   77 |         logger.info(`Filling offer value: ${value}`);
+   78 |         await this.fillField(this.page.locator(this.offerValueInput), value);
+   79 |     }
+   80 |
+   81 |     /**
+   82 |      * Fill in the threshold value
+   83 |      */
+   84 |     async fillThresholdValue(threshold: string): Promise<void> {
+   85 |         logger.info(`Filling threshold value: ${threshold}`);
+   86 |         await this.fillField(this.page.locator(this.thresholdValueInput), threshold);
+   87 |     }
+   88 |
+   89 |     /**
+   90 |      * Fill in the promo code
+   91 |      */
+   92 |     async fillPromoCode(promoCode: string): Promise<void> {
+   93 |         logger.info(`Filling promo code: ${promoCode}`);
+   94 |         await this.fillField(this.page.locator(this.promoCodeInput), promoCode);
+   95 |     }
+   96 |
+   97 |     /**
+   98 |      * Toggle multiuse option
+   99 |      */
+  100 |     async toggleMultiuse(enable: boolean): Promise<void> {
+  101 |         logger.info(`Setting multiuse to: ${enable}`);
+  102 |         const checkbox = this.page.locator(this.multiuseCheckbox);
+  103 |         const isChecked = await checkbox.isChecked();
+  104 |         if (isChecked !== enable) {
+  105 |             await checkbox.click();
+  106 |         }
+  107 |     }
+  108 |
+  109 |     /**
+  110 |      * Set expiry date
+  111 |      */
+  112 |     async setExpiryDate(date: string): Promise<void> {
+  113 |         logger.info(`Setting expiry date: ${date}`);
+  114 |         await this.fillField(this.page.locator(this.expiryDateInput), date);
+  115 |     }
+  116 |
+  117 |     /**
+  118 |      * Save the offer
+  119 |      */
+  120 |     async saveOffer(): Promise<void> {
+  121 |         logger.info('Saving offer');
+  122 |         await this.page.click(this.saveOfferButton);
+  123 |         await this.page.waitForSelector(this.successMessage, { state: 'visible', timeout: 10000 });
+  124 |         logger.info('Offer saved successfully');
+  125 |     }
+  126 |
+  127 |     /**
+  128 |      * Navigate to upload coupons tab
+  129 |      */
+  130 |     async navigateToUploadCouponsTab(): Promise<void> {
+  131 |         logger.info('Navigating to Upload Coupons tab');
+  132 |         await this.page.click(this.uploadCouponsTab);
+  133 |         await this.page.waitForTimeout(1000); // Wait for tab to load
+  134 |     }
+  135 |
+  136 |     /**
+  137 |      * Upload coupon CSV file
+  138 |      */
+  139 |     async uploadCouponFile(fileName: string): Promise<void> {
+  140 |         logger.info(`Uploading coupon file: ${fileName}`);
+```

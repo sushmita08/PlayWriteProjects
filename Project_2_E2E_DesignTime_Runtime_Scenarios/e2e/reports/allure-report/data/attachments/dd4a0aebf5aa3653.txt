@@ -1,0 +1,59 @@
+[2025-08-01T10:04:24.316Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-01T10:04:24.679Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-01T10:04:27.046Z] [INFO] Starting UC4 execution
+[2025-08-01T10:04:27.046Z] [INFO] Starting banner experience creation workflow
+[2025-08-01T10:04:27.047Z] [INFO] Navigating to create a new experience
+[2025-08-01T10:04:28.234Z] [INFO] Waiting for Experiences page to load
+[2025-08-01T10:04:38.247Z] [ERROR] Failed to create experience: page.waitForSelector: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('h1, h2, h3, h4, h5, h6') to be visible
+
+[2025-08-01T10:04:38.592Z] [INFO] Fetching experiences for namespace: nexusautomation_com
+[2025-08-01T10:04:39.509Z] [ERROR] Error fetching experiences: Failed to fetch experiences: <html>
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+<title>Error 401 Unauthorized</title>
+</head>
+<body><h2>HTTP ERROR 401 Unauthorized</h2>
+<table>
+<tr><th>URI:</th><td>/c2/data/bx/experience/allInstances</td></tr>
+<tr><th>STATUS:</th><td>401</td></tr>
+<tr><th>MESSAGE:</th><td>Unauthorized</td></tr>
+<tr><th>SERVLET:</th><td>org.springframework.web.servlet.DispatcherServlet-875c076</td></tr>
+</table>
+
+</body>
+</html>
+
+[2025-08-01T10:04:39.509Z] [ERROR] ❌ Failed to delete experience: Error: Failed to fetch experiences: <html>
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+<title>Error 401 Unauthorized</title>
+</head>
+<body><h2>HTTP ERROR 401 Unauthorized</h2>
+<table>
+<tr><th>URI:</th><td>/c2/data/bx/experience/allInstances</td></tr>
+<tr><th>STATUS:</th><td>401</td></tr>
+<tr><th>MESSAGE:</th><td>Unauthorized</td></tr>
+<tr><th>SERVLET:</th><td>org.springframework.web.servlet.DispatcherServlet-875c076</td></tr>
+</table>
+
+</body>
+</html>
+
+[2025-08-01T10:04:39.509Z] [INFO] Cleanup failed: Failed to fetch experiences: <html>
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+<title>Error 401 Unauthorized</title>
+</head>
+<body><h2>HTTP ERROR 401 Unauthorized</h2>
+<table>
+<tr><th>URI:</th><td>/c2/data/bx/experience/allInstances</td></tr>
+<tr><th>STATUS:</th><td>401</td></tr>
+<tr><th>MESSAGE:</th><td>Unauthorized</td></tr>
+<tr><th>SERVLET:</th><td>org.springframework.web.servlet.DispatcherServlet-875c076</td></tr>
+</table>
+
+</body>
+</html>
+

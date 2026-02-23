@@ -1,0 +1,60 @@
+[2025-08-28T07:07:50.599Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-28T07:07:51.156Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-28T07:07:53.252Z] [INFO] Starting UC1 execution
+[2025-08-28T07:07:53.252Z] [INFO] Starting banner experience creation workflow
+[2025-08-28T07:07:53.252Z] [INFO] Navigating to create a new experience
+[2025-08-28T07:07:56.421Z] [INFO] Waiting for Experiences page to load
+[2025-08-28T07:07:56.490Z] [INFO] Experiences page loaded
+[2025-08-28T07:07:56.583Z] [INFO] Navigated to Experiences page.
+[2025-08-28T07:07:56.636Z] [INFO] Clicked Create Experience button.
+[2025-08-28T07:07:56.636Z] [INFO] Started creating a new experience
+[2025-08-28T07:07:56.637Z] [INFO] Configuring experience target tab with name: UC1 Experience
+[2025-08-28T07:07:58.034Z] [INFO] Entered experience name: UC1 Experience
+[2025-08-28T07:07:58.034Z] [INFO] Handling trigger selection: UC1 Trigger (Create New: true)
+[2025-08-28T07:07:58.138Z] [INFO] Clicked Create Trigger button
+[2025-08-28T07:07:58.139Z] [INFO] Filling trigger form with name: UC1 Trigger
+[2025-08-28T07:07:58.672Z] [INFO] Selecting trigger type: page
+[2025-08-28T07:07:58.740Z] [INFO] Configuring page type trigger
+[2025-08-28T07:08:01.216Z] [INFO] Trigger form filled and saved
+[2025-08-28T07:08:02.111Z] [INFO] Verified trigger UC1 Trigger is selected
+[2025-08-28T07:08:03.276Z] [INFO] Verified audience UC1 Audience is selected
+[2025-08-28T07:08:03.276Z] [INFO] Selected audience: UC1 Audience
+[2025-08-28T07:08:03.276Z] [INFO] Experience target tab configured with name: UC1 Experience
+[2025-08-28T07:08:03.276Z] [INFO] Initializing Action tab navigation
+[2025-08-28T07:08:03.422Z] [INFO] Clicked Action tab button
+[2025-08-28T07:08:03.422Z] [INFO] Action tab navigation complete
+[2025-08-28T07:08:03.422Z] [INFO] Configuring action variation 0
+[2025-08-28T07:08:03.474Z] [INFO] Set allocation to: 0
+[2025-08-28T07:08:03.549Z] [INFO] Selected Desktop device type
+[2025-08-28T07:08:03.550Z] [INFO] Configuring banner for Desktop
+[2025-08-28T07:08:03.550Z] [INFO] Adding and configuring container element
+[2025-08-28T07:09:21.536Z] [ERROR] Failed to create experience: locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for getByTestId('banner-editor-container-2').getByText('+ Special Offer 20% OFF All')
+    - locator resolved to <div data-editable="container" class="si-container si-cols-nowrap-around si-fx-center si-cols-spacing si-user-selected-position ?{cls}">…</div>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    145 × waiting for element to be visible, enabled and stable
+        - element is not visible
+      - retrying click action
+        - waiting 500ms
+
+[2025-08-28T07:09:24.696Z] [INFO] Fetching experiences for namespace: nexusautomation_com
+[2025-08-28T07:09:25.809Z] [INFO] ✅ Successfully fetched 1 experiences
+[2025-08-28T07:09:26.134Z] [INFO] ✅ Successfully deleted experience with ID: df68e256-85db-4dcf-9bff-1b991ef7355e
+[2025-08-28T07:09:26.134Z] [INFO] ✅ Successfully completed experience deletion flow for: UC1 Experience
+[2025-08-28T07:09:26.134Z] [INFO] Fetching triggers for namespace: nexusautomation_com
+[2025-08-28T07:09:26.372Z] [INFO] ✅ Successfully fetched 3 triggers
+[2025-08-28T07:09:26.623Z] [INFO] ✅ Successfully deleted trigger with ID: signal+e337daa0-bb01-4812-8d38-a4e0eea7ae6c
+[2025-08-28T07:09:26.623Z] [INFO] ✅ Successfully completed trigger deletion flow for: UC1 Trigger
+[2025-08-28T07:09:26.623Z] [INFO] Fetching audiences for namespace: nexusautomation_com
+[2025-08-28T07:09:26.876Z] [INFO] ✅ Successfully fetched 13 audiences
+[2025-08-28T07:09:26.876Z] [ERROR] ❌ Failed to delete audience: Error: Audience with name UC1 Trigger not found
+[2025-08-28T07:09:26.877Z] [INFO] Cleanup failed: Audience with name UC1 Trigger not found

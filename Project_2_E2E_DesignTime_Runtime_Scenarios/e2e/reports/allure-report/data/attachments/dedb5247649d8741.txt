@@ -1,0 +1,20 @@
+[2025-08-01T06:42:39.620Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-01T06:42:41.769Z] [INFO] Current URL: https://zbui-1.zineone.com/demo-store/
+[2025-08-01T06:42:41.774Z] [INFO] Successfully stored credentials in localStorage
+[2025-08-01T06:42:42.050Z] [INFO] Redirected to: https://zbui-1.zineone.com/demo-store/redirect.html?target=https%3A%2F%2Fzbui-1.zineone.com%2Fdemo-store%2Fhomepage.html&referrer=https%3A%2F%2Fwww.google.com
+[2025-08-01T06:42:49.121Z] [INFO] profileId: 1d7cfdec-6ab9-43ea-9d69-ab650b754839, z1SessionTrackingId: 1d7cfdec-6ab9-43ea-9d69-ab650b754839
+[2025-08-01T06:42:49.121Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:42:52.194Z] [INFO] profileId: 1d7cfdec-6ab9-43ea-9d69-ab650b754839, z1SessionTrackingId: 1d7cfdec-6ab9-43ea-9d69-ab650b754839
+[2025-08-01T06:42:52.194Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:42:56.171Z] [INFO] profileId: 1d7cfdec-6ab9-43ea-9d69-ab650b754839, z1SessionTrackingId: 1d7cfdec-6ab9-43ea-9d69-ab650b754839
+[2025-08-01T06:42:56.171Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:42:59.440Z] [INFO] profileId: 1d7cfdec-6ab9-43ea-9d69-ab650b754839, z1SessionTrackingId: 1d7cfdec-6ab9-43ea-9d69-ab650b754839
+[2025-08-01T06:42:59.440Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:43:05.564Z] [INFO] profileId: 1d7cfdec-6ab9-43ea-9d69-ab650b754839, z1SessionTrackingId: 1d7cfdec-6ab9-43ea-9d69-ab650b754839
+[2025-08-01T06:43:05.564Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:43:16.879Z] [INFO] profileId: 1d7cfdec-6ab9-43ea-9d69-ab650b754839, z1SessionTrackingId: 1d7cfdec-6ab9-43ea-9d69-ab650b754839
+[2025-08-01T06:43:16.879Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:43:20.843Z] [INFO] profileId: 1d7cfdec-6ab9-43ea-9d69-ab650b754839, z1SessionTrackingId: 1d7cfdec-6ab9-43ea-9d69-ab650b754839
+[2025-08-01T06:43:20.843Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:43:32.981Z] [INFO] profileId: 1d7cfdec-6ab9-43ea-9d69-ab650b754839, z1SessionTrackingId: 1d7cfdec-6ab9-43ea-9d69-ab650b754839
+[2025-08-01T06:43:32.982Z] [ERROR] 🎯 Event request not received

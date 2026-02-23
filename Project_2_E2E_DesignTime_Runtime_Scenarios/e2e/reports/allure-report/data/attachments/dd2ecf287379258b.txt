@@ -1,0 +1,42 @@
+[2025-08-01T07:06:23.068Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-01T07:06:27.436Z] [INFO] Current URL: https://zbui-1.zineone.com/demo-store/
+[2025-08-01T07:06:27.443Z] [INFO] Successfully stored credentials in localStorage
+[2025-08-01T07:06:27.721Z] [INFO] Redirected to: https://zbui-1.zineone.com/demo-store/redirect.html?target=https%3A%2F%2Fzbui-1.zineone.com%2Fdemo-store%2Fhomepage.html&referrer=
+[2025-08-01T07:06:41.532Z] [INFO] Starting user login process...
+[2025-08-01T07:06:41.596Z] [INFO] Dialog detected, type:
+ydbtb
+[2025-08-01T07:06:41.598Z] [INFO] Generated new userId:
+[2025-08-01T07:06:44.619Z] [INFO] Login process completed
+[2025-08-01T07:06:45.887Z] [INFO] Current URL: https://zbui-1.zineone.com/demo-store/index.html
+[2025-08-01T07:06:45.898Z] [INFO] Successfully stored credentials in localStorage
+[2025-08-01T07:06:45.898Z] [INFO] Current URL: https://zbui-1.zineone.com/demo-store/index.html
+[2025-08-01T07:06:45.902Z] [INFO] Successfully stored credentials in localStorage
+[2025-08-01T07:06:45.965Z] [INFO] Redirected to: https://zbui-1.zineone.com/demo-store/redirect.html?target=https%3A%2F%2Fzbui-1.zineone.com%2Fdemo-store%2Fhomepage.html&referrer=
+[2025-08-01T07:06:51.460Z] [INFO] profileId: 587f37fa-6042-4155-9a13-5e2d37545f4c, z1SessionTrackingId: 587f37fa-6042-4155-9a13-5e2d37545f4c
+[2025-08-01T07:06:51.460Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:06:54.555Z] [INFO] profileId: 587f37fa-6042-4155-9a13-5e2d37545f4c, z1SessionTrackingId: 587f37fa-6042-4155-9a13-5e2d37545f4c
+[2025-08-01T07:06:54.555Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:06:59.052Z] [INFO] profileId: 587f37fa-6042-4155-9a13-5e2d37545f4c, z1SessionTrackingId: 587f37fa-6042-4155-9a13-5e2d37545f4c
+[2025-08-01T07:06:59.052Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:07:02.770Z] [INFO] profileId: 587f37fa-6042-4155-9a13-5e2d37545f4c, z1SessionTrackingId: 587f37fa-6042-4155-9a13-5e2d37545f4c
+[2025-08-01T07:07:02.770Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:07:14.880Z] [INFO] Starting user login process...
+[2025-08-01T07:07:14.909Z] [INFO] Dialog detected, type:
+[2025-08-01T07:07:14.909Z] [INFO] Using provided ID:
+[2025-08-01T07:07:17.926Z] [INFO] Login process completed
+[2025-08-01T07:07:17.991Z] [INFO] profileId: 587f37fa-6042-4155-9a13-5e2d37545f4c, z1SessionTrackingId: 587f37fa-6042-4155-9a13-5e2d37545f4c
+[2025-08-01T07:07:17.991Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:07:22.019Z] [INFO] profileId: 3779fc90-90f7-494e-af73-723d0e0e768d, z1SessionTrackingId: 587f37fa-6042-4155-9a13-5e2d37545f4c
+[2025-08-01T07:07:22.019Z] [ERROR] 🎯 Event request not received
+[2025-08-01T07:07:29.635Z] [INFO] Fetching experiences for namespace: nexusautomation_com
+[2025-08-01T07:07:32.417Z] [INFO] ✅ Successfully fetched 1 experiences
+[2025-08-01T07:07:33.052Z] [INFO] ✅ Successfully deleted experience with ID: 625fc5d6-5f6c-4c72-8b25-a8a9cf52b4d9
+[2025-08-01T07:07:33.053Z] [INFO] ✅ Successfully completed experience deletion flow for: UC11 Experience
+[2025-08-01T07:07:33.053Z] [INFO] Fetching triggers for namespace: nexusautomation_com
+[2025-08-01T07:07:33.271Z] [INFO] ✅ Successfully fetched 2 triggers
+[2025-08-01T07:07:33.627Z] [INFO] ✅ Successfully deleted trigger with ID: signal+dbe2a531-767e-42d6-8af3-618c35199c9c
+[2025-08-01T07:07:33.627Z] [INFO] ✅ Successfully completed trigger deletion flow for: UC11 trigger
+[2025-08-01T07:07:33.627Z] [INFO] Fetching audiences for namespace: nexusautomation_com
+[2025-08-01T07:07:34.060Z] [INFO] ✅ Successfully fetched 13 audiences
+[2025-08-01T07:07:34.398Z] [INFO] ✅ Successfully deleted audience with ID: segment+25525007-f9a9-4433-8e99-e73484b48ea7
+[2025-08-01T07:07:34.399Z] [INFO] ✅ Successfully completed audience deletion flow for: UC11 trigger

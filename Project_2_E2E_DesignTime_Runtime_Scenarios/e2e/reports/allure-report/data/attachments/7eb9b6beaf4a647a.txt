@@ -1,0 +1,18 @@
+[2025-08-01T06:49:10.546Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-01T06:49:12.707Z] [INFO] Current URL: https://zbui-1.zineone.com/demo-store/
+[2025-08-01T06:49:12.716Z] [INFO] Successfully stored credentials in localStorage
+[2025-08-01T06:49:12.991Z] [INFO] Redirected to: https://zbui-1.zineone.com/demo-store/redirect.html?target=https%3A%2F%2Fzbui-1.zineone.com%2Fdemo-store%2Fhomepage.html&referrer=https%3A%2F%2Fwww.google.com
+[2025-08-01T06:49:18.573Z] [INFO] profileId: 8cc59bb9-7164-4164-b6d8-5d7d2e0a7532, z1SessionTrackingId: 8cc59bb9-7164-4164-b6d8-5d7d2e0a7532
+[2025-08-01T06:49:18.573Z] [ERROR] 🎯 Event request not received
+[2025-08-01T06:50:41.158Z] [INFO] Fetching experiences for namespace: nexusautomation_com
+[2025-08-01T06:50:42.103Z] [INFO] ✅ Successfully fetched 1 experiences
+[2025-08-01T06:50:43.591Z] [INFO] ✅ Successfully deleted experience with ID: 3c201323-0852-4d9d-8779-02ec55f1e079
+[2025-08-01T06:50:43.591Z] [INFO] ✅ Successfully completed experience deletion flow for: UC5 Experience
+[2025-08-01T06:50:43.592Z] [INFO] Fetching triggers for namespace: nexusautomation_com
+[2025-08-01T06:50:43.811Z] [INFO] ✅ Successfully fetched 2 triggers
+[2025-08-01T06:50:44.166Z] [INFO] ✅ Successfully deleted trigger with ID: signal+9d46156a-bb2c-49be-b4a4-f510e5b04287
+[2025-08-01T06:50:44.167Z] [INFO] ✅ Successfully completed trigger deletion flow for: UC5 Trigger
+[2025-08-01T06:50:44.169Z] [INFO] Fetching audiences for namespace: nexusautomation_com
+[2025-08-01T06:50:44.393Z] [INFO] ✅ Successfully fetched 12 audiences
+[2025-08-01T06:50:44.393Z] [ERROR] ❌ Failed to delete audience: Error: Audience with name UC5 Trigger not found
+[2025-08-01T06:50:44.395Z] [INFO] Cleanup failed: Audience with name UC5 Trigger not found

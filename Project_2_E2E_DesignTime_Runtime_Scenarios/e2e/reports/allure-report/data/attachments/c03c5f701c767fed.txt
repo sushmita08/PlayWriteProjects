@@ -1,0 +1,64 @@
+[2025-08-28T06:40:47.108Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-28T06:40:47.201Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-28T06:40:49.294Z] [INFO] Starting UC11 execution
+[2025-08-28T06:40:49.294Z] [INFO] Starting banner experience creation workflow
+[2025-08-28T06:40:49.294Z] [INFO] Navigating to create a new experience
+[2025-08-28T06:40:52.083Z] [INFO] Waiting for Experiences page to load
+[2025-08-28T06:40:52.148Z] [INFO] Experiences page loaded
+[2025-08-28T06:40:52.230Z] [INFO] Navigated to Experiences page.
+[2025-08-28T06:40:52.283Z] [INFO] Clicked Create Experience button.
+[2025-08-28T06:40:52.283Z] [INFO] Started creating a new experience
+[2025-08-28T06:40:52.283Z] [INFO] Configuring experience target tab with name: UC11 Experience
+[2025-08-28T06:40:53.607Z] [INFO] Entered experience name: UC11 Experience
+[2025-08-28T06:40:53.607Z] [INFO] Handling trigger selection: UC11 trigger (Create New: true)
+[2025-08-28T06:40:53.679Z] [INFO] Clicked Create Trigger button
+[2025-08-28T06:40:53.679Z] [INFO] Filling trigger form with name: UC11 trigger
+[2025-08-28T06:40:54.198Z] [INFO] Selecting trigger type: page
+[2025-08-28T06:40:54.306Z] [INFO] Configuring page type trigger
+[2025-08-28T06:40:55.576Z] [INFO] Selecting trigger type: userActivity
+[2025-08-28T06:40:55.653Z] [INFO] Configuring user activity trigger
+[2025-08-28T06:40:58.607Z] [INFO] Selecting trigger type: sessionActivity
+[2025-08-28T06:40:58.695Z] [INFO] Configuring session activity trigger
+[2025-08-28T06:40:59.031Z] [INFO] Trigger form filled and saved
+[2025-08-28T06:40:59.938Z] [INFO] Verified trigger UC11 trigger is selected
+[2025-08-28T06:41:01.083Z] [INFO] Verified audience UC1 Audience is selected
+[2025-08-28T06:41:01.083Z] [INFO] Selected audience: UC1 Audience
+[2025-08-28T06:41:01.083Z] [INFO] Experience target tab configured with name: UC11 Experience
+[2025-08-28T06:41:01.083Z] [INFO] Initializing Action tab navigation
+[2025-08-28T06:41:01.153Z] [INFO] Clicked Action tab button
+[2025-08-28T06:41:01.154Z] [INFO] Action tab navigation complete
+[2025-08-28T06:41:01.154Z] [INFO] Configuring action variation 0
+[2025-08-28T06:41:01.213Z] [INFO] Set allocation to: 0
+[2025-08-28T06:41:01.284Z] [INFO] Selected Desktop device type
+[2025-08-28T06:41:01.285Z] [INFO] Configuring banner for Desktop
+[2025-08-28T06:41:01.285Z] [INFO] Adding and configuring text element
+[2025-08-28T06:42:17.205Z] [ERROR] Failed to create experience: locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for getByTestId('banner-editor-container-2').getByText('Special Offer')
+    - locator resolved to <div class="si-msg1" data-editable="text">Special Offer</div>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    146 × waiting for element to be visible, enabled and stable
+        - element is not visible
+      - retrying click action
+        - waiting 500ms
+
+[2025-08-28T06:42:17.683Z] [INFO] Fetching experiences for namespace: nexusautomation_com
+[2025-08-28T06:42:18.583Z] [INFO] ✅ Successfully fetched 1 experiences
+[2025-08-28T06:42:18.893Z] [INFO] ✅ Successfully deleted experience with ID: ccc5f0a8-6e7d-465f-ab5b-33bb6c66d3d8
+[2025-08-28T06:42:18.893Z] [INFO] ✅ Successfully completed experience deletion flow for: UC11 Experience
+[2025-08-28T06:42:18.893Z] [INFO] Fetching triggers for namespace: nexusautomation_com
+[2025-08-28T06:42:19.125Z] [INFO] ✅ Successfully fetched 3 triggers
+[2025-08-28T06:42:19.373Z] [INFO] ✅ Successfully deleted trigger with ID: signal+fcb7986f-a1db-451a-a194-5565abfd5de8
+[2025-08-28T06:42:19.373Z] [INFO] ✅ Successfully completed trigger deletion flow for: UC11 trigger
+[2025-08-28T06:42:19.373Z] [INFO] Fetching audiences for namespace: nexusautomation_com
+[2025-08-28T06:42:19.600Z] [INFO] ✅ Successfully fetched 14 audiences
+[2025-08-28T06:42:19.849Z] [INFO] ✅ Successfully deleted audience with ID: segment+6e4c4b9c-652e-4e17-9f6e-8668db1fd734
+[2025-08-28T06:42:19.849Z] [INFO] ✅ Successfully completed audience deletion flow for: UC11 trigger

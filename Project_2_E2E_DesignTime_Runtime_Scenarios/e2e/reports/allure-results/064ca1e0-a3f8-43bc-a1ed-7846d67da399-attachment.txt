@@ -1,0 +1,13 @@
+[2025-10-13T09:39:00.000Z] [INFO] Current URL: https://zbui-1.zineone.com/demo-store/automation.html
+[2025-10-13T09:39:00.011Z] [INFO] Successfully stored credentials in localStorage
+[2025-10-13T09:39:00.661Z] [INFO] Redirected to: https://zbui-1.zineone.com/demo-store/homepage.html
+[2025-10-13T09:39:07.919Z] [INFO] profileId: c5a83e08-7511-47d6-a0d8-cb7557ddf667, z1SessionTrackingId: c5a83e08-7511-47d6-a0d8-cb7557ddf667
+[2025-10-13T09:39:07.919Z] [ERROR] 🎯 Event request not received
+[2025-10-13T09:39:11.056Z] [INFO] profileId: c5a83e08-7511-47d6-a0d8-cb7557ddf667, z1SessionTrackingId: c5a83e08-7511-47d6-a0d8-cb7557ddf667
+[2025-10-13T09:39:11.056Z] [ERROR] 🎯 Event request not received
+[2025-10-13T09:39:15.018Z] [INFO] profileId: c5a83e08-7511-47d6-a0d8-cb7557ddf667, z1SessionTrackingId: c5a83e08-7511-47d6-a0d8-cb7557ddf667
+[2025-10-13T09:39:15.018Z] [ERROR] 🎯 Event request not received
+[2025-10-13T09:39:18.370Z] [INFO] profileId: c5a83e08-7511-47d6-a0d8-cb7557ddf667, z1SessionTrackingId: c5a83e08-7511-47d6-a0d8-cb7557ddf667
+[2025-10-13T09:39:18.370Z] [ERROR] 🎯 Event request not received
+[2025-10-13T09:39:24.532Z] [INFO] profileId: c5a83e08-7511-47d6-a0d8-cb7557ddf667, z1SessionTrackingId: c5a83e08-7511-47d6-a0d8-cb7557ddf667
+[2025-10-13T09:39:24.532Z] [ERROR] 🎯 Event request not received

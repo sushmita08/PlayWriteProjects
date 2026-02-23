@@ -1,0 +1,12 @@
+[2025-08-01T07:00:48.813Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-01T07:00:48.909Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-01T07:00:55.112Z] [INFO] Starting Experience Prioritization
+[2025-08-01T07:00:55.112Z] [INFO] Starting to prioritize experience: UC9 Experience 2
+[2025-08-01T07:00:58.062Z] [INFO] Opened prioritize experiences modal
+[2025-08-01T07:00:58.368Z] [INFO] Prioritize modal loaded
+[2025-08-01T07:00:58.472Z] [INFO] Dragged experience "UC9 Experience 2" to top position
+[2025-08-01T07:00:58.746Z] [INFO] Saved experience priorities
+[2025-08-01T07:00:59.769Z] [INFO] Successfully verified experience is at the top of the list
+[2025-08-01T07:00:59.837Z] [INFO] Clicked back button
+[2025-08-01T07:00:59.837Z] [INFO] Successfully prioritized experience: UC9 Experience 2
+[2025-08-01T07:00:59.837Z] [INFO] Successfully prioritized "UC9 Experience 2"

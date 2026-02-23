@@ -1,0 +1,92 @@
+[2025-08-01T06:56:07.891Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-01T06:56:08.006Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-01T06:56:10.369Z] [INFO] Starting UC8 execution
+[2025-08-01T06:56:10.369Z] [INFO] Starting banner experience creation workflow
+[2025-08-01T06:56:10.369Z] [INFO] Navigating to create a new experience
+[2025-08-01T06:56:12.371Z] [INFO] Waiting for Experiences page to load
+[2025-08-01T06:56:12.414Z] [INFO] Experiences page loaded
+[2025-08-01T06:56:12.552Z] [INFO] Navigated to Experiences page.
+[2025-08-01T06:56:12.611Z] [INFO] Clicked Create Experience button.
+[2025-08-01T06:56:12.611Z] [INFO] Started creating a new experience
+[2025-08-01T06:56:12.611Z] [INFO] Configuring experience target tab with name: UC8 Experience
+[2025-08-01T06:56:13.948Z] [INFO] Entered experience name: UC8 Experience
+[2025-08-01T06:56:13.948Z] [INFO] Handling trigger selection: Sample Event (Create New: false)
+[2025-08-01T06:56:14.146Z] [INFO] Selected trigger: Sample Event
+[2025-08-01T06:56:14.161Z] [INFO] Verified trigger Sample Event is selected
+[2025-08-01T06:56:14.161Z] [INFO] Experience target tab configured with name: UC8 Experience
+[2025-08-01T06:56:14.161Z] [INFO] Initializing Action tab navigation
+[2025-08-01T06:56:14.243Z] [INFO] Clicked Action tab button
+[2025-08-01T06:56:14.243Z] [INFO] Action tab navigation complete
+[2025-08-01T06:56:14.243Z] [INFO] Configuring action variation 0
+[2025-08-01T06:56:14.293Z] [INFO] Set allocation to: 50
+[2025-08-01T06:56:14.357Z] [INFO] Selected Desktop device type
+[2025-08-01T06:56:14.358Z] [INFO] Configuring banner for Desktop
+[2025-08-01T06:56:14.359Z] [INFO] Adding and configuring container element
+[2025-08-01T06:56:15.224Z] [INFO] Added container element
+[2025-08-01T06:56:15.612Z] [INFO] Set background color to: #f5f5f5
+[2025-08-01T06:56:15.708Z] [INFO] Set border color to: #dddddd
+[2025-08-01T06:56:15.722Z] [INFO] Set border width to: 2
+[2025-08-01T06:56:15.737Z] [INFO] Set border radius to: 8
+[2025-08-01T06:56:15.792Z] [INFO] Clicked Apply button
+[2025-08-01T06:56:15.792Z] [INFO] Container element added and configured
+[2025-08-01T06:56:15.793Z] [INFO] Adding and configuring text element
+[2025-08-01T06:56:15.853Z] [INFO] Added text element
+[2025-08-01T06:56:16.151Z] [INFO] Set text to: Runtime Verification
+[2025-08-01T06:56:16.165Z] [INFO] Set text color to: #333333
+[2025-08-01T06:56:16.177Z] [INFO] Set font size to: 24
+[2025-08-01T06:56:16.222Z] [INFO] Clicked Apply button
+[2025-08-01T06:56:16.222Z] [INFO] Main text element configured
+[2025-08-01T06:56:16.222Z] [INFO] Text element(s) configuration completed
+[2025-08-01T06:56:16.223Z] [INFO] Adding and configuring button element
+[2025-08-01T06:56:16.274Z] [INFO] Added button element
+[2025-08-01T06:56:16.552Z] [INFO] Set button text to: Get Offer
+[2025-08-01T06:56:16.624Z] [INFO] Set background color to: #0066cc
+[2025-08-01T06:56:16.661Z] [INFO] Set text color to: #ffffff
+[2025-08-01T06:56:16.671Z] [INFO] Set border radius to: 4
+[2025-08-01T06:56:16.723Z] [INFO] Clicked Apply button
+[2025-08-01T06:56:16.723Z] [INFO] Button element added and configured
+[2025-08-01T06:56:17.659Z] [INFO] Set render frequency to: 2
+[2025-08-01T06:56:19.864Z] [INFO] Selected offer: 10% off
+[2025-08-01T06:56:19.864Z] [INFO] Completed configuring banner for Desktop
+[2025-08-01T06:56:19.907Z] [INFO] Selected Mobile device type
+[2025-08-01T06:56:19.908Z] [INFO] Configuring banner for Mobile
+[2025-08-01T06:56:19.908Z] [INFO] Adding and configuring container element
+[2025-08-01T06:56:19.957Z] [INFO] Added container element
+[2025-08-01T06:56:20.264Z] [INFO] Set background color to: #f5f5f5
+[2025-08-01T06:56:20.365Z] [INFO] Set border color to: #dddddd
+[2025-08-01T06:56:20.379Z] [INFO] Set border width to: 2
+[2025-08-01T06:56:20.391Z] [INFO] Set border radius to: 8
+[2025-08-01T06:56:20.447Z] [INFO] Clicked Apply button
+[2025-08-01T06:56:20.448Z] [INFO] Container element added and configured
+[2025-08-01T06:56:20.448Z] [INFO] Adding and configuring text element
+[2025-08-01T06:56:20.488Z] [INFO] Added text element
+[2025-08-01T06:56:20.904Z] [INFO] Set text to: Runtime Verification
+[2025-08-01T06:56:20.918Z] [INFO] Set text color to: #333333
+[2025-08-01T06:56:20.931Z] [INFO] Set font size to: 24
+[2025-08-01T06:56:20.971Z] [INFO] Clicked Apply button
+[2025-08-01T06:56:20.971Z] [INFO] Main text element configured
+[2025-08-01T06:56:20.971Z] [INFO] Text element(s) configuration completed
+[2025-08-01T06:56:20.971Z] [INFO] Adding and configuring button element
+[2025-08-01T06:56:21.024Z] [INFO] Added button element
+[2025-08-01T06:56:21.319Z] [INFO] Set button text to: Get Offer
+[2025-08-01T06:56:21.407Z] [INFO] Set background color to: #0066cc
+[2025-08-01T06:56:21.422Z] [INFO] Set text color to: #ffffff
+[2025-08-01T06:56:21.433Z] [INFO] Set border radius to: 4
+[2025-08-01T06:56:21.471Z] [INFO] Clicked Apply button
+[2025-08-01T06:56:21.471Z] [INFO] Button element added and configured
+[2025-08-01T06:56:22.410Z] [INFO] Set render frequency to: 2
+[2025-08-01T06:56:24.587Z] [INFO] Selected offer: 10% off
+[2025-08-01T06:56:24.587Z] [INFO] Completed configuring banner for Mobile
+[2025-08-01T06:56:24.587Z] [INFO] Completed configuring variation 0
+[2025-08-01T06:56:24.587Z] [INFO] Navigating to Schedule tab
+[2025-08-01T06:56:24.673Z] [INFO] Clicked Schedule tab button
+[2025-08-01T06:56:24.673Z] [INFO] Navigated to Schedule tab
+[2025-08-01T06:56:24.673Z] [INFO] Publishing experience
+[2025-08-01T06:56:24.740Z] [INFO] Clicked Publish button
+[2025-08-01T06:56:24.796Z] [INFO] Experience published successfully
+[2025-08-01T06:56:24.796Z] [INFO] Verifying that experience "UC8 Experience" is published
+[2025-08-01T06:56:24.806Z] [INFO] Verifying that experience "UC8 Experience" exists in the list
+[2025-08-01T06:56:28.712Z] [INFO] Experience "UC8 Experience" found in the list
+[2025-08-01T06:56:30.777Z] [INFO] Experience "UC8 Experience" is published successfully
+[2025-08-01T06:56:30.777Z] [INFO] Banner experience "UC8 Experience" created successfully
+[2025-08-01T06:56:30.777Z] [INFO] Test experience "UC8 Experience" created for test/control group verification

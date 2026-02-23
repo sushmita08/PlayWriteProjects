@@ -1,0 +1,89 @@
+[2025-08-01T06:40:06.373Z] [INFO] 🔹 Creating persistent browser context with storage state...
+[2025-08-01T06:40:06.491Z] [INFO] 🌍 Navigating to https://zbui-1.zineone.com with existing session...
+[2025-08-01T06:40:08.589Z] [INFO] Starting UC1 execution
+[2025-08-01T06:40:08.589Z] [INFO] Starting banner experience creation workflow
+[2025-08-01T06:40:08.589Z] [INFO] Navigating to create a new experience
+[2025-08-01T06:40:12.708Z] [INFO] Waiting for Experiences page to load
+[2025-08-01T06:40:12.801Z] [INFO] Experiences page loaded
+[2025-08-01T06:40:12.963Z] [INFO] Navigated to Experiences page.
+[2025-08-01T06:40:13.022Z] [INFO] Clicked Create Experience button.
+[2025-08-01T06:40:13.022Z] [INFO] Started creating a new experience
+[2025-08-01T06:40:13.022Z] [INFO] Configuring experience target tab with name: UC1 Experience
+[2025-08-01T06:40:14.354Z] [INFO] Entered experience name: UC1 Experience
+[2025-08-01T06:40:14.354Z] [INFO] Handling trigger selection: UC1 Trigger (Create New: true)
+[2025-08-01T06:40:14.419Z] [INFO] Clicked Create Trigger button
+[2025-08-01T06:40:14.420Z] [INFO] Filling trigger form with name: UC1 Trigger
+[2025-08-01T06:40:14.946Z] [INFO] Selecting trigger type: page
+[2025-08-01T06:40:15.019Z] [INFO] Configuring page type trigger
+[2025-08-01T06:40:17.498Z] [INFO] Trigger form filled and saved
+[2025-08-01T06:40:18.400Z] [INFO] Verified trigger UC1 Trigger is selected
+[2025-08-01T06:40:19.595Z] [INFO] Verified audience UC1 Audience is selected
+[2025-08-01T06:40:19.595Z] [INFO] Selected audience: UC1 Audience
+[2025-08-01T06:40:19.595Z] [INFO] Experience target tab configured with name: UC1 Experience
+[2025-08-01T06:40:19.595Z] [INFO] Initializing Action tab navigation
+[2025-08-01T06:40:19.686Z] [INFO] Clicked Action tab button
+[2025-08-01T06:40:19.686Z] [INFO] Action tab navigation complete
+[2025-08-01T06:40:19.686Z] [INFO] Configuring action variation 0
+[2025-08-01T06:40:19.740Z] [INFO] Set allocation to: 0
+[2025-08-01T06:40:19.809Z] [INFO] Selected Desktop device type
+[2025-08-01T06:40:19.809Z] [INFO] Configuring banner for Desktop
+[2025-08-01T06:40:19.810Z] [INFO] Adding and configuring container element
+[2025-08-01T06:40:19.870Z] [INFO] Added container element
+[2025-08-01T06:40:20.240Z] [INFO] Set background color to: #f5f5f5
+[2025-08-01T06:40:20.339Z] [INFO] Set border color to: #dddddd
+[2025-08-01T06:40:20.357Z] [INFO] Set border width to: 2
+[2025-08-01T06:40:20.378Z] [INFO] Set border radius to: 8
+[2025-08-01T06:40:20.443Z] [INFO] Clicked Apply button
+[2025-08-01T06:40:20.443Z] [INFO] Container element added and configured
+[2025-08-01T06:40:20.443Z] [INFO] Adding and configuring text element
+[2025-08-01T06:40:20.499Z] [INFO] Added text element
+[2025-08-01T06:40:20.780Z] [INFO] Set text to: Runtime Verification
+[2025-08-01T06:40:20.797Z] [INFO] Set text color to: #333333
+[2025-08-01T06:40:20.810Z] [INFO] Set font size to: 24
+[2025-08-01T06:40:20.852Z] [INFO] Clicked Apply button
+[2025-08-01T06:40:20.852Z] [INFO] Main text element configured
+[2025-08-01T06:40:20.852Z] [INFO] Text element(s) configuration completed
+[2025-08-01T06:40:21.800Z] [INFO] Set render frequency to: 2
+[2025-08-01T06:40:24.013Z] [INFO] Selected offer: 10% off
+[2025-08-01T06:40:24.014Z] [INFO] Completed configuring banner for Desktop
+[2025-08-01T06:40:24.071Z] [INFO] Selected Mobile device type
+[2025-08-01T06:40:24.074Z] [INFO] Configuring banner for Mobile
+[2025-08-01T06:40:24.074Z] [INFO] Adding and configuring container element
+[2025-08-01T06:40:24.135Z] [INFO] Added container element
+[2025-08-01T06:40:24.461Z] [INFO] Set background color to: #f5f5f5
+[2025-08-01T06:40:24.548Z] [INFO] Set border color to: #dddddd
+[2025-08-01T06:40:24.577Z] [INFO] Set border width to: 2
+[2025-08-01T06:40:24.594Z] [INFO] Set border radius to: 8
+[2025-08-01T06:40:24.636Z] [INFO] Clicked Apply button
+[2025-08-01T06:40:24.636Z] [INFO] Container element added and configured
+[2025-08-01T06:40:24.636Z] [INFO] Adding and configuring text element
+[2025-08-01T06:40:24.683Z] [INFO] Added text element
+[2025-08-01T06:40:24.957Z] [INFO] Set text to: Runtime Verification-Mobile
+[2025-08-01T06:40:24.972Z] [INFO] Set text color to: #333333
+[2025-08-01T06:40:24.985Z] [INFO] Set font size to: 24
+[2025-08-01T06:40:25.034Z] [INFO] Clicked Apply button
+[2025-08-01T06:40:25.034Z] [INFO] Main text element configured
+[2025-08-01T06:40:25.034Z] [INFO] Text element(s) configuration completed
+[2025-08-01T06:40:25.971Z] [INFO] Set render frequency to: 2
+[2025-08-01T06:40:28.148Z] [INFO] Selected offer: 10% off
+[2025-08-01T06:40:28.148Z] [INFO] Completed configuring banner for Mobile
+[2025-08-01T06:40:28.148Z] [INFO] Completed configuring variation 0
+[2025-08-01T06:40:28.148Z] [INFO] Navigating to Schedule tab
+[2025-08-01T06:40:28.232Z] [INFO] Clicked Schedule tab button
+[2025-08-01T06:40:28.233Z] [INFO] Navigated to Schedule tab
+[2025-08-01T06:40:28.233Z] [INFO] Configuring schedule
+[2025-08-01T06:40:28.233Z] [INFO] Configuring cooldown period: 2 Days after Offer is issued
+[2025-08-01T06:40:28.310Z] [INFO] Set cooldown period to: Offer is issued
+[2025-08-01T06:40:28.371Z] [INFO] Set cooldown duration to: 2
+[2025-08-01T06:40:28.742Z] [INFO] Set cooldown unit to: Days
+[2025-08-01T06:40:28.742Z] [INFO] Cooldown period configured
+[2025-08-01T06:40:28.742Z] [INFO] Schedule configured
+[2025-08-01T06:40:28.743Z] [INFO] Publishing experience
+[2025-08-01T06:40:29.869Z] [INFO] Clicked Publish button
+[2025-08-01T06:40:29.978Z] [INFO] Experience published successfully
+[2025-08-01T06:40:29.979Z] [INFO] Verifying that experience "UC1 Experience" is published
+[2025-08-01T06:40:29.996Z] [INFO] Verifying that experience "UC1 Experience" exists in the list
+[2025-08-01T06:40:33.992Z] [INFO] Experience "UC1 Experience" found in the list
+[2025-08-01T06:40:36.082Z] [INFO] Experience "UC1 Experience" is published successfully
+[2025-08-01T06:40:36.082Z] [INFO] Banner experience "UC1 Experience" created successfully
+[2025-08-01T06:40:36.082Z] [INFO] Test experience "UC1 Experience" created for runtime verification
