@@ -1,5 +1,5 @@
 # PlayWriteProjects
-UI automation is implemented using the Playwright framework with TypeScript.
+UI automation is implemented using the Playwright framework with TypeScript, leveraging the LLM-powered Cursor AI tool.
 
 we have a test document that covers all scenarios.
 Here is the link to the test case sheet: https://docs.google.com/spreadsheets/d/1NNs8oQXI6UAbP18iysrbtqpW9Sw3nYqe8qGFC8UaCPc/edit?usp=sharing 
